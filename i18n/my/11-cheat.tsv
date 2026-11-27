@@ -1,0 +1,207 @@
+# Cheat sheet (formulas and commands stay in English)
+cheat.008	Cell capacity
+cheat.011	Coverage margin
+cheat.012	−64 −(−67) = 3 dB · 0 dB = ကျရှုံးမှုမျဉ်း
+cheat.013	Spectral efficiency
+cheat.015	Service ရဖို့ကြာချိန်
+cheat.018	Link budget
+cheat.021	Control ဦးစားပေးခြင်း
+cheat.022	hardening က V ကို လျှော့ · segmentation က I ကို လျှော့
+cheat.024	LPWAN device သက်တမ်း
+cheat.025	2400 mAh, ပျမ်းမျှ 0.045 mA ≈ 6 နှစ် · 1% duty ဆို ≈ 0.7 နှစ်
+cheat.030	PON optical budget
+cheat.031	splitter ≈ 10·log₁₀N · နှစ်ဆတိုင်း +3 dB
+cheat.038	Wi-Fi MAC header (non-QoS, address 3 ခု)
+cheat.040	+ QoS control / + စတုတ္ထ address / နှစ်ခုလုံး
+cheat.042	Address field / FCS အရှည်
+cheat.043	တစ်ခုစီ 6 byte (အများဆုံး 4) · FCS 4 byte
+cheat.044	Frame body
+cheat.045	security / aggregation မတိုင်ခင် ~0–2304 byte
+cheat.046	Ethernet channel ကန့်သတ်ချက်
+cheat.047	100 m · Cat 5e / 6 / 6A · pair 4 စုံလုံး
+cheat.048	PoE အစဉ် (အားနည်း → အားကောင်း)
+cheat.050	Channel width စည်းမျဉ်း
+cheat.051	2.4 → 20 MHz · 5 → သိပ်သည်းဆအလိုက် 20/40/80 · 6 → ကျယ်ကျယ် ရ
+cheat.052	Overlap မဖြစ်တဲ့ 2.4 GHz channel များ
+cheat.054	+10 dB = ratio 10× (20 dB = 100×)
+cheat.055	Connection lifecycle
+cheat.057	Roaming handoff ဥပမာ
+cheat.058	60+40+20+30 = 150 ms (voice: နယ်စပ်)
+cheat.059	စာသင်ခန်း link budget / ဒီဇိုင်း ဥပမာ
+cheat.060	−62 dBm · ဒါပေမဲ့ user 80 က cell ပိုလိုဆဲ
+cheat.061	ပုံမှန် Pmin ဒီဇိုင်း threshold
+cheat.062	−67 dBm (ဥပမာ နှစ်ခုလုံးမှာ သုံး)
+cheat.063	WEP IV အရွယ် / တန်ဖိုး space
+cheat.064	24 bit = 16,777,216 — သေးလွန်း, busy WLAN မှာ ထပ်
+cheat.065	WEP cipher / integrity
+cheat.066	RC4 stream cipher · CRC-32 (cryptographic MAC မဟုတ်)
+cheat.069	Four-way handshake အစဉ်
+cheat.072	PMK (master) → PTK (unicast, session အလိုက်) · GTK (broadcast/multicast)
+cheat.073	PMK ဘယ်ကလာလဲ
+cheat.074	Personal: passphrase + SSID · Enterprise: EAP အောင်မြင်မှု (MSK ကနေ)
+cheat.075	နှိုင်းယှဉ် ဇယားများ
+cheat.076	Infrastructure vs ad hoc
+cheat.080	AP / base station
+cheat.081	ဘယ်သူမှ — တန်းတူ peer
+cheat.084	မြန်မြန် ရှုပ်
+cheat.086	ဗဟို policy
+cheat.087	Access control မရှိ, ခိုးနားထောင်ရလွယ်
+cheat.088	အားနည်းကွက်
+cheat.089	Single point of failure
+cheat.090	Scale ကြီးရင် စီမံမရ
+cheat.091	AP model သုံးမျိုး
+cheat.097	ဗဟို controller
+cheat.098	Cloud dashboard
+cheat.099	အသင့်တော်ဆုံး
+cheat.100	အိမ် / lab
+cheat.101	Campus / ဆေးရုံ
+cheat.102	ရုံးခွဲ အများ
+cheat.104	Config မညီတော့
+cheat.105	Controller ဆက်သွယ်မရ
+cheat.106	Internet ပြတ်
+cheat.107	Cell အတိုင်းအတာ (ကြီး → သေး)
+cheat.112	ပြင်ပ ဆက်တိုက်ဖြစ်မှု
+cheat.113	Campus / လမ်း ဇုန်
+cheat.114	အိမ်တွင်း သိပ်သည်းဆ
+cheat.115	အခန်းတစ်ခန်း / အိမ်
+cheat.116	ဘယ်သူ ဘာကို အုပ်ချုပ်လဲ
+cheat.121	Local link (802.11)
+cheat.122	Internet protocol
+cheat.123	ကမ္ဘာ့ spectrum
+cheat.125	Access နည်းလမ်း 5 ခု
+cheat.132	အိမ်, secret တစ်ခု
+cheat.133	Enterprise, user တစ်ယောက်ချင်း
+cheat.141	Client + credential
+cheat.142	EAP စကားဝိုင်းကို run
+cheat.143	စစ်ဆေး (RADIUS / Diameter)
+cheat.144	Traffic ဂိတ်ကို ဖွင့်
+cheat.152	Multi-link
+cheat.153	ဒီဇိုင်း workflow
+cheat.155	2 Site survey
+cheat.156	3 Capacity plan
+cheat.159	တိုင်းတာနိုင်တဲ့ ပစ်မှတ်
+cheat.160	တကယ့် propagation
+cheat.161	User &amp; air time
+cheat.162	တပ်ဆင် &amp; configure
+cheat.163	အလုပ်လုပ်ကြောင်း သက်သေပြ
+cheat.164	အခန်း 6–8 ဇယားများ
+cheat.171	ပြောင်းလွယ်တဲ့ private deployment
+cheat.172	Duty-cycle ကန့်သတ်ချက်
+cheat.175	Energy အလွန်နည်း messaging
+cheat.176	Payload ပြောင်းလွယ်မှု ကန့်သတ်
+cheat.179	Operator coverage အားကောင်း, မရွေ့
+cheat.180	Operator ကို မှီခို
+cheat.183	Mobility, rate ပိုမြင့်
+cheat.184	ရှုပ်ထွေးမှု ပိုများ
+cheat.185	Access နည်းပညာ
+cheat.191	Capacity အလွန်မြင့်
+cheat.192	Civil works ကုန်ကျစရိတ်
+cheat.195	Plant ပြန်သုံး
+cheat.196	Contention မျှသုံး
+cheat.198	Twisted pair
+cheat.199	Legacy ရနိုင်မှု
+cheat.200	အကွာအဝေးကို အာရုံခံ
+cheat.201	Fixed wireless
+cheat.203	Deploy မြန်
+cheat.204	Spectrum, propagation
+cheat.208	AS အတွင်း မြင့်တာ နိုင်; နေ့စဉ် အားအကောင်းဆုံး policy လီဗာ
+cheat.210	Loop ကာကွယ်; ပိုတိုတာ ဦးစားပေးလေ့ရှိ
+cheat.212	ဘယ် entry link သုံးရမလဲ အိမ်နီးချင်းကို အရိပ်အမြွက်
+cheat.214	ရွေးချယ်မှုကို forwarding နဲ့ ချိတ်; IGP cost က အနီးဆုံး exit ရွေး
+cheat.216	Filtering နဲ့ ကိုင်တွယ်မှုအတွက် policy tag
+cheat.220	ဆက်ဆံပုံတူ ရတဲ့ packet, ingress မှာ ရွေး
+cheat.222	Edge က push နဲ့ pop / transit က swap
+cheat.224	ဦးတည်ရာရှိ label လမ်းကြောင်း
+cheat.225	Label stack
+cheat.226	Outer = transport, inner = VPN/service
+cheat.228	Penultimate hop က outer label ကို pop
+cheat.229	ဒီဇိုင်း ရွေးချယ်မှု
+cheat.230	အဓိက အကျိုး
+cheat.231	အဓိက ကုန်ကျစရိတ်
+cheat.232	Full fiber rollout
+cheat.233	ရေရှည် capacity အမြင့်ဆုံး
+cheat.234	ကနဦး အရင်းအနှီး အမြင့်ဆုံး
+cheat.235	အဆင့်လိုက် hybrid
+cheat.236	Deploy ပိုမြန်
+cheat.237	Architecture ရှုပ်ထွေးမှု ပိုများ
+cheat.238	Redundant aggregation link များ
+cheat.239	Availability ပိုမြင့်
+cheat.240	ပစ္စည်းနဲ့ ငှားရမ်းခ
+cheat.241	ဗဟို policy control
+cheat.242	လည်ပတ်ရ ပိုလွယ်
+cheat.243	Scaling bottleneck ဖြစ်နိုင်
+cheat.244	အခန်း 9 ဇယား
+cheat.246	ဥပမာ traffic
+cheat.247	အဓိက ရည်မှန်းချက်
+cheat.248	ပုံမှန် ဆက်ဆံပုံ
+cheat.249	Real-time
+cheat.250	Voice, interactive video
+cheat.251	Delay နဲ့ jitter နည်း
+cheat.252	Priority scheduling
+cheat.254	Web နဲ့ control traffic
+cheat.255	တုံ့ပြန်မှု မြန်
+cheat.256	Assured bandwidth
+cheat.257	Bulk data
+cheat.258	Backup, file transfer
+cheat.259	Throughput efficiency မြင့်
+cheat.260	Best effort ဒါမှမဟုတ် weighted sharing
+cheat.262	Software update
+cheat.263	လုပ်ငန်းထိခိုက်မှု နည်း
+cheat.264	Rate-limited service
+cheat.265	Security ဇယားများ
+cheat.266	WEP vs WPA2 — ဘာကြောင့် ပြောင်းခဲ့လဲ
+cheat.271	AES-CCMP (block, counter mode)
+cheat.272	Frame တစ်ခုချင်း တန်ဖိုး
+cheat.273	24-bit IV, ထပ်
+cheat.274	Nonce ထဲက packet number
+cheat.276	လူတိုင်းအတွက် static key တစ်ခု
+cheat.277	PMK → session အလိုက် PTK အသစ်
+cheat.279	CRC-32 (မတော်တဆ error သာ)
+cheat.281	Replay ကာကွယ်
+cheat.283	Packet-number စစ်ဆေး
+cheat.284	Device တစ်ခု ပေါက်ကြားရင်
+cheat.285	WLAN key တစ်ခုလုံး ပြောင်းရ
+cheat.286	Session/account တစ်ခုမှာ ကန့်သတ်
+cheat.287	Threat — passive vs active
+cheat.288	Passive (attacker ဘယ်တော့မှ မပို့)
+cheat.289	Active (attacker က ထည့် / ပြင် / ဖိနှိပ်)
+cheat.290	Eavesdropping · traffic analysis · metadata နဲ့ identifier စုဆောင်း
+cheat.291	Rogue AP / evil twin · deauth &amp; disassoc အလွဲသုံး · jamming · replay · downgrade · ARP spoofing
+cheat.297	Client + server cert — အားအကောင်းဆုံး
+cheat.298	Server cert + inner password
+cheat.299	Server cert + ပြောင်းလွယ် inner method
+cheat.300	PAC အခြေခံ tunnel
+cheat.301	PKI lifecycle ဝန်
+cheat.302	Validation ပိတ်ရင် ကျဆုံး
+cheat.303	Inner method အားနည်းနိုင်
+cheat.305	Four-way handshake
+cheat.314	802.1X role သုံးခု
+cheat.317	Authentication server
+cheat.318	Client device (credential ကိုင်)
+cheat.319	AP / controller — EAP ကို အများအားဖြင့် <b>relay</b>
+cheat.320	RADIUS — LDAP / AD / PKI / MDM နဲ့ စစ်
+cheat.321	Control → ရည်မှန်းချက်
+cheat.325	Certificate management
+cheat.326	Confidentiality + access control
+cheat.328	ရှာဖွေ + တားဆီး
+cheat.329	Identity အာမခံမှု
+cheat.330	"X က Y မဟုတ်" — သင်ခန်းစာ တစ်ခုလုံး
+cheat.331	<b>ကြော်ငြာ PHY rate က တကယ်ရတဲ့ throughput မဟုတ်</b> — overhead frame, retry နဲ့ client နှေးတွေက air time စား။
+cheat.332	<b>ရှာတွေ့နိုင်တဲ့ signal က coverage မဟုတ်</b> — coverage က Pr ≥ Pmin နဲ့ margin လို။
+cheat.333	<b>Channel ကျယ်တာ spectrum ပိုကောင်းကောင်းသုံးတာ မဟုတ်</b> — peak rate တက်ရင်း η ကျနိုင်။
+cheat.334	<b>Associated က connected မဟုတ်</b> — management frame မဟုတ်ဘဲ data frame က service ကို သက်သေပြ။
+cheat.335	<b>Authentication က authorization မဟုတ်</b> — ဘယ်သူလဲ vs ဘာရောက်ခွင့်ရှိလဲ။
+cheat.336	<b>Reassociation မြန်တာ seamless roaming မဟုတ်</b> — key, VLAN နဲ့ forwarding state လိုက်ရမယ်။
+cheat.337	<b>Link budget ကောင်းတာ capacity လုံလောက်တာ မဟုတ်</b> — user 80 က signal သက်သက် မဟုတ်ဘဲ air time လို။
+cheat.338	<b>Predictive model က validation မဟုတ်</b> — ဆောက်ပြီး network ကို တိုင်း။
+cheat.339	<b>အသစ်ဆုံး standard က အကောင်းဆုံး မဟုတ်</b> — capability vs suitability။
+cheat.340	<b>IV ရှည်တာ secret မဟုတ်</b> — public ဖြစ်နိုင်ပေမဲ့ ကြီးလောက်ပြီး key နဲ့ မှန်မှန် ပေါင်းရမယ်။
+cheat.341	<b>Checksum က integrity မဟုတ်</b> — CRC-32 က မတော်တဆကို ဖမ်း; MIC က attacker ကို ဖမ်း။
+cheat.342	<b>Authenticated က authorised မဟုတ်</b> — valid user တကယ် ဘာရောက်နိုင်လဲ segmentation က ဆုံးဖြတ်။
+cheat.343	<b>Encryption က validation မဟုတ်</b> — WPA2 က radio hop ကို ကာကွယ်ပေမဲ့ ARP mapping ဒါမှမဟုတ် MQTT broker ကို ဘယ်တော့မှ မစစ်။
+cheat.344	<b>LPWAN က "နှေးတဲ့ broadband" မဟုတ်။</b> Throughput ကို coverage, battery life နဲ့ device တစ်ခုချင်း ကုန်ကျစရိတ်နဲ့ လဲတယ်။
+cheat.345	<b>Preamble က အလဟဿ မဟုတ်။</b> Duty-cycled receiver ကို packet ဖမ်းမိစေတယ်။
+cheat.346	<b>Fiber က "မျှသုံးမှု မရှိ" မဟုတ်။</b> Oversubscription က PON slot နဲ့ uplink ဆီ ရွေ့သွားတယ်။
+cheat.347	<b>BGP က shortest path မဟုတ်။</b> Policy system တစ်ခု။
+cheat.348	<b>MPLS label က address မဟုတ်,</b> MPLS VPN က encryption မဟုတ်။
+cheat.349	<b>High availability က redundancy သက်သက် မဟုတ်။</b> MTTR က MTBF လောက် အရေးကြီးတယ်။

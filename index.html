@@ -2099,165 +2099,165 @@ body.light .chip.on{color:#fff}
 
 <!-- ============ TERMS ============ -->
 <section class="tab" id="terms"><div class="wrap">
-  <h1 data-i18n="terms.001">Glossary</h1>
+  <h1>Glossary</h1>
   <input class="fld" id="acroF" placeholder="search… e.g. CAPWAP, PANA, OFDMA, margin" style="margin-top:14px">
   <div class="panel"><div class="tscroll"><table id="acroT">
-    <tr><th data-i18n="terms.002" style="width:104px">Short</th><th data-i18n="terms.003" style="width:270px">Long</th><th data-i18n="terms.004">What it actually means</th></tr>
-    <tr><td data-i18n="terms.005" class="mono ok">AP</td><td data-i18n="terms.006">Access Point</td><td data-i18n="terms.007">The central radio everyone connects through</td></tr>
-    <tr><td data-i18n="terms.008" class="mono ok">STA</td><td data-i18n="terms.009">Station</td><td data-i18n="terms.010">Any client device on the WLAN</td></tr>
-    <tr><td data-i18n="terms.011" class="mono ok">SSID</td><td data-i18n="terms.012">Service Set Identifier</td><td data-i18n="terms.013">The network name you see and pick</td></tr>
-    <tr><td data-i18n="terms.014" class="mono ok">BSS</td><td data-i18n="terms.015">Basic Service Set</td><td data-i18n="terms.016">One AP radio plus its associated clients</td></tr>
-    <tr><td data-i18n="terms.017" class="mono ok">BSSID</td><td data-i18n="terms.018">Basic Service Set Identifier</td><td data-i18n="terms.019">MAC address of that AP radio</td></tr>
-    <tr><td data-i18n="terms.020" class="mono ok">ESS</td><td data-i18n="terms.021">Extended Service Set</td><td data-i18n="terms.022">Many BSSs sharing one SSID — the basis of roaming</td></tr>
-    <tr><td data-i18n="terms.023" class="mono ok">DS</td><td data-i18n="terms.024">Distribution System</td><td data-i18n="terms.025">The wired backbone joining APs; source of the To/From DS bits</td></tr>
-    <tr><td data-i18n="terms.026" class="mono ok">MAC</td><td data-i18n="terms.027">Medium Access Control</td><td data-i18n="terms.028">Layer that decides who transmits (also: hardware address)</td></tr>
-    <tr><td data-i18n="terms.029" class="mono ok">PHY</td><td data-i18n="terms.030">Physical layer</td><td data-i18n="terms.031">Spectrum, coding, modulation, antennas</td></tr>
-    <tr><td data-i18n="terms.032" class="mono ok">FCS</td><td data-i18n="terms.033">Frame Check Sequence</td><td data-i18n="terms.034">CRC trailer that catches damaged frames</td></tr>
-    <tr><td data-i18n="terms.035" class="mono ok">MSDU / MPDU</td><td data-i18n="terms.036">MAC Service / Protocol Data Unit</td><td data-i18n="terms.037">Payload unit / full MAC frame — what aggregation packs together</td></tr>
-    <tr><td data-i18n="terms.038" class="mono ok">LLC / SNAP</td><td data-i18n="terms.039">Logical Link Control / Sub-Network Access Protocol</td><td data-i18n="terms.040">Encapsulation that says which protocol the payload is</td></tr>
-    <tr><td data-i18n="terms.041" class="mono ok">ARP</td><td data-i18n="terms.042">Address Resolution Protocol</td><td data-i18n="terms.043">Finds the MAC address for an IPv4 next hop</td></tr>
-    <tr><td data-i18n="terms.044" class="mono ok">NDP</td><td data-i18n="terms.045">Neighbor Discovery Protocol</td><td data-i18n="terms.046">IPv6's replacement for ARP, over ICMPv6</td></tr>
-    <tr><td data-i18n="terms.047" class="mono ok">DHCP</td><td data-i18n="terms.048">Dynamic Host Configuration Protocol</td><td data-i18n="terms.049">Hands out IP address, gateway, DNS</td></tr>
-    <tr><td data-i18n="terms.050" class="mono ok">VLAN</td><td data-i18n="terms.051">Virtual LAN</td><td data-i18n="terms.052">Logical segment; must stay consistent while roaming</td></tr>
-    <tr><td data-i18n="terms.053" class="mono ok">CAPWAP</td><td data-i18n="terms.054">Control And Provisioning of Wireless Access Points</td><td data-i18n="terms.055">AP ↔ controller protocol: control channel always, data tunnel optionally</td></tr>
-    <tr><td data-i18n="terms.056" class="mono ok">RRM</td><td data-i18n="terms.057">Radio Resource Management</td><td data-i18n="terms.058">Controller loop that tunes channels, power and load</td></tr>
-    <tr><td data-i18n="terms.059" class="mono ok">FAT / FIT AP</td><td data-i18n="terms.060">Autonomous / lightweight AP</td><td data-i18n="terms.061">Brain on the AP vs brain on the controller</td></tr>
-    <tr><td data-i18n="terms.062" class="mono ok">PoE / PSE / PD</td><td data-i18n="terms.063">Power over Ethernet / Sourcing Equipment / Powered Device</td><td data-i18n="terms.064">Power in the data cable / the giver / the receiver</td></tr>
-    <tr><td data-i18n="terms.065" class="mono ok">802.3af / at / bt</td><td data-i18n="terms.066">PoE / PoE+ / PoE++</td><td data-i18n="terms.067">Increasing power classes for APs</td></tr>
-    <tr><td data-i18n="terms.068" class="mono ok">RSSI</td><td data-i18n="terms.069">Received Signal Strength Indicator</td><td data-i18n="terms.070">How strong the received signal is, in dBm</td></tr>
-    <tr><td data-i18n="terms.071" class="mono ok">SNR</td><td data-i18n="terms.072">Signal-to-Noise Ratio</td><td data-i18n="terms.073">Signal loudness compared to background noise</td></tr>
-    <tr><td data-i18n="terms.074" class="mono ok">dBm / dBi</td><td data-i18n="terms.075">decibel-milliwatt / decibel-isotropic</td><td data-i18n="terms.076">Absolute power / antenna gain — both add and subtract cleanly</td></tr>
-    <tr><td data-i18n="terms.077" class="mono ok">MIMO / MU-MIMO</td><td data-i18n="terms.078">Multiple Input Multiple Output / Multi-User</td><td data-i18n="terms.079">Multi-antenna streams / serving several devices at once</td></tr>
-    <tr><td data-i18n="terms.080" class="mono ok">OFDM / OFDMA</td><td data-i18n="terms.081">Orthogonal Frequency Division Multiplexing (Multiple Access)</td><td data-i18n="terms.082">Many subcarriers / splitting them into per-user resource units</td></tr>
-    <tr><td data-i18n="terms.083" class="mono ok">QoS</td><td data-i18n="terms.084">Quality of Service</td><td data-i18n="terms.085">Priority lanes: voice, video, best-effort, background</td></tr>
-    <tr><td data-i18n="terms.086" class="mono ok">DFS</td><td data-i18n="terms.087">Dynamic Frequency Selection</td><td data-i18n="terms.088">5 GHz channel change to avoid radar</td></tr>
-    <tr><td class="mono ok">802.11k / v / r</td><td data-i18n="terms.089">Neighbor report / network-assisted steering / fast BSS transition</td><td data-i18n="terms.090">Find neighbours · get suggestions · roam without a full re-login</td></tr>
-    <tr><td data-i18n="terms.091" class="mono ok">PMK / OKC</td><td data-i18n="terms.092">Pairwise Master Key / Opportunistic Key Caching</td><td data-i18n="terms.093">Reused key material that shortens roaming</td></tr>
-    <tr><td data-i18n="terms.094" class="mono ok">WPA2 / WPA3</td><td data-i18n="terms.095">Wi-Fi Protected Access 2 / 3</td><td data-i18n="terms.096">Wi-Fi security generations; transition mode bridges them</td></tr>
-    <tr><td data-i18n="terms.097" class="mono ok">PSK</td><td data-i18n="terms.098">Pre-Shared Key</td><td data-i18n="terms.099">One Wi-Fi password shared by everyone</td></tr>
-    <tr><td data-i18n="terms.100" class="mono ok">EAP</td><td data-i18n="terms.101">Extensible Authentication Protocol</td><td data-i18n="terms.102">Framework that carries many different login methods</td></tr>
-    <tr><td class="mono ok">802.1X</td><td data-i18n="terms.103">Port-Based Network Access Control</td><td data-i18n="terms.104">Carries EAP over the link — enterprise Wi-Fi login</td></tr>
-    <tr><td data-i18n="terms.105" class="mono ok">PANA</td><td data-i18n="terms.106">Protocol for Carrying Authentication for Network Access</td><td data-i18n="terms.107">Carries EAP over UDP/IP (RFC 5191)</td></tr>
-    <tr><td data-i18n="terms.108" class="mono ok">PaC / PAA / EP</td><td data-i18n="terms.109">PANA Client / Authentication Agent / Enforcement Point</td><td data-i18n="terms.110">Who asks / who runs the login / who opens the gate</td></tr>
-    <tr><td data-i18n="terms.111" class="mono ok">AAA</td><td data-i18n="terms.112">Authentication, Authorization, Accounting</td><td data-i18n="terms.113">The identity back end — RADIUS or Diameter</td></tr>
-    <tr><td data-i18n="terms.114" class="mono ok">IEEE</td><td data-i18n="terms.115">Institute of Electrical and Electronics Engineers</td><td data-i18n="terms.116">Writes local-network standards (802 family)</td></tr>
-    <tr><td data-i18n="terms.117" class="mono ok">IETF</td><td data-i18n="terms.118">Internet Engineering Task Force</td><td data-i18n="terms.119">Writes internet protocol standards (RFCs)</td></tr>
-    <tr><td data-i18n="terms.120" class="mono ok">ITU</td><td data-i18n="terms.121">International Telecommunication Union</td><td data-i18n="terms.122">Coordinates world spectrum and telecom policy</td></tr>
-    <tr><td data-i18n="terms.123" class="mono ok">3GPP</td><td data-i18n="terms.124">3rd Generation Partnership Project</td><td data-i18n="terms.125">Cellular family: LTE, LTE-A, NB-IoT, LTE-M, 5G NR</td></tr>
-    <tr><td data-i18n="terms.126" class="mono ok">NB-IoT / LTE-M</td><td data-i18n="terms.127">Narrowband IoT / LTE for Machines</td><td data-i18n="terms.128">Low-power cellular profiles for sensors</td></tr>
-    <tr><td data-i18n="terms.129" class="mono ok">LPWAN</td><td data-i18n="terms.130">Low-Power Wide-Area Network</td><td data-i18n="terms.131">Unlicensed long-range, low-rate IoT networking</td></tr>
-    <tr><td data-i18n="terms.132" class="mono ok">MQTT</td><td data-i18n="terms.133">Message Queuing Telemetry Transport</td><td data-i18n="terms.134">Lightweight IoT publish/subscribe — needs working IP first</td></tr>
-    <tr><td data-i18n="terms.135" class="mono ok">Wi-Fi 6 / 6E / 7</td><td data-i18n="terms.136">802.11ax / ax in 6 GHz / 802.11be</td><td data-i18n="terms.137">Marketing names for the recent amendments</td></tr>
-    <tr><td data-i18n="terms.138" class="mono ok">η (eta)</td><td data-i18n="terms.139">Spectral efficiency</td><td data-i18n="terms.140">Rate per hertz — R divided by B</td></tr>
-    <tr><td data-i18n="terms.141" class="mono ok">Margin (M)</td><td data-i18n="terms.142">Coverage margin</td><td data-i18n="terms.143">Received power minus what the application needs</td></tr>
-    <tr><td data-i18n="terms.144" class="mono ok">Link budget</td><td data-i18n="terms.145">Received-power model</td><td data-i18n="terms.146">Add gains, subtract losses, see what arrives</td></tr>
-    <tr><td data-i18n="terms.147" class="mono ok">Sticky client</td><td>—</td><td data-i18n="terms.148">Device that refuses to leave a distant AP</td></tr>
-    <tr><td data-i18n="terms.149" class="mono ok">Hidden node</td><td>—</td><td data-i18n="terms.150">Two clients that hear the AP but not each other, so they collide</td></tr>
-    <tr><td data-i18n="terms.151" class="mono ok">Gratuitous ARP</td><td>—</td><td data-i18n="terms.152">Announcement: "this IP is now at this MAC"</td></tr>
-    <tr><td data-i18n="terms.153" class="mono ok">Proxy ARP</td><td>—</td><td data-i18n="terms.154">Infrastructure answers ARP on a client's behalf to save air time</td></tr>
-    <tr><td data-i18n="terms.155" class="mono ok">WEP</td><td data-i18n="terms.156">Wired Equivalent Privacy</td><td data-i18n="terms.157">Obsolete: RC4 + static key + 24-bit IV + CRC-32</td></tr>
-    <tr><td data-i18n="terms.158" class="mono ok">RC4</td><td data-i18n="terms.159">Rivest Cipher 4</td><td data-i18n="terms.160">Stream cipher used by WEP; keystream XORed with plaintext</td></tr>
-    <tr><td data-i18n="terms.161" class="mono ok">IV</td><td data-i18n="terms.162">Initialization Vector</td><td data-i18n="terms.163">Per-frame value mixed with the key — public, but must be large and unique</td></tr>
-    <tr><td data-i18n="terms.164" class="mono ok">XOR</td><td data-i18n="terms.165">Exclusive OR</td><td data-i18n="terms.166">The bitwise operation combining plaintext with the keystream</td></tr>
-    <tr><td data-i18n="terms.167" class="mono ok">CRC-32</td><td data-i18n="terms.168">Cyclic Redundancy Check</td><td data-i18n="terms.169">Error detection only — not tamper resistance</td></tr>
-    <tr><td data-i18n="terms.170" class="mono ok">TKIP</td><td data-i18n="terms.171">Temporal Key Integrity Protocol</td><td data-i18n="terms.172">The WEP→WPA2 bridge: per-packet key mixing on RC4 hardware</td></tr>
-    <tr><td data-i18n="terms.173" class="mono ok">AES</td><td data-i18n="terms.174">Advanced Encryption Standard</td><td data-i18n="terms.175">The block cipher underneath CCMP</td></tr>
-    <tr><td data-i18n="terms.176" class="mono ok">CCMP</td><td data-i18n="terms.177">Counter Mode with CBC-MAC Protocol</td><td data-i18n="terms.178">WPA2 frame protection: confidentiality + integrity + replay defence</td></tr>
-    <tr><td data-i18n="terms.179" class="mono ok">MIC</td><td data-i18n="terms.180">Message Integrity Code</td><td data-i18n="terms.181">Proves a message was made with the right key and not altered</td></tr>
-    <tr><td data-i18n="terms.182" class="mono ok">PMK</td><td data-i18n="terms.183">Pairwise Master Key</td><td data-i18n="terms.184">Master key from the passphrase or from EAP; never sent over the air</td></tr>
-    <tr><td data-i18n="terms.185" class="mono ok">PTK</td><td data-i18n="terms.186">Pairwise Transient Key</td><td data-i18n="terms.187">Per-session unicast key from PMK + both nonces + both MACs</td></tr>
-    <tr><td data-i18n="terms.188" class="mono ok">GTK</td><td data-i18n="terms.189">Group Temporal Key</td><td data-i18n="terms.190">Shared key for broadcast and multicast frames</td></tr>
-    <tr><td data-i18n="terms.191" class="mono ok">MSK</td><td data-i18n="terms.192">Master Session Key</td><td data-i18n="terms.193">Key material derived during EAP, from which the PMK comes</td></tr>
-    <tr><td data-i18n="terms.194" class="mono ok">ANonce / SNonce</td><td data-i18n="terms.195">Authenticator / Supplicant nonce</td><td data-i18n="terms.196">Each side's fresh random contribution to the PTK</td></tr>
-    <tr><td data-i18n="terms.197" class="mono ok">Nonce</td><td data-i18n="terms.198">Number used once</td><td data-i18n="terms.199">Makes every association derive different keys</td></tr>
-    <tr><td data-i18n="terms.200" class="mono ok">WPS</td><td data-i18n="terms.201">Wi-Fi Protected Setup</td><td data-i18n="terms.202">PIN or push-button onboarding — an alternate way in; disable it</td></tr>
-    <tr><td data-i18n="terms.203" class="mono ok">RADIUS</td><td data-i18n="terms.204">Remote Authentication Dial-In User Service</td><td data-i18n="terms.205">The enterprise authentication server that checks credentials</td></tr>
-    <tr><td data-i18n="terms.206" class="mono ok">RadSec</td><td data-i18n="terms.207">RADIUS over TLS</td><td data-i18n="terms.208">Protected transport instead of a plain shared secret</td></tr>
-    <tr><td data-i18n="terms.209" class="mono ok">EAPOL</td><td data-i18n="terms.210">EAP over LAN</td><td data-i18n="terms.211">How EAP travels over the wireless link to the AP</td></tr>
-    <tr><td data-i18n="terms.212" class="mono ok">EAP-TLS</td><td data-i18n="terms.213">EAP Transport Layer Security</td><td data-i18n="terms.214">Certificates on both sides — strongest mainstream choice</td></tr>
-    <tr><td data-i18n="terms.215" class="mono ok">PEAP</td><td data-i18n="terms.216">Protected EAP</td><td data-i18n="terms.217">Server cert builds a tunnel; password checked inside it</td></tr>
-    <tr><td data-i18n="terms.218" class="mono ok">EAP-TTLS</td><td data-i18n="terms.219">EAP Tunneled TLS</td><td data-i18n="terms.220">Like PEAP but with more flexible inner methods</td></tr>
-    <tr><td data-i18n="terms.221" class="mono ok">EAP-FAST</td><td data-i18n="terms.222">EAP Flexible Authentication via Secure Tunneling</td><td data-i18n="terms.223">Tunnel built from a PAC instead of certificates</td></tr>
-    <tr><td data-i18n="terms.224" class="mono ok">PAC</td><td data-i18n="terms.225">Protected Access Credential</td><td data-i18n="terms.226">The shared credential EAP-FAST provisions to clients</td></tr>
-    <tr><td data-i18n="terms.227" class="mono ok">PKI / CA</td><td data-i18n="terms.228">Public Key Infrastructure / Certificate Authority</td><td data-i18n="terms.229">Issues, renews and revokes the certificates the network trusts</td></tr>
-    <tr><td data-i18n="terms.230" class="mono ok">LDAP / AD</td><td data-i18n="terms.231">Lightweight Directory Access Protocol / Active Directory</td><td data-i18n="terms.232">Where user accounts and groups actually live</td></tr>
-    <tr><td data-i18n="terms.233" class="mono ok">MDM</td><td data-i18n="terms.234">Mobile Device Management</td><td data-i18n="terms.235">Pushes supplicant profiles and trust anchors to devices</td></tr>
-    <tr><td data-i18n="terms.236" class="mono ok">MFA</td><td data-i18n="terms.237">Multi-Factor Authentication</td><td data-i18n="terms.238">Extra proof beyond a password</td></tr>
-    <tr><td data-i18n="terms.239" class="mono ok">EDHOC</td><td data-i18n="terms.240">Ephemeral Diffie-Hellman Over COSE</td><td data-i18n="terms.241">Compact authenticated key exchange for constrained IoT devices</td></tr>
-    <tr><td data-i18n="terms.242" class="mono ok">COSE / CBOR</td><td data-i18n="terms.243">CBOR Object Signing and Encryption / Concise Binary Object Representation</td><td data-i18n="terms.244">Compact binary security objects for small devices</td></tr>
-    <tr><td data-i18n="terms.245" class="mono ok">OSCORE</td><td data-i18n="terms.246">Object Security for Constrained RESTful Environments</td><td data-i18n="terms.247">Protects CoAP messages end-to-end through proxies</td></tr>
-    <tr><td data-i18n="terms.248" class="mono ok">CoAP</td><td data-i18n="terms.249">Constrained Application Protocol</td><td data-i18n="terms.250">Lightweight REST-style protocol for IoT</td></tr>
-    <tr><td data-i18n="terms.251" class="mono ok">WIDS / WIPS</td><td data-i18n="terms.252">Wireless Intrusion Detection / Prevention System</td><td data-i18n="terms.253">Listens for rogue APs and spoofed frames / adds enforcement</td></tr>
-    <tr><td data-i18n="terms.254" class="mono ok">SPAN</td><td data-i18n="terms.255">Switched Port Analyzer (port mirroring)</td><td data-i18n="terms.256">Copies switch traffic to an analyzer port for capture</td></tr>
-    <tr><td data-i18n="terms.257" class="mono ok">DAI</td><td data-i18n="terms.258">Dynamic ARP Inspection</td><td data-i18n="terms.259">Switch feature that validates ARP replies against DHCP bindings</td></tr>
-    <tr><td data-i18n="terms.260" class="mono ok">Evil twin</td><td>—</td><td data-i18n="terms.261">Rogue AP advertising a familiar SSID to harvest credentials</td></tr>
-    <tr><td data-i18n="terms.262" class="mono ok">Blast radius</td><td>—</td><td data-i18n="terms.263">How far a single compromise can spread — what segmentation limits</td></tr>
+    <tr><th style="width:104px">Short</th><th style="width:270px">Long</th><th>What it actually means</th></tr>
+    <tr><td class="mono ok">AP</td><td>Access Point</td><td>The central radio everyone connects through</td></tr>
+    <tr><td class="mono ok">STA</td><td>Station</td><td>Any client device on the WLAN</td></tr>
+    <tr><td class="mono ok">SSID</td><td>Service Set Identifier</td><td>The network name you see and pick</td></tr>
+    <tr><td class="mono ok">BSS</td><td>Basic Service Set</td><td>One AP radio plus its associated clients</td></tr>
+    <tr><td class="mono ok">BSSID</td><td>Basic Service Set Identifier</td><td>MAC address of that AP radio</td></tr>
+    <tr><td class="mono ok">ESS</td><td>Extended Service Set</td><td>Many BSSs sharing one SSID — the basis of roaming</td></tr>
+    <tr><td class="mono ok">DS</td><td>Distribution System</td><td>The wired backbone joining APs; source of the To/From DS bits</td></tr>
+    <tr><td class="mono ok">MAC</td><td>Medium Access Control</td><td>Layer that decides who transmits (also: hardware address)</td></tr>
+    <tr><td class="mono ok">PHY</td><td>Physical layer</td><td>Spectrum, coding, modulation, antennas</td></tr>
+    <tr><td class="mono ok">FCS</td><td>Frame Check Sequence</td><td>CRC trailer that catches damaged frames</td></tr>
+    <tr><td class="mono ok">MSDU / MPDU</td><td>MAC Service / Protocol Data Unit</td><td>Payload unit / full MAC frame — what aggregation packs together</td></tr>
+    <tr><td class="mono ok">LLC / SNAP</td><td>Logical Link Control / Sub-Network Access Protocol</td><td>Encapsulation that says which protocol the payload is</td></tr>
+    <tr><td class="mono ok">ARP</td><td>Address Resolution Protocol</td><td>Finds the MAC address for an IPv4 next hop</td></tr>
+    <tr><td class="mono ok">NDP</td><td>Neighbor Discovery Protocol</td><td>IPv6's replacement for ARP, over ICMPv6</td></tr>
+    <tr><td class="mono ok">DHCP</td><td>Dynamic Host Configuration Protocol</td><td>Hands out IP address, gateway, DNS</td></tr>
+    <tr><td class="mono ok">VLAN</td><td>Virtual LAN</td><td>Logical segment; must stay consistent while roaming</td></tr>
+    <tr><td class="mono ok">CAPWAP</td><td>Control And Provisioning of Wireless Access Points</td><td>AP ↔ controller protocol: control channel always, data tunnel optionally</td></tr>
+    <tr><td class="mono ok">RRM</td><td>Radio Resource Management</td><td>Controller loop that tunes channels, power and load</td></tr>
+    <tr><td class="mono ok">FAT / FIT AP</td><td>Autonomous / lightweight AP</td><td>Brain on the AP vs brain on the controller</td></tr>
+    <tr><td class="mono ok">PoE / PSE / PD</td><td>Power over Ethernet / Sourcing Equipment / Powered Device</td><td>Power in the data cable / the giver / the receiver</td></tr>
+    <tr><td class="mono ok">802.3af / at / bt</td><td>PoE / PoE+ / PoE++</td><td>Increasing power classes for APs</td></tr>
+    <tr><td class="mono ok">RSSI</td><td>Received Signal Strength Indicator</td><td>How strong the received signal is, in dBm</td></tr>
+    <tr><td class="mono ok">SNR</td><td>Signal-to-Noise Ratio</td><td>Signal loudness compared to background noise</td></tr>
+    <tr><td class="mono ok">dBm / dBi</td><td>decibel-milliwatt / decibel-isotropic</td><td>Absolute power / antenna gain — both add and subtract cleanly</td></tr>
+    <tr><td class="mono ok">MIMO / MU-MIMO</td><td>Multiple Input Multiple Output / Multi-User</td><td>Multi-antenna streams / serving several devices at once</td></tr>
+    <tr><td class="mono ok">OFDM / OFDMA</td><td>Orthogonal Frequency Division Multiplexing (Multiple Access)</td><td>Many subcarriers / splitting them into per-user resource units</td></tr>
+    <tr><td class="mono ok">QoS</td><td>Quality of Service</td><td>Priority lanes: voice, video, best-effort, background</td></tr>
+    <tr><td class="mono ok">DFS</td><td>Dynamic Frequency Selection</td><td>5 GHz channel change to avoid radar</td></tr>
+    <tr><td class="mono ok">802.11k / v / r</td><td>Neighbor report / network-assisted steering / fast BSS transition</td><td>Find neighbours · get suggestions · roam without a full re-login</td></tr>
+    <tr><td class="mono ok">PMK / OKC</td><td>Pairwise Master Key / Opportunistic Key Caching</td><td>Reused key material that shortens roaming</td></tr>
+    <tr><td class="mono ok">WPA2 / WPA3</td><td>Wi-Fi Protected Access 2 / 3</td><td>Wi-Fi security generations; transition mode bridges them</td></tr>
+    <tr><td class="mono ok">PSK</td><td>Pre-Shared Key</td><td>One Wi-Fi password shared by everyone</td></tr>
+    <tr><td class="mono ok">EAP</td><td>Extensible Authentication Protocol</td><td>Framework that carries many different login methods</td></tr>
+    <tr><td class="mono ok">802.1X</td><td>Port-Based Network Access Control</td><td>Carries EAP over the link — enterprise Wi-Fi login</td></tr>
+    <tr><td class="mono ok">PANA</td><td>Protocol for Carrying Authentication for Network Access</td><td>Carries EAP over UDP/IP (RFC 5191)</td></tr>
+    <tr><td class="mono ok">PaC / PAA / EP</td><td>PANA Client / Authentication Agent / Enforcement Point</td><td>Who asks / who runs the login / who opens the gate</td></tr>
+    <tr><td class="mono ok">AAA</td><td>Authentication, Authorization, Accounting</td><td>The identity back end — RADIUS or Diameter</td></tr>
+    <tr><td class="mono ok">IEEE</td><td>Institute of Electrical and Electronics Engineers</td><td>Writes local-network standards (802 family)</td></tr>
+    <tr><td class="mono ok">IETF</td><td>Internet Engineering Task Force</td><td>Writes internet protocol standards (RFCs)</td></tr>
+    <tr><td class="mono ok">ITU</td><td>International Telecommunication Union</td><td>Coordinates world spectrum and telecom policy</td></tr>
+    <tr><td class="mono ok">3GPP</td><td>3rd Generation Partnership Project</td><td>Cellular family: LTE, LTE-A, NB-IoT, LTE-M, 5G NR</td></tr>
+    <tr><td class="mono ok">NB-IoT / LTE-M</td><td>Narrowband IoT / LTE for Machines</td><td>Low-power cellular profiles for sensors</td></tr>
+    <tr><td class="mono ok">LPWAN</td><td>Low-Power Wide-Area Network</td><td>Unlicensed long-range, low-rate IoT networking</td></tr>
+    <tr><td class="mono ok">MQTT</td><td>Message Queuing Telemetry Transport</td><td>Lightweight IoT publish/subscribe — needs working IP first</td></tr>
+    <tr><td class="mono ok">Wi-Fi 6 / 6E / 7</td><td>802.11ax / ax in 6 GHz / 802.11be</td><td>Marketing names for the recent amendments</td></tr>
+    <tr><td class="mono ok">η (eta)</td><td>Spectral efficiency</td><td>Rate per hertz — R divided by B</td></tr>
+    <tr><td class="mono ok">Margin (M)</td><td>Coverage margin</td><td>Received power minus what the application needs</td></tr>
+    <tr><td class="mono ok">Link budget</td><td>Received-power model</td><td>Add gains, subtract losses, see what arrives</td></tr>
+    <tr><td class="mono ok">Sticky client</td><td>—</td><td>Device that refuses to leave a distant AP</td></tr>
+    <tr><td class="mono ok">Hidden node</td><td>—</td><td>Two clients that hear the AP but not each other, so they collide</td></tr>
+    <tr><td class="mono ok">Gratuitous ARP</td><td>—</td><td>Announcement: "this IP is now at this MAC"</td></tr>
+    <tr><td class="mono ok">Proxy ARP</td><td>—</td><td>Infrastructure answers ARP on a client's behalf to save air time</td></tr>
+    <tr><td class="mono ok">WEP</td><td>Wired Equivalent Privacy</td><td>Obsolete: RC4 + static key + 24-bit IV + CRC-32</td></tr>
+    <tr><td class="mono ok">RC4</td><td>Rivest Cipher 4</td><td>Stream cipher used by WEP; keystream XORed with plaintext</td></tr>
+    <tr><td class="mono ok">IV</td><td>Initialization Vector</td><td>Per-frame value mixed with the key — public, but must be large and unique</td></tr>
+    <tr><td class="mono ok">XOR</td><td>Exclusive OR</td><td>The bitwise operation combining plaintext with the keystream</td></tr>
+    <tr><td class="mono ok">CRC-32</td><td>Cyclic Redundancy Check</td><td>Error detection only — not tamper resistance</td></tr>
+    <tr><td class="mono ok">TKIP</td><td>Temporal Key Integrity Protocol</td><td>The WEP→WPA2 bridge: per-packet key mixing on RC4 hardware</td></tr>
+    <tr><td class="mono ok">AES</td><td>Advanced Encryption Standard</td><td>The block cipher underneath CCMP</td></tr>
+    <tr><td class="mono ok">CCMP</td><td>Counter Mode with CBC-MAC Protocol</td><td>WPA2 frame protection: confidentiality + integrity + replay defence</td></tr>
+    <tr><td class="mono ok">MIC</td><td>Message Integrity Code</td><td>Proves a message was made with the right key and not altered</td></tr>
+    <tr><td class="mono ok">PMK</td><td>Pairwise Master Key</td><td>Master key from the passphrase or from EAP; never sent over the air</td></tr>
+    <tr><td class="mono ok">PTK</td><td>Pairwise Transient Key</td><td>Per-session unicast key from PMK + both nonces + both MACs</td></tr>
+    <tr><td class="mono ok">GTK</td><td>Group Temporal Key</td><td>Shared key for broadcast and multicast frames</td></tr>
+    <tr><td class="mono ok">MSK</td><td>Master Session Key</td><td>Key material derived during EAP, from which the PMK comes</td></tr>
+    <tr><td class="mono ok">ANonce / SNonce</td><td>Authenticator / Supplicant nonce</td><td>Each side's fresh random contribution to the PTK</td></tr>
+    <tr><td class="mono ok">Nonce</td><td>Number used once</td><td>Makes every association derive different keys</td></tr>
+    <tr><td class="mono ok">WPS</td><td>Wi-Fi Protected Setup</td><td>PIN or push-button onboarding — an alternate way in; disable it</td></tr>
+    <tr><td class="mono ok">RADIUS</td><td>Remote Authentication Dial-In User Service</td><td>The enterprise authentication server that checks credentials</td></tr>
+    <tr><td class="mono ok">RadSec</td><td>RADIUS over TLS</td><td>Protected transport instead of a plain shared secret</td></tr>
+    <tr><td class="mono ok">EAPOL</td><td>EAP over LAN</td><td>How EAP travels over the wireless link to the AP</td></tr>
+    <tr><td class="mono ok">EAP-TLS</td><td>EAP Transport Layer Security</td><td>Certificates on both sides — strongest mainstream choice</td></tr>
+    <tr><td class="mono ok">PEAP</td><td>Protected EAP</td><td>Server cert builds a tunnel; password checked inside it</td></tr>
+    <tr><td class="mono ok">EAP-TTLS</td><td>EAP Tunneled TLS</td><td>Like PEAP but with more flexible inner methods</td></tr>
+    <tr><td class="mono ok">EAP-FAST</td><td>EAP Flexible Authentication via Secure Tunneling</td><td>Tunnel built from a PAC instead of certificates</td></tr>
+    <tr><td class="mono ok">PAC</td><td>Protected Access Credential</td><td>The shared credential EAP-FAST provisions to clients</td></tr>
+    <tr><td class="mono ok">PKI / CA</td><td>Public Key Infrastructure / Certificate Authority</td><td>Issues, renews and revokes the certificates the network trusts</td></tr>
+    <tr><td class="mono ok">LDAP / AD</td><td>Lightweight Directory Access Protocol / Active Directory</td><td>Where user accounts and groups actually live</td></tr>
+    <tr><td class="mono ok">MDM</td><td>Mobile Device Management</td><td>Pushes supplicant profiles and trust anchors to devices</td></tr>
+    <tr><td class="mono ok">MFA</td><td>Multi-Factor Authentication</td><td>Extra proof beyond a password</td></tr>
+    <tr><td class="mono ok">EDHOC</td><td>Ephemeral Diffie-Hellman Over COSE</td><td>Compact authenticated key exchange for constrained IoT devices</td></tr>
+    <tr><td class="mono ok">COSE / CBOR</td><td>CBOR Object Signing and Encryption / Concise Binary Object Representation</td><td>Compact binary security objects for small devices</td></tr>
+    <tr><td class="mono ok">OSCORE</td><td>Object Security for Constrained RESTful Environments</td><td>Protects CoAP messages end-to-end through proxies</td></tr>
+    <tr><td class="mono ok">CoAP</td><td>Constrained Application Protocol</td><td>Lightweight REST-style protocol for IoT</td></tr>
+    <tr><td class="mono ok">WIDS / WIPS</td><td>Wireless Intrusion Detection / Prevention System</td><td>Listens for rogue APs and spoofed frames / adds enforcement</td></tr>
+    <tr><td class="mono ok">SPAN</td><td>Switched Port Analyzer (port mirroring)</td><td>Copies switch traffic to an analyzer port for capture</td></tr>
+    <tr><td class="mono ok">DAI</td><td>Dynamic ARP Inspection</td><td>Switch feature that validates ARP replies against DHCP bindings</td></tr>
+    <tr><td class="mono ok">Evil twin</td><td>—</td><td>Rogue AP advertising a familiar SSID to harvest credentials</td></tr>
+    <tr><td class="mono ok">Blast radius</td><td>—</td><td>How far a single compromise can spread — what segmentation limits</td></tr>
   </table></div></div>
 </div></section>
 
 <!-- ============ ASSIGNMENTS ============ -->
 <section class="tab" id="asg"><div class="wrap">
-  <h1 data-i18n="asg.001">Assignments</h1>
+  <h1>Assignments</h1>
   
 
   <div class="panel pg">
-    <div class="ph"><span class="badge gr">A1</span><h2 data-i18n="asg.002">Chapter 1 · Problem 1</h2><span class="badge gr right">SUBMITTED</span></div>
-    <p data-i18n="asg.003" class="sub2">Due September 6, 2026 · rule: answer only one problem from the end of the chapter.</p>
-    <div data-i18n="asg.004" class="tldr" style="border-left-color:var(--gr)">How Infrastructure and Ad Hoc wireless architectures differ in Coordination, Scalability, and Security</div>
-    <p data-i18n="asg.005"><b>Infrastructure mode:</b> Infrastructure mode is a wireless network architecture. All the devices connect and communicate through a central access point. APs are central coordinators that control, coordinate traffic, and connect user devices to the internet.</p>
-    <p data-i18n="asg.006"><b>Ad Hoc mode:</b> Ad hoc mode is also a wireless network architecture. All the devices that are in ad hoc mode talk to each other (peer to peer, equal peers). There is no centralized coordinator in Ad Hoc mode, so it is distributed coordination.</p>
-    <p data-i18n="asg.007">These two architectures differ in three ways: <b>Coordination, Scalability, and Security.</b></p>
-    <h4 data-i18n="asg.008">Coordination</h4>
-    <p data-i18n="asg.009">Infrastructure mode uses centralized coordination through an AP (access point). This acts as controller. Every device needs to communicate through the AP.</p>
-    <p data-i18n="asg.010">Ad Hoc mode uses distributed coordination. There is no medium or centralized controllers. Devices communicate directly to each other. Since there is no central authority, all devices are equal peers.</p>
-    <h4 data-i18n="asg.011">Scalability</h4>
-    <p data-i18n="asg.012">Infrastructure mode scales efficiently by adding more APs, which means it can expand the capacity. APs can serve many devices simultaneously. Expand the capacity and coverage — more users, more efficient.</p>
-    <p data-i18n="asg.013">In Ad Hoc mode, it scales very poorly because there is no central coordinator to manage. Adding more and more devices will become more complex and hard to manage with growing numbers of devices.</p>
-    <h4 data-i18n="asg.014">Security</h4>
-    <p data-i18n="asg.015">Infrastructure mode allows security policies, protocols, restrictions, and is controlled by a centralized controller, so access control and monitoring are easier than in Ad Hoc mode, where there is no central controller and only devices talking to each other. Which means it can be eavesdropped and has no access controls.</p>
-    <p data-i18n="asg.016">If we view both modes from a security point of view, there is no perfect mode. Even in infrastructure mode, someone can still control the controller. This is called a <b>"single point of failure"</b>.</p>
-    <div data-i18n="asg.017" class="box wild"><b>Textbook backing</b>Table 1.2 supports every point: coordination (centralized vs distributed), management at scale, and typical uses (enterprise Wi-Fi and cellular vs emergency, tactical and temporary networks).</div>
+    <div class="ph"><span class="badge gr">A1</span><h2>Chapter 1 · Problem 1</h2><span class="badge gr right">SUBMITTED</span></div>
+    <p class="sub2">Due September 6, 2026 · rule: answer only one problem from the end of the chapter.</p>
+    <div class="tldr" style="border-left-color:var(--gr)">How Infrastructure and Ad Hoc wireless architectures differ in Coordination, Scalability, and Security</div>
+    <p><b>Infrastructure mode:</b> Infrastructure mode is a wireless network architecture. All the devices connect and communicate through a central access point. APs are central coordinators that control, coordinate traffic, and connect user devices to the internet.</p>
+    <p><b>Ad Hoc mode:</b> Ad hoc mode is also a wireless network architecture. All the devices that are in ad hoc mode talk to each other (peer to peer, equal peers). There is no centralized coordinator in Ad Hoc mode, so it is distributed coordination.</p>
+    <p>These two architectures differ in three ways: <b>Coordination, Scalability, and Security.</b></p>
+    <h4>Coordination</h4>
+    <p>Infrastructure mode uses centralized coordination through an AP (access point). This acts as controller. Every device needs to communicate through the AP.</p>
+    <p>Ad Hoc mode uses distributed coordination. There is no medium or centralized controllers. Devices communicate directly to each other. Since there is no central authority, all devices are equal peers.</p>
+    <h4>Scalability</h4>
+    <p>Infrastructure mode scales efficiently by adding more APs, which means it can expand the capacity. APs can serve many devices simultaneously. Expand the capacity and coverage — more users, more efficient.</p>
+    <p>In Ad Hoc mode, it scales very poorly because there is no central coordinator to manage. Adding more and more devices will become more complex and hard to manage with growing numbers of devices.</p>
+    <h4>Security</h4>
+    <p>Infrastructure mode allows security policies, protocols, restrictions, and is controlled by a centralized controller, so access control and monitoring are easier than in Ad Hoc mode, where there is no central controller and only devices talking to each other. Which means it can be eavesdropped and has no access controls.</p>
+    <p>If we view both modes from a security point of view, there is no perfect mode. Even in infrastructure mode, someone can still control the controller. This is called a <b>"single point of failure"</b>.</p>
+    <div class="box wild"><b>Textbook backing</b>Table 1.2 supports every point: coordination (centralized vs distributed), management at scale, and typical uses (enterprise Wi-Fi and cellular vs emergency, tactical and temporary networks).</div>
   </div>
 
   <div class="panel pa">
-    <div class="ph"><span class="badge am">A2</span><h2 data-i18n="asg.018">Chapter 2 · pick one of five</h2><span class="badge am right">NOT DECIDED</span></div>
+    <div class="ph"><span class="badge am">A2</span><h2>Chapter 2 · pick one of five</h2><span class="badge am right">NOT DECIDED</span></div>
     <div class="tscroll"><table>
-      <tr><th style="width:38px">#</th><th data-i18n="asg.019">Problem</th><th data-i18n="asg.020">Style</th><th data-i18n="asg.021">Effort</th><th data-i18n="asg.022">Math</th></tr>
-      <tr><td class="mono ok">1</td><td data-i18n="asg.023">Compare IEEE, IETF, ITU</td><td data-i18n="asg.024">Compare 3 things — same shape as your A1</td><td data-i18n="asg.025" class="ok">low–med</td><td data-i18n="asg.026">no</td></tr>
-      <tr><td class="mono">2</td><td data-i18n="asg.027">Wider channels ≠ better utilisation (η = R/B)</td><td data-i18n="asg.028">Explain with an equation</td><td data-i18n="asg.029" class="wn">medium</td><td data-i18n="asg.030" class="wn">light</td></tr>
-      <tr><td class="mono">3</td><td data-i18n="asg.031">Two trade-offs of backward compatibility</td><td data-i18n="asg.032">Discuss two trade-offs</td><td data-i18n="asg.033" class="ok">low–med</td><td data-i18n="asg.034">no</td></tr>
-      <tr><td class="mono">4</td><td data-i18n="asg.035">Why certification alliances still matter</td><td data-i18n="asg.036">Short argument</td><td data-i18n="asg.037" class="ok">low</td><td data-i18n="asg.038">no</td></tr>
-      <tr><td class="mono">5</td><td data-i18n="asg.039">Standards choice per campus service</td><td data-i18n="asg.040">Applied scenario</td><td data-i18n="asg.041" class="wn">medium</td><td data-i18n="asg.042">no</td></tr>
+      <tr><th style="width:38px">#</th><th>Problem</th><th>Style</th><th>Effort</th><th>Math</th></tr>
+      <tr><td class="mono ok">1</td><td>Compare IEEE, IETF, ITU</td><td>Compare 3 things — same shape as your A1</td><td class="ok">low–med</td><td>no</td></tr>
+      <tr><td class="mono">2</td><td>Wider channels ≠ better utilisation (η = R/B)</td><td>Explain with an equation</td><td class="wn">medium</td><td class="wn">light</td></tr>
+      <tr><td class="mono">3</td><td>Two trade-offs of backward compatibility</td><td>Discuss two trade-offs</td><td class="ok">low–med</td><td>no</td></tr>
+      <tr><td class="mono">4</td><td>Why certification alliances still matter</td><td>Short argument</td><td class="ok">low</td><td>no</td></tr>
+      <tr><td class="mono">5</td><td>Standards choice per campus service</td><td>Applied scenario</td><td class="wn">medium</td><td>no</td></tr>
     </table></div>
-    <div data-i18n="asg.043" class="box wild"><b>Suggestion</b><b>Problem 1</b> mirrors your A1 structure exactly — define each body, then compare across aspects. Lowest risk, and you already write that shape well. <b>Problem 5</b> is the most interesting if you want an applied answer. Your call.</div>
-    <details><summary data-i18n="asg.044">▸ outline — 1 · IEEE vs IETF vs ITU</summary><div class="dbody"><p data-i18n="asg.045">Define each body → compare on three aspects (which layer of the stack they govern, what kind of output they produce, how wide their authority reaches) → close with the insight that interoperability fails at the <b>borders</b> between organisations, not inside one rulebook.</p></div></details>
-    <details><summary data-i18n="asg.046">▸ outline — 2 · wider channels vs utilisation</summary><div class="dbody"><p data-i18n="asg.047">State η = R/B → numeric demo (600/80 = 7.5 vs 800/160 = 5) → explain why R does not scale with B: contention, overhead, mixed clients, fewer reusable channels → conclude that efficiency comes from OFDMA and scheduling, not width.</p></div></details>
-    <details><summary data-i18n="asg.048">▸ outline — 3 · backward compatibility trade-offs</summary><div class="dbody"><p data-i18n="asg.049">Trade-off 1 — air time: legacy low rates occupy the channel far longer and drag aggregate throughput. Trade-off 2 — security floor: old clients force WPA2 or transition modes. Close with "judge standards by transition cost, not lab numbers."</p></div></details>
-    <details><summary data-i18n="asg.050">▸ outline — 4 · why alliances still matter</summary><div class="dbody"><p data-i18n="asg.051">Standards keep optional features and modes → two products claiming the same standard can differ → alliances define testable must-pass subsets → predictable behaviour and procurement trust. Use the two-802.11ax-products example.</p></div></details>
-    <details><summary data-i18n="asg.052">▸ outline — 5 · campus standard selection</summary><div class="dbody"><p data-i18n="asg.053">Lecture halls → 802.11ax-class (OFDMA handles synchronised crowds) · basement sensors → IoT standard (battery life and deep coverage dominate) · mobile security staff → cellular (managed wide-area roaming). Close: capability ≠ suitability.</p></div></details>
+    <div class="box wild"><b>Suggestion</b><b>Problem 1</b> mirrors your A1 structure exactly — define each body, then compare across aspects. Lowest risk, and you already write that shape well. <b>Problem 5</b> is the most interesting if you want an applied answer. Your call.</div>
+    <details><summary>▸ outline — 1 · IEEE vs IETF vs ITU</summary><div class="dbody"><p>Define each body → compare on three aspects (which layer of the stack they govern, what kind of output they produce, how wide their authority reaches) → close with the insight that interoperability fails at the <b>borders</b> between organisations, not inside one rulebook.</p></div></details>
+    <details><summary>▸ outline — 2 · wider channels vs utilisation</summary><div class="dbody"><p>State η = R/B → numeric demo (600/80 = 7.5 vs 800/160 = 5) → explain why R does not scale with B: contention, overhead, mixed clients, fewer reusable channels → conclude that efficiency comes from OFDMA and scheduling, not width.</p></div></details>
+    <details><summary>▸ outline — 3 · backward compatibility trade-offs</summary><div class="dbody"><p>Trade-off 1 — air time: legacy low rates occupy the channel far longer and drag aggregate throughput. Trade-off 2 — security floor: old clients force WPA2 or transition modes. Close with "judge standards by transition cost, not lab numbers."</p></div></details>
+    <details><summary>▸ outline — 4 · why alliances still matter</summary><div class="dbody"><p>Standards keep optional features and modes → two products claiming the same standard can differ → alliances define testable must-pass subsets → predictable behaviour and procurement trust. Use the two-802.11ax-products example.</p></div></details>
+    <details><summary>▸ outline — 5 · campus standard selection</summary><div class="dbody"><p>Lecture halls → 802.11ax-class (OFDMA handles synchronised crowds) · basement sensors → IoT standard (battery life and deep coverage dominate) · mobile security staff → cellular (managed wide-area roaming). Close: capability ≠ suitability.</p></div></details>
   </div>
 
   <div class="panel">
-    <div class="ph"><span class="badge cy">A3 / A4 / A5</span><h2 data-i18n="asg.054">If the same format continues</h2></div>
-    <p data-i18n="asg.055">Chapter 3 has <b>6</b> exercises, Chapter 4 has <b>5</b>, Chapter 5 has <b>6</b>. Hints and outlines for every one are already inside their chapter sections — open <b>3.3</b>, <b>4.3</b> and <b>5.4</b> and expand the exercise blocks at the bottom.</p>
-    <div data-i18n="asg.056" class="box rl"><b>Fastest picks if you want the A1 shape again</b>Ch 3 → problem 3 (802.1X vs PSK: define both, compare on security and manageability) or problem 4 (four PANA roles, one paragraph each). Ch 4 → problem 2 (a requirements checklist, which is a list not an essay) or problem 4 (why signal strength alone isn't good design). Ch 5 → problem 1 (classify three attacks passive/active — define both, then three short justifications: identical structure to your A1) or problem 2 (Eq 5.1 and segmentation, which is one clean idea).</div>
-    <details><summary data-i18n="asg.057">▸ A5 candidate outlines — chapter 5</summary><div class="dbody">
-      <p data-i18n="asg.058"><b>1 · Classify three attacks.</b> Define passive (attacker never transmits) vs active (injects, modifies or suppresses). Then: eavesdropping/traffic analysis = passive; deauthentication abuse = active; evil twin or ARP spoofing = active. Close with why passive is harder to detect and why it feeds later active attacks.</p>
-      <p data-i18n="asg.059"><b>2 · Eq 5.1 and segmentation.</b> Risk = Threat × Vulnerability × Impact. Segmentation leaves Threat and Vulnerability untouched but cuts <b>Impact</b> by limiting the blast radius, so residual risk falls. Use the hospital example.</p>
-      <p data-i18n="asg.060"><b>3 · Rogue-AP monitoring plan.</b> Sensors + baselines + correlation (wired-port state, controller inventory, certificate failures, switch auth logs) + classification categories + playbooks + tuning to avoid alert fatigue.</p>
-      <p data-i18n="asg.061"><b>4 · Certificates as architecture.</b> They decide whether an evil twin can harvest credentials, whether revocation works, and how much trust the network can place in an endpoint — so issuance, renewal, revocation and trust-anchor distribution are architectural, not clerical.</p>
-      <p data-i18n="asg.062"><b>5 · Evil-twin response outline.</b> Detect → contain narrowly → preserve evidence → recover (rotate credentials, re-onboard, verify coverage) → review. Note the containment trade-off: broad shutdowns also kill voice and building systems.</p>
-      <p data-i18n="asg.063"><b>6 · PAA and EP on separate devices.</b> Authenticate and integrity/replay-protect their exchange of identity, authorization state, filters and keys; add least-privilege filtering, session expiry, monitoring, and a PaC–EP security association if the data plane needs protection.</p>
+    <div class="ph"><span class="badge cy">A3 / A4 / A5</span><h2>If the same format continues</h2></div>
+    <p>Chapter 3 has <b>6</b> exercises, Chapter 4 has <b>5</b>, Chapter 5 has <b>6</b>. Hints and outlines for every one are already inside their chapter sections — open <b>3.3</b>, <b>4.3</b> and <b>5.4</b> and expand the exercise blocks at the bottom.</p>
+    <div class="box rl"><b>Fastest picks if you want the A1 shape again</b>Ch 3 → problem 3 (802.1X vs PSK: define both, compare on security and manageability) or problem 4 (four PANA roles, one paragraph each). Ch 4 → problem 2 (a requirements checklist, which is a list not an essay) or problem 4 (why signal strength alone isn't good design). Ch 5 → problem 1 (classify three attacks passive/active — define both, then three short justifications: identical structure to your A1) or problem 2 (Eq 5.1 and segmentation, which is one clean idea).</div>
+    <details><summary>▸ A5 candidate outlines — chapter 5</summary><div class="dbody">
+      <p><b>1 · Classify three attacks.</b> Define passive (attacker never transmits) vs active (injects, modifies or suppresses). Then: eavesdropping/traffic analysis = passive; deauthentication abuse = active; evil twin or ARP spoofing = active. Close with why passive is harder to detect and why it feeds later active attacks.</p>
+      <p><b>2 · Eq 5.1 and segmentation.</b> Risk = Threat × Vulnerability × Impact. Segmentation leaves Threat and Vulnerability untouched but cuts <b>Impact</b> by limiting the blast radius, so residual risk falls. Use the hospital example.</p>
+      <p><b>3 · Rogue-AP monitoring plan.</b> Sensors + baselines + correlation (wired-port state, controller inventory, certificate failures, switch auth logs) + classification categories + playbooks + tuning to avoid alert fatigue.</p>
+      <p><b>4 · Certificates as architecture.</b> They decide whether an evil twin can harvest credentials, whether revocation works, and how much trust the network can place in an endpoint — so issuance, renewal, revocation and trust-anchor distribution are architectural, not clerical.</p>
+      <p><b>5 · Evil-twin response outline.</b> Detect → contain narrowly → preserve evidence → recover (rotate credentials, re-onboard, verify coverage) → review. Note the containment trade-off: broad shutdowns also kill voice and building systems.</p>
+      <p><b>6 · PAA and EP on separate devices.</b> Authenticate and integrity/replay-protect their exchange of identity, authorization state, filters and keys; add least-privilege filtering, session expiry, monitoring, and a PaC–EP security association if the data plane needs protection.</p>
     </div></details>
   </div>
 
   <div class="panel p6">
-    <div class="ph"><span class="badge sk">A6 / A7 / A8</span><h2 data-i18n="asg.064">Chapters 6, 7, 8 · one problem each</h2></div>
-    <p data-i18n="asg.065" class="sub2">One problem per chapter.</p>
-    <details><summary data-i18n="asg.066">▸ Ch 6 · problem 1 · duty cycling and sensor lifetime</summary><div class="dbody"><p data-i18n="asg.067">State Eq 6.1 (L = E/Pavg) and say what each term means → duty cycling keeps the radio asleep most of the time so Pavg drops and L rises → give a numeric case (0.1% active gives about 6 years, 1% gives about 0.7 years with the same battery) → limits: sleep current is a floor, retries and long listening windows raise Pavg again, so coverage margin and few ACKs protect the lifetime.</p></div></details>
-    <details><summary data-i18n="asg.068">▸ Ch 7 · problem 3 · eBGP vs iBGP and route reflectors</summary><div class="dbody"><p data-i18n="asg.069">eBGP runs between different ASes and applies business policy; iBGP runs inside one AS to carry external routes to routers that need them → iBGP does not pass a route from one iBGP peer to another, so it needs a full mesh of about n(n−1)/2 sessions → route reflectors reflect routes to clients, so far fewer sessions in a large AS → cost: reflector placement and policy influence which paths clients see.</p></div></details>
-    <details><summary data-i18n="asg.070">▸ Ch 8 · problem 1 · Eq 8.1 and faster repair</summary><div class="dbody"><p data-i18n="asg.071">A = MTBF/(MTBF+MTTR) → MTTR is in the denominator, so shorter repair raises A → example: MTBF 2000 h, MTTR 8 h gives 99.60%, MTTR 2 h gives 99.90%, about four times less downtime → ways to cut MTTR (spares, documentation, alarm correlation, repair workflow) → compare with buying redundancy and conclude both help but repair investment works on every fault type.</p></div></details>
-    <div data-i18n="asg.072" class="box rl"><b>Other quick candidates</b>Ch 6 → problem 3 (why uplink is favoured). Ch 7 → problem 2 (Eq 7.1, uplink not upgraded) or 6 (push, swap, pop). Ch 8 → problem 5 (readiness checklist). Each is one clear paragraph plus a small numeric or diagram example.</div>
+    <div class="ph"><span class="badge sk">A6 / A7 / A8</span><h2>Chapters 6, 7, 8 · one problem each</h2></div>
+    <p class="sub2">One problem per chapter.</p>
+    <details><summary>▸ Ch 6 · problem 1 · duty cycling and sensor lifetime</summary><div class="dbody"><p>State Eq 6.1 (L = E/Pavg) and say what each term means → duty cycling keeps the radio asleep most of the time so Pavg drops and L rises → give a numeric case (0.1% active gives about 6 years, 1% gives about 0.7 years with the same battery) → limits: sleep current is a floor, retries and long listening windows raise Pavg again, so coverage margin and few ACKs protect the lifetime.</p></div></details>
+    <details><summary>▸ Ch 7 · problem 3 · eBGP vs iBGP and route reflectors</summary><div class="dbody"><p>eBGP runs between different ASes and applies business policy; iBGP runs inside one AS to carry external routes to routers that need them → iBGP does not pass a route from one iBGP peer to another, so it needs a full mesh of about n(n−1)/2 sessions → route reflectors reflect routes to clients, so far fewer sessions in a large AS → cost: reflector placement and policy influence which paths clients see.</p></div></details>
+    <details><summary>▸ Ch 8 · problem 1 · Eq 8.1 and faster repair</summary><div class="dbody"><p>A = MTBF/(MTBF+MTTR) → MTTR is in the denominator, so shorter repair raises A → example: MTBF 2000 h, MTTR 8 h gives 99.60%, MTTR 2 h gives 99.90%, about four times less downtime → ways to cut MTTR (spares, documentation, alarm correlation, repair workflow) → compare with buying redundancy and conclude both help but repair investment works on every fault type.</p></div></details>
+    <div class="box rl"><b>Other quick candidates</b>Ch 6 → problem 3 (why uplink is favoured). Ch 7 → problem 2 (Eq 7.1, uplink not upgraded) or 6 (push, swap, pop). Ch 8 → problem 5 (readiness checklist). Each is one clear paragraph plus a small numeric or diagram example.</div>
   </div>
 </div></section>
 
@@ -3103,7 +3103,7 @@ refreshReady();
 <script src="./terms-ch678.js?v=20261020"></script>
 <script src="./final-exam.js?v=20261026-1"></script>
 <script src="./final-reading.js?v=20261026-1"></script>
-<script src="./lang.js?v=20261127-1"></script>
+<script src="./lang.js?v=20261127-2"></script>
 
 <script>
 /* Study Console v3: this console's manifest. The frame (header, menu, sections, search,

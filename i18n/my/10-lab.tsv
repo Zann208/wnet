@@ -1,0 +1,63 @@
+# RF lab
+lab.001	RF lab
+lab.002	Link budget + coverage margin
+lab.003	Pr = Pt + Gt + Gr − Lp − Lm, ပြီးရင် M = Pr − Pmin။
+lab.004	Pt transmit
+lab.005	Gt AP antenna
+lab.006	Gr client antenna
+lab.007	Lp path loss
+lab.008	Lm တခြား loss
+lab.009	Pmin လိုအပ်
+lab.010	Shannon capacity
+lab.011	C = B · log₂(1 + SNR)။ SNR ကို dB နဲ့ ထည့်ရင် အလိုအလျောက် ပြောင်းပေးတယ်။
+lab.012	B bandwidth
+lab.013	SNR
+lab.014	<b>ဒီလို ဖတ်ပါ</b>Bandwidth နှစ်ဆဆို capacity က <i>linear</i> နှစ်ဆ။ SNR နှစ်ဆက logarithm အတွင်းမှာပဲ ပေါင်းတယ် — ဒါကြောင့် spectrum က တိုက်ရိုက်ထိရောက်ပြီး signal quality က တိုးလေ အကျိုးနည်းလေ။ နှစ်ခုလုံး လက်တွေ့ ကန့်သတ်ချက်အောက်မှာ ရှိတယ်။
+lab.015	Connection / roaming budget
+lab.016	Tsetup = Tscan + Tauth + Tassoc + Tip။ Default = ဆရာဝန် handoff (150 ms)။
+lab.021	Spectral efficiency
+lab.022	R rate
+lab.023	B bandwidth
+lab.024	802.11 frame header အရွယ်
+lab.025	Option အလိုက် MAC header အရွယ်။
+lab.029	Standard ရွေးချယ် drill
+lab.030	အခြေအနေကို standard မိသားစုနဲ့ တွဲ။
+lab.031	Risk model
+lab.032	Risk = Threat × Vulnerability × Impact, တစ်ခုစီ 1–5 အဆင့်သတ်မှတ်။
+lab.033	Threat
+lab.034	Vulnerability
+lab.035	Impact
+lab.036	<b>စာမေးပွဲ အချက်</b><b>Threat</b> ကို မလျှော့နိုင်ဘူး — attacker တွေ ရှိနေတာပဲ။ Hardening (WPA3-Enterprise, certificate validation, WPS ပိတ်) က <b>Vulnerability</b> ကို လျှော့; segmentation နဲ့ least privilege က <b>Impact</b> ကို လျှော့တယ်။ Attack တစ်ခုမှ မတားတဲ့ control က risk ကို လျှော့နိုင်တာ ဒီလိုပဲ။
+lab.037	WEP IV collision
+lab.038	24-bit IV မှာ 2²⁴ = 16,777,216 တန်ဖိုး ရှိတယ်။
+lab.039	frame / စက္ကန့်
+lab.040	<b>ဘာကြောင့် အရေးကြီးလဲ</b>IV ထပ်တာက ဆက်စပ် RC4 keystream က frame မတူတွေကို ကာကွယ်တယ်လို့ ဆိုလိုတယ် — WEP key ကို ပြန်ရစေတဲ့ statistical အပေါက်။ Attacker က စောင့်စရာ မလိုဘူး: ARP request ကို replay လုပ်ရင် AP က encrypt frame အသစ်တွေကို အမြန်ဆုံး ထုတ်ရတယ်။
+lab.041	Passive လား active လား?
+lab.042	Attack ကို ခွဲခြား။ Passive = attacker က ဘယ်တော့မှ မပို့ဘူး။
+lab.043	LPWAN battery life
+lab.044	L = Ebattery / Pavg, Pavg က active နဲ့ sleep current ကို duty cycle နဲ့ weight လုပ်ထားတဲ့ ရောစပ်မှု။
+lab.045	Battery
+lab.046	Active current
+lab.047	Sleep current
+lab.048	Duty cycle (active)
+lab.049	<b>စာမေးပွဲ အချက်</b>Duty cycling က Pavg ကို ကျုံ့စေလို့ အလုပ်ဖြစ်တယ်။ ဒါပေမဲ့ duty cycle မသေးတော့ရင် active ကာလက လွှမ်းမိုးပြီး retry အပိုတိုင်း battery ကုန်တယ်။ Sleep current က ဘယ်လောက်အထိ သွားနိုင်လဲ အောက်ခြေ သတ်မှတ်တယ်။
+lab.050	Oversubscription
+lab.051	O = (N × Raccess) / Ruplink။
+lab.052	N subscriber
+lab.053	Raccess
+lab.054	Ruplink
+lab.055	<b>ဘာကြောင့် အရေးကြီးလဲ</b>O က network ဆိုးတယ်လို့ မပြောဘူး။ User တွေ တပြိုင်နက် busy မဖြစ်ဘူးဆိုတာကို ဘယ်လောက် လောင်းကြေးထပ်ထားလဲ ပြောတာ။ လောင်းကြေး အဆင်ပြေမပြေကို ပျမ်းမျှ မဟုတ်ဘဲ busy-hour အပြုအမူက ဆုံးဖြတ်တယ်။
+lab.056	PON optical budget
+lab.057	Margin = (Tx power − Rx sensitivity) − စုစုပေါင်း loss။ Splitter loss ကို 10·log₁₀(N) + 0.5 dB အပိုလို့ ခန့်မှန်းထားတယ်။
+lab.058	Tx power
+lab.059	Rx sensitivity
+lab.060	Fiber အရှည်
+lab.061	Split 1:N
+lab.062	Connector
+lab.063	Splice
+lab.064	<b>ဒီမှာ သုံးတဲ့ စည်းမျဉ်း</b>Fiber 0.35 dB/km, connector တစ်ခု 0.3 dB, splice တစ်ခု 0.1 dB, အိုမင်းမှုနဲ့ ပြင်ဆင်မှုအတွက် အရန် 3 dB။ 20 km မှာ 1:64 စမ်းပြီး margin ပျောက်သွားတာ ကြည့်ပါ။
+lab.065	Availability
+lab.066	A = MTBF / (MTBF + MTTR), series နဲ့ parallel ပေါင်းစပ်မှုနဲ့။
+lab.067	MTBF
+lab.068	MTTR
+lab.069	<b>စာမေးပွဲ အချက်</b>ပြင်တာ ပိုမြန်ရင် ပျက်ကွက်မှု အမျိုးအစားတိုင်းအတွက် availability တက်ပြီး hardware ပုံတူကူးတာထက် များသောအားဖြင့် စျေးပေါတယ်။ Redundancy (parallel) က unavailability တွေကို မြှောက်, chain (series) က availability တွေကို မြှောက်တယ်။

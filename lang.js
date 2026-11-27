@@ -25,7 +25,7 @@
     if (window.WN_MY) { cb(); return; }
     waiting.push(cb);
     if (loading) return; loading = true;
-    var s = document.createElement("script"); s.src = "i18n/my.js?v=20261127-1";
+    var s = document.createElement("script"); s.src = "i18n/my.js?v=20261127-2";
     s.onload = function () { loading = false; var w = waiting; waiting = []; w.forEach(function (f) { f(); }); };
     s.onerror = function () { loading = false; LANG = "en"; store.set("lang", "en"); var w = waiting; waiting = []; w.forEach(function (f) { f(); }); };
     document.head.appendChild(s);

@@ -23,7 +23,7 @@ Chapters 6 to 9 add LPWAN design (duty cycling, preamble and CAD, LoRaWAN, Sigfo
 
 ## Burmese (MY)
 
-Use the **EN / MY** switch in the header to read the console in Burmese. Home, Course map and all nine chapters are translated in a concise style that keeps technical terms in English, so the wording still matches lectures and exams. Anything not yet translated falls back to English.
+Use the **EN / MY** switch in the header to read the console in Burmese. Home, Course map, all nine chapters, the RF Lab and the cheat sheet are translated (formulas stay as written) in a concise style that keeps technical terms in English, so the wording still matches lectures and exams. Anything not yet translated falls back to English.
 
 The Burmese text loads only when MY is selected (`i18n/my.js`, built from `i18n/my/*.tsv`). Each translated element carries a `data-i18n` key in `index.html`.
 
