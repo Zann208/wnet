@@ -12,7 +12,8 @@
     'body.my #main p,body.my #main li,body.my #main td,body.my #main .box,body.my #main .tldr,body.my #main summary{line-height:1.95}' +
     'body.my #main h1,body.my #main h2,body.my #main h3,body.my #main h4{line-height:1.6;letter-spacing:0!important}' +
     'body.my #main h4,body.my #main .tag,body.my #main .bl,body.my #main th{text-transform:none!important;letter-spacing:0!important}' +
-    'body.my #main .box>b:first-child{line-height:1.7}';
+    'body.my #main .box>b:first-child{line-height:1.7}' +
+    'body.my #notes .topic-block>h4::before{content:"ခေါင်းစဉ်"!important}';
   document.head.appendChild(css);
 
   function load(cb) {
@@ -30,6 +31,35 @@
     document.head.appendChild(s);
   }
 
+  /* Labels that other scripts generate at runtime (no data-i18n key in the page). */
+  var DYN = {
+    "SECTION OVERVIEW": "ကဏ္ဍ အကျဉ်းချုပ်",
+    "Each section is separated into an overview and individual topic cards. The technical content is unchanged; only the reading structure has been reorganized.": "ကဏ္ဍတစ်ခုစီကို အကျဉ်းချုပ်နဲ့ ခေါင်းစဉ် card တွေအဖြစ် ခွဲထားတယ်။ နည်းပညာ အကြောင်းအရာ မပြောင်းဘူး; ဖတ်ရလွယ်အောင် ပုံစံပဲ ပြန်စီထားတယ်။",
+    "Chapter quick navigation": "အခန်း အမြန်သွားရန်",
+    "mark done": "ပြီးပြီ"
+  }, DORIG = new WeakMap();
+  function paintDyn(my) {
+    var root = document.getElementById("main") || document.body;
+    root.querySelectorAll(".topic-label,.chiTitle,#notes .lede,#notes p,label,span,div").forEach(function (el) {
+      if (el.children.length) return;
+      var cur = el.textContent, en = DORIG.has(el) ? DORIG.get(el) : cur.trim();
+      if (!DYN.hasOwnProperty(en)) return;
+      if (!DORIG.has(el)) DORIG.set(el, en);
+      var want = my ? DYN[en] : en;
+      if (cur !== want) el.textContent = want;
+    });
+    /* text that sits next to a control, e.g. <label><input> mark done</label> */
+    root.querySelectorAll("label").forEach(function (el) {
+      el.childNodes.forEach(function (n) {
+        if (n.nodeType !== 3) return;
+        var en = n.__en || n.nodeValue.trim();
+        if (!DYN.hasOwnProperty(en)) return;
+        n.__en = en;
+        n.nodeValue = " " + (my ? DYN[en] : en);
+      });
+    });
+  }
+
   function paint() {
     if (LANG === "my" && !window.WN_MY) { load(paint); return; }
     var M = (LANG === "my" && window.WN_MY) ? window.WN_MY.s : null;
@@ -38,6 +68,7 @@
       var v = M && M[el.getAttribute("data-i18n")], want = v || ORIG.get(el);
       if (el.innerHTML !== want) el.innerHTML = want;
     });
+    paintDyn(LANG === "my");
     document.documentElement.lang = LANG;
     document.body.classList.toggle("my", LANG === "my");
     document.dispatchEvent(new CustomEvent("wn-lang", { detail: LANG }));

@@ -21,6 +21,12 @@ Covers layers and frame formats, APs and controllers, coverage margin and cell s
 
 Chapters 6 to 9 add LPWAN design (duty cycling, preamble and CAD, LoRaWAN, Sigfox, NB-IoT, LTE-M, scalability), broadband architecture (access, aggregation and core, oversubscription, BGP, MPLS, FTTH/PON optical budgets, hybrids) broadband design (forecasting, SLAs, topology, availability, phased rollout, operational readiness) and chapter 9, QoS of broadband networks (delay, jitter, loss, throughput, classification and marking, scheduling and queue management, verification and policy trade-offs).
 
+## Burmese (MY)
+
+Use the **EN / MY** switch in the header to read the console in Burmese. Home, Course map and all nine chapters are translated in a concise style that keeps technical terms in English, so the wording still matches lectures and exams. Anything not yet translated falls back to English.
+
+The Burmese text loads only when MY is selected (`i18n/my.js`, built from `i18n/my/*.tsv`). Each translated element carries a `data-i18n` key in `index.html`.
+
 ## Tech
 
 Vanilla HTML · CSS custom properties for theming · plain JavaScript · localStorage for progress. Light and dark themes, full keyboard navigation, works offline.

@@ -1,0 +1,115 @@
+# Chapter 9
+t91.001	QoS metric များ: delay, jitter, loss နဲ့ throughput
+t91.002	CH9 · QoS
+t91.003	Quality of service ဆိုတာ application အမျိုးအစားတိုင်းအတွက် ကြိုခန့်မှန်းနိုင်တဲ့ performance။ Delay, jitter, loss, availability နဲ့ throughput နဲ့ တိုင်းပြီး တစ်ခုချင်း မဟုတ်ဘဲ အမြဲ တွဲဖတ်ပါ။
+t91.004	Metric ဘာကြောင့် လိုလဲ
+t91.005	<b>အတိုချုပ်:</b> metric တွေက "network ဆိုးနေသလို ခံစားရတယ်" ကို operator တိုင်းတာနိုင်တဲ့ ပစ်မှတ်အဖြစ် ပြောင်းပေးတယ်။ Service တစ်ခုက ပျမ်းမျှ throughput မြင့်ပေမဲ့ delay လှုပ်ယမ်း ဒါမှမဟုတ် loss ကြောင့် retransmission ဖြစ်ရင် ညံ့သလို ခံစားရနိုင်တယ်။ အားလုံးက <b>application class နဲ့ နှိုင်းယှဉ်ပြီး</b>: cloud backup က delay နဲ့ jitter ခံနိုင်, voice call မခံနိုင်, stream video က buffer လုပ်နိုင်ရင် loss တချို့ ခံနိုင်, real-time control system က လုံးဝနီးပါး မခံနိုင်။
+t91.006	Delay နဲ့ jitter
+t91.007	<b>အတိုချုပ်:</b> <b>delay</b> က packet တစ်ခု network ကို ဖြတ်ဖို့ ကြာချိန်။ <b>Jitter</b> က အဲ့ delay ဘယ်လောက် ပြောင်းလဲလဲ။ Voice နဲ့ interactive video က နှစ်ခုလုံးကို အာရုံခံတယ်။
+t91.008	<b>Delay ဘယ်ကလာလဲ:</b> medium ပေါ် propagation, link ပေါ် serialization, device ထဲက forwarding ဆုံးဖြတ်ချက်, queue ထဲ စောင့်ခြင်း။
+t91.009	<b>Queuing က လှုပ်ယမ်းတဲ့ အပိုင်း:</b> အဲ့အချိန်မှာ output တစ်ခုအတွက် packet ဘယ်နှစ်ခု ယှဉ်ပြိုင်နေလဲ ပေါ် မူတည်တယ်။ Network တူ, အကွာအဝေးနဲ့ route တူပေမဲ့ နေ့လယ်မှာ ကောင်းပြီး ညနေ peak မှာ lag ဖြစ်တယ်။
+t91.010	<b>Jitter ဘာကြောင့် နာကျင်စေလဲ:</b> receiver က အသေ delay အသင့်အတင့်ကို စုပ်ယူနိုင်ပေမဲ့ မမှန်မမှန် ရောက်တာက buffer ပိုကြီးကြီး လိုစေ ဒါမှမဟုတ် glitch, ရပ်တန့်, ပုံပျက်မှု ဖြစ်စေတယ်။ ပျမ်းမျှ delay တူတဲ့ လမ်းကြောင်း နှစ်ခုက အလွန်ကွာသလို ခံစားရနိုင်တယ်။
+t91.011	<b>ဥပမာ:</b> downstream speed အများကြီးရှိတဲ့ video call မှာ upstream queuing က delay spike ဖြစ်စေရင် စကားထပ်တာ ခက်ခဲနေဆဲ။ Online game က bandwidth နည်းနည်းပဲ သုံးပေမဲ့ latency ပြောင်းလဲမှုကို အလွန်အာရုံခံတယ်။
+t91.012	Loss နဲ့ throughput
+t91.013	<b>အတိုချုပ်:</b> loss က application ကို တိုက်ရိုက်ထိခိုက်ပြီး TCP က window ကျုံ့ကာ retransmit လုပ်လို့ throughput ကိုလည်း သွယ်ဝိုက်လျှော့ချတယ်။ ဒါကြောင့် နှစ်ခုကို တွဲအကဲဖြတ်ရမယ်။
+t91.014	<b>Loss ရဲ့ အကြောင်းရင်း:</b> physical error, buffer overflow, policing လုပ်ဆောင်ချက်, path မတည်ငြိမ်မှု။ မျှသုံး access နဲ့ aggregation link တွေမှာ congestion ကြောင့် loss က အရေးအကြီးဆုံး။
+t91.015	<b>Peak က ဆက်တိုက်ရတာ မဟုတ်ဘူး:</b> အားနေတဲ့ line ပေါ် speed test က busy hour မှာ ရတဲ့ rate မဟုတ်ဘူး။ Effective throughput က protocol overhead, contention, queue occupancy, retransmission နဲ့ transport ဘယ်လောက် ကောင်းကောင်း ပြန်ကောင်းလဲ ပေါ် မူတည်တယ်။
+t91.016	<b>Loss နည်းပြီး latency တည်ငြိမ်တဲ့ speed အလယ်အလတ်</b>က queue မတည်ငြိမ်တဲ့ ပိုမြန် line ကို နိုင်နိုင်တယ်။
+t91.017	Metric
+t91.018	ရိုးရိုးအဓိပ္ပာယ်
+t91.019	ဘယ်သူ အရင်ခံရလဲ
+t91.020	<b>Delay</b>
+t91.021	network ဖြတ်ဖို့ ကြာချိန်
+t91.022	voice, interactive video, game
+t91.023	<b>Jitter</b>
+t91.024	အဲ့ delay ရဲ့ ပြောင်းလဲမှု
+t91.025	real-time media, buffer, စကားပြော စီးဆင်းမှု
+t91.026	<b>Loss</b>
+t91.027	ဘယ်တော့မှ မရောက်တဲ့ packet
+t91.028	call, control traffic နဲ့ retransmission ကြောင့် TCP rate
+t91.029	<b>Throughput</b>
+t91.030	သုံးနေစဉ် effective rate
+t91.031	backup, download, video quality
+t91.032	<b>Availability</b>
+t91.033	service အလုပ်လုပ်တဲ့ အချိန်အချိုး
+t91.034	အားလုံး, Eq 8.1 ကြည့်
+t91.035	<b>ညနေ အိမ်ထောင်စု</b>Video, cloud sync နဲ့ remote work က upstream လမ်းကြောင်းကို မျှသုံးတယ်။ Upstream congestion က file transfer ကို နှေးစေ (TCP နောက်ဆုတ်) ပြီး call ကို ပြတ်တောက်စေ (packet နောက်ကျ ဒါမှမဟုတ် ပျောက်)။ Loss က ရနိုင်တဲ့ throughput ကို ပြောင်းပြီး throughput demand က loss ဖြစ်စေခဲ့တယ်။ ပြဿနာ တစ်ခုတည်း။
+t91.036	▸ အခန်း 9 လေ့ကျင့်ခန်း 4
+t91.037	<b>4</b> Speed-test throughput မြင့်ပေမဲ့ real-time အတွေ့အကြုံ ညံ့ → test က congestion မရှိတဲ့ line ပေါ် peak rate ကို တိုင်းတယ်။ Real-time app တွေက busy ကာလအတွင်း delay, jitter နဲ့ loss ကို ဂရုစိုက်တယ်။ Bulk upload ကြောင့် queue တက်တာ, bufferbloat ဒါမှမဟုတ် traffic ခွဲခြားမှားတာက speed test မပြတဲ့ delay spike နဲ့ loss ဖြစ်စေနိုင်တယ်။
+t92.001	QoS model နဲ့ mechanism များ
+t92.002	CH9 · QoS
+t92.003	Broadband ကို မျှသုံးလို့ QoS ရှိရတယ်။ Traffic ကို classify, mark, schedule လုပ်ပြီး queue တွေ စီမံ, တကယ်စစ်နိုင်တဲ့ class အနည်းငယ်နဲ့။
+t92.004	ဘာကြောင့် ခွဲခြားဆက်ဆံလဲ
+t92.005	<b>အတိုချုပ်:</b> best effort က ရိုးရှင်းပြီး မျှတပေမဲ့ ရောနှော traffic က delay နဲ့ loss ကို အာရုံခံမှု အလွန်ကွာလို့ ထိန်းချုပ်ထားတဲ့ ဦးစားပေးမှု တချို့ လိုလာတယ်။ ကျွမ်းကျင်မှုက ကျန်တာကို မငတ်စေဘဲ, ဘယ်သူမှ troubleshoot မလုပ်နိုင်တဲ့ scheme မဆောက်ဘဲ အရေးကြီး traffic ကို ကူညီတာ: <b>အဓိပ္ပာယ်ရှိ class အနည်းငယ်, တစ်သမတ်တည်း map လုပ်, တိုင်းတာနိုင်တဲ့ ရည်မှန်းချက်နဲ့ ချိတ်</b>။
+t92.006	Equation 9.1: delay ဘယ်ကလာလဲ
+t92.007	Processing + queuing + transmission + propagation။ ခွဲပုံက ဘယ်ကုထုံးကို သုံးရမလဲ ပြောပြတယ်။
+t92.008	<b>Propagation လွှမ်းမိုး</b> → ပြဿနာက အကွာအဝေး ဒါမှမဟုတ် route အရှည်။
+t92.009	<b>Transmission လွှမ်းမိုး</b> → link rate က ကန့်သတ်ချက်။
+t92.010	<b>Processing လွှမ်းမိုး</b> → device architecture ဒါမှမဟုတ် feature load။
+t92.011	<b>Queuing လွှမ်းမိုး</b> → broadband bottleneck မှာ အထိန်းချုပ်နိုင်ဆုံး term, ဒါကြောင့် QoS က classification, scheduling, shaping နဲ့ queue management ကို ဗဟိုပြုတယ်။
+t92.012	▸ အခန်း 9 လေ့ကျင့်ခန်း 1
+t92.013	<b>1</b> Congestion အတွင်း တိုးလာတဲ့ term က <b>D<sub>queue</sub></b>, output တူအတွက် packet ပိုများများ စောင့်ရလို့။ Device overload ဖြစ်ရင် D<sub>proc</sub> နည်းနည်း တက်နိုင်တယ်။ D<sub>prop</sub> နဲ့ D<sub>trans</sub> က load နဲ့ မပြောင်းဘူး (အကွာအဝေးနဲ့ link rate မပြောင်း)။
+t92.014	Classification နဲ့ marking
+t92.015	<b>အတိုချုပ်:</b> <b>classification</b> က packet ဘာနဲ့ ဆိုင်လဲ ဆုံးဖြတ်တယ် (application, subscriber policy, စာချုပ်)။ <b>Marking</b> က downstream device တွေ တစ်သမတ်တည်း သုံးနိုင်အောင် ရည်ရွယ်ထားတဲ့ ဆက်ဆံပုံကို field ထဲ ရေးတယ်။
+t92.016	Port number, deep packet inspection, subscriber identity, virtual interface, access line ဒါမှမဟုတ် ယုံကြည်ရတဲ့ device ကလာတဲ့ marking နဲ့ classify လုပ်တယ်။
+t92.017	<b>Trust boundary:</b> marking တိုင်းကို မျက်စိမှိတ်လက်ခံရင် subscriber တွေက အားလုံးကို priority မြင့် mark လုပ်မယ်။ Provider တွေက service edge မှာ marking ကို ပြန်ရေး, စစ် ဒါမှမဟုတ် ကန့်သတ်ပြီး managed business ပစ္စည်းကို ယုံကာ unmanaged residential traffic ကို ပြန် classify လုပ်တယ်။
+t92.018	<b>ဥပမာ:</b> managed residential voice ကို gateway မှာ classify လုပ်ပြီး low-latency queue အတွက် mark လုပ်, web နဲ့ streaming က အရေးကြီးမှုနည်း class တွေမှာ ကျန်တယ်။
+t92.019	Scheduling နဲ့ queue management
+t92.020	<b>အတိုချုပ်:</b> class အများ output တူအတွက် စောင့်နေရင် queue ထဲက ဘယ် packet နောက်သွားမလဲ scheduler က ရွေးတယ်။ Queue management က အဲ့မတိုင်ခင် queue တွေ ဘယ်လောက်ပြည့်ခွင့်ရှိလဲ ဆုံးဖြတ်တယ်။
+t92.021	Mechanism
+t92.022	ဘာလုပ်လဲ
+t92.023	အဓိက risk ဒါမှမဟုတ် ကုန်ကျစရိတ်
+t92.024	<b>Strict priority</b>
+t92.025	အမြင့်ဆုံး class ကို အမြဲ အရင်ဝန်ဆောင်။ Delay အာရုံခံ traffic ပမာဏနည်းကို ကာကွယ်။
+t92.026	အလွန်အကျွံသုံးရင် အောက် class တွေ ငတ်။
+t92.027	<b>Weighted fair queuing</b>
+t92.028	အရေးကြီး traffic ကို ဦးစားပေးရင်း ဆက်စပ် service ဝေစုကို reserve လုပ်။
+t92.029	Configuration ပိုများ; ဝေစုက တကယ့်လိုအပ်ချက်နဲ့ ကိုက်ရမယ်။
+t92.030	<b>Deficit round robin</b>
+t92.031	Queue တွေကို လှည့်ပြီး တစ်ခုစီကို byte ခွဲတမ်းပေးလို့ packet အရွယ်မတူရင်တောင် ဝေစုမျှတ။
+t92.032	သူ့ဘာသာ strictly low-latency မဟုတ်။
+t92.033	<b>Active queue management</b>
+t92.034	Congestion ကို စောစော အချက်ပြ ဒါမှမဟုတ် drop လုပ်ပြီး buffer occupancy, ဒါကြောင့် latency, ကို တည်ငြိမ်စေ။
+t92.035	ညှိရ; အကျိုးက peak throughput မဟုတ်ဘဲ delay။
+t92.036	<b>Bufferbloat:</b> စီမံမထားတဲ့ buffer ကြီးကြီးတွေက burst ကို စုပ်ယူပေမဲ့ ဆက်တိုက် load အောက်မှာ delay အလွန်အကျွံ ထည့်တယ်။ Peak throughput မပြောင်းသလောက်ဖြစ်ရင်တောင် AQM က interactive performance ကို အများကြီး တိုးတက်စေနိုင်တယ်။
+t92.037	<b>ညနေ အခြေအနေ:</b> video stream, cloud backup နဲ့ voice call က upstream ကို မျှသုံးတယ်။ မစီမံရင် backup က buffer ပြည့်စေပြီး voice အရမ်းကြာကြာ စောင့်ရတယ်။ Voice အတွက် low-latency ဆက်ဆံမှု အသင့်အတင့်နဲ့ bulk data အတွက် queue occupancy ထိန်းထားရင် line တူက backup မရပ်ဘဲ အလုပ်ဖြစ်တယ်။
+t92.038	▸ အခန်း 9 လေ့ကျင့်ခန်း 2
+t92.039	<b>2</b> ရောနှော residential traffic အတွက် strict priority vs WFQ → strict priority က ရိုးရှင်းပြီး voice class သေးသေးအတွက် အလွန်ကောင်းပေမဲ့ priority မြင့် flow လေးလေးက web နဲ့ backup ကို ငတ်စေနိုင်တယ်။ WFQ က class တစ်ခုစီကို အာမခံထားတဲ့ ဆက်စပ်ဝေစု ပေးလို့ voice ကောင်းနေဆဲ, bulk ဆက်ရွေ့နေ, ညှိရတာ ပိုများတာ ပေးရတယ်။ အဖြေများတာ: voice အတွက် strict-priority (ဒါမှမဟုတ် low-latency) queue သေးသေး, ကျန်တာ WFQ။
+t93.001	လက်တွေ့ QoS engineering
+t93.002	CH9 · QoS
+t93.003	Policy, measurement နဲ့ operations ညီနေမှ QoS အလုပ်ဖြစ်တယ်။ Class အနည်းငယ် ရွေး, load အောက်မှာ အလုပ်ဖြစ်ကြောင်း သက်သေပြ, ဆက်ညှိ။
+t93.004	Traffic class များ
+t93.005	<b>အတိုချုပ်:</b> Table 9.1 က template မဟုတ်ဘဲ အစပြု framework။ Provider တွေက သူတို့ ရောနှောပုံနဲ့ ကိုက်အောင် class ပေါင်း ဒါမှမဟုတ် ခွဲတယ် (mobile backhaul နဲ့ enterprise VPN ရှိတဲ့ carrier က residential ISP သေးသေးထက် real-time နဲ့ assured class ပိုတင်းကျပ်အောင် သတ်မှတ်နိုင်တယ်)။ Class တစ်ခုစီက ကွဲပြားတဲ့ လုပ်ငန်းရည်ရွယ်ချက် တစ်ခုကို ဆိုလိုရမယ်။
+t93.006	Class
+t93.007	ဥပမာ traffic
+t93.008	အဓိက ရည်မှန်းချက်
+t93.009	ပုံမှန် ဆက်ဆံပုံ
+t93.010	<b>Real-time</b>
+t93.011	Voice, interactive video
+t93.012	Delay နဲ့ jitter နည်း
+t93.013	Priority scheduling
+t93.014	<b>Transactional</b>
+t93.015	Web နဲ့ control traffic
+t93.016	တုံ့ပြန်မှု မြန်
+t93.017	Assured bandwidth
+t93.018	<b>Bulk data</b>
+t93.019	Backup, file transfer
+t93.020	Throughput efficiency မြင့်
+t93.021	Best effort ဒါမှမဟုတ် weighted sharing
+t93.022	<b>Background</b>
+t93.023	Software update
+t93.024	လုပ်ငန်းထိခိုက်မှု နည်း
+t93.025	Rate-limited service
+t93.026	Measurement နဲ့ verification
+t93.027	<b>အတိုချုပ်:</b> config file ထဲမှာ ဆီလျော်ပုံပေါ်တဲ့ policy က သက်သေမပြရသေးဘူး။ Synthetic test, flow telemetry, queue statistics နဲ့ user-experience indicator တွေနဲ့ တိုင်းပြီး interface utilisation သာမက class အလိုက် drop, queue occupancy, latency ပြောင်းလဲမှု နဲ့ ကိုယ်စားပြု application တွေကို စောင့်ကြည့်ပါ။
+t93.028	Priority queue က <b>ရည်ရွယ်ထားတဲ့</b> traffic ကို သယ်ပြီး အောက် class တွေ သုံးလို့ရနေဆဲ ဖြစ်ကြောင်း စစ်ပါ။
+t93.029	Synthetic traffic က congestion အတွင်း ဆက်ဆံပုံ ပေါ်လားပြတယ်။ Passive telemetry က တကယ့် traffic က အချိန်ကြာလာတာနဲ့ အတူတူ ပြုမူလားပြတယ်။
+t93.030	<b>ဥပမာ:</b> စုစုပေါင်း loss နည်းပေမဲ့ busy hour မှာ video meeting ဆိုးတယ်။ Queue telemetry က delay အာရုံခံ traffic ကို bulk upload နဲ့ congestion ဖြစ်နေတဲ့ class တူထဲ မှားခွဲထားကြောင်း ပြတယ်။
+t93.031	▸ အခန်း 9 လေ့ကျင့်ခန်း 5
+t93.032	<b>5</b> Low-latency class ကို စစ်ဆေး → congestion ကို ဖြတ်ပြီး voice ပုံစံ synthetic probe run, delay, jitter, loss စစ်; class အလိုက် queue occupancy နဲ့ drop ဖတ်; class ထဲက flow တွေ (port, DSCP ဒါမှမဟုတ် marking, subscriber) ကို နမူနာယူပြီး မှားခွဲထားတဲ့ bulk ဒါမှမဟုတ် video မဟုတ်ဘဲ voice ဖြစ်ကြောင်း အတည်ပြု; အောက် class တွေ ဝေစုရနေဆဲလား စစ်; user တွေရဲ့ call-quality score နဲ့ ယှဉ်။
+t93.033	Policy အပေးအယူများ
+t93.034	<b>အတိုချုပ်:</b> class မြင့်ထဲ traffic များလွန်းရင် "priority" က အဓိပ္ပာယ်မဲ့ပြီး ကျန်တာတွေကို ထိခိုက်တယ်။ ခွဲခြားမှု နည်းလွန်းရင် real-time traffic က bulk congestion ကို ထိတွေ့နေဆဲ။ ရည်မှန်းချက်က <b>ထိခိုက်မှုကို service တန်ဖိုးအလိုက် ခွဲဝေ</b>ဖို့, live data ကနေ ညှိ။
+t93.035	Consumer broadband မှာ traffic အမျိုးအစားများစွာက end-user ထိန်းချုပ်မှုအောက် line တစ်ခုတည်းကို မျှသုံးပြီး capacity အကန့်အသတ်ရှိလို့ app တိုင်းအတွက် ideal performance ကို အာမမခံနိုင်ဘူး။
+t93.036	<b>ဥပမာ:</b> real-time class က voice ကို အရင်ကာကွယ်, ပြီးရင် interactive video အများကြီး ပါလာအောင် ကြီးလာပြီး သာမန် traffic ကို ငတ်စေတယ်။ ပြင်နည်းက priority ကို လုံးဝဖြုတ်တာ ရှားတယ်: classification ကို ပိုကောင်းအောင်, class ကန့်သတ်ချက် ထည့် ဒါမှမဟုတ် queue management ကို တိုးတက်အောင်။
+t93.037	Operational data, complaint ပုံစံ, application ရောနှောပုံ အသစ် နဲ့ ပြောင်းလဲနေတဲ့ service tier တွေနဲ့ policy ကို ပြန်သုံးသပ်ပါ။ QoS က တစ်ခါတည်း configuration မဟုတ်ဘဲ ဆက်တိုက် process။
+t93.038	<b>Exercise 3: ရိုးရှင်းတဲ့ policy</b>Voice → real-time class, priority queue သေး, တခြားသူကို မငတ်စေနိုင်အောင် rate-limit။ Web နဲ့ control → transactional, assured ဝေစု။ Backup → bulk, weighted ဝေစု ဒါမှမဟုတ် best effort။ Update download → background, rate-limit။ ယုံကြည်ရတဲ့ edge မှာ mark, မယုံရတဲ့ marking ကို ပြန်ရေး, upstream မှာ AQM သုံး, ပြီးရင် class အလိုက် counter နဲ့ စစ်။
