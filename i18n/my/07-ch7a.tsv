@@ -1,0 +1,109 @@
+# Chapter 7 (7.1-7.3)
+t71.001	Access, aggregation နဲ့ core layer များ
+t71.002	CH7 · Broadband
+t71.003	Broadband က အဆင့်ဆင့်ဖွဲ့စည်းပုံ။ နှေးတဲ့ customer link အများကြီးက metro aggregation network ကို ကျွေးပြီး အဲ့ဒါက မြန်တဲ့ IP core ကို ကျွေးတယ်။ Layer တွေကို ချည်ထားတာက fiber။
+t71.004	Fiber က ဘာကြောင့် structural backbone ဖြစ်လဲ
+t71.005	<b>အတိုချုပ်:</b> last-mile medium (copper, coax, radio) ဘာပဲဖြစ်ဖြစ် user အများကြီးရဲ့ traffic ကို မြို့ပြအကွာအဝေးအထိ ရွှေ့ရမယ်, စီးပွားရေးအရ အဲ့ဒါလုပ်နိုင်တာ optical fiber တစ်ခုတည်း။ Fiber က bandwidth ကြီး, attenuation နည်း, electromagnetic interference ကင်း, regeneration မလိုဘဲ အဝေးရောက်တယ်။ <b>Cable plant ရဲ့ သက်တမ်း</b> (ဆယ်စုနှစ်ချီ) ကို <b>electronics ရဲ့ သက်တမ်း</b> (optics, wavelength ဒါမှမဟုတ် split strategy လဲပြီး upgrade) နဲ့လည်း ခွဲပေးတယ်။
+t71.006	Access network များ
+t71.007	<b>အတိုချုပ်:</b> access က user တွေကို provider edge နဲ့ ချိတ်တယ်။ ရွေးစရာက fiber, cable, DSL, fixed wireless နဲ့ PON။ Copper ပြိုကျမယ့် local-loop အကွာအဝေး ရှည်ရှည်မှာ fiber to the home က ခံနိုင်တယ်။
+t71.008	<b>PON ကို တစ်ကြောင်းတည်းနဲ့</b>Central office ထဲက OLT port တစ်ခုက feeder fiber တစ်ချောင်းကို <b>passive splitter</b> ကနေ ONT အများကြီးဆီ မျှပေးတယ်။ Field မှာ power သုံး electronics မရှိဘူး။ Upstream ကို time slot ခွဲပြီး မျှသုံးလို့ planning ပြဿနာတွေက split ratio, optical budget နဲ့ upstream contention။ 1:32 vs 1:64 split က အရင်းအနှီး ထိရောက်မှုကို subscriber တစ်ယောက်ချင်း margin နဲ့ reach နဲ့ လဲတယ်။
+t71.009	<b>Greenfield vs ရပ်ကွက်ဟောင်း</b>အိမ်ရာအသစ်: အစကတည်းက fiber အပြည့် သွယ်။ ဧရိယာဟောင်း: cabinet အထိ fiber, legacy copper ဒါမှမဟုတ် coax ကို ခဏထား။ နှစ်ခုလုံး access ဆုံးဖြတ်ချက်။ ပထမက optics ကို medium တစ်ခုလုံးအဖြစ်, ဒုတိယက အဆင့်ဆင့် upgrade ရဲ့ ချိတ်ဆက်ရာအဖြစ် သုံးတယ်။
+t71.010	Connector က service ပြဿနာ
+t71.011	<b>အတိုချုပ်:</b> connector အမျိုးအစား, polish နဲ့ သန့်ရှင်းမှုက insertion loss နဲ့ reflection ကို ပြောင်းလို့ subscriber မှာ service ရှိမရှိကို ပြောင်းတယ်။
+t71.012	အမျိုးအစား
+t71.013	မှတ်ထားရမှာ
+t71.014	SC
+t71.015	လေးထောင့် push-pull; access ပစ္စည်းမှာ အသုံးများ, ကိုင်ရလွယ်
+t71.016	LC
+t71.017	Form factor သေး; သိပ်သည်းတဲ့ panel နဲ့ port များတဲ့ ပစ္စည်း
+t71.018	ST / FC
+t71.019	အဝိုင်း bayonet / ဝက်အူ; တပ်ဆင်မှုဟောင်း, အထူးပတ်ဝန်းကျင်, test
+t71.020	APC
+t71.021	စောင်းထားတဲ့ end-face, back-reflection နည်း; PON မှာ ကျယ်ကျယ်ပြန့်ပြန့် သုံး
+t71.022	UPC
+t71.023	ယေဘုယျသုံး finish; ဒီဇိုင်းရည်ရွယ်ချက်အရ APC နဲ့ အပြန်အလှန် မလဲနိုင်
+t71.024	<b>ပုံမှန် field fault</b>Feeder နဲ့ OLT ကောင်းနေတယ်။ နံရံ outlet ဒါမှမဟုတ် ONT patch lead က ညစ်ပတ်နေတဲ့ connector က customer ကို ပြုတ်စေတာ။ စစ်, သန့်ရှင်း, label တပ်, standard termination သုံး။
+t71.025	Aggregation vs core
+t71.026	<b>Aggregation:</b> access segment အများကြီးက traffic ကို စုပြီး <b>subscriber policy ကို ကျင့်သုံး</b>တယ်။ Access node, broadband network gateway နဲ့ ဒေသဆိုင်ရာ service edge တွေကို ချိတ်ဖို့ Ethernet over fiber, wavelength service ဒါမှမဟုတ် packet-optical transport သုံးတယ်။
+t71.027	<b>Core:</b> ဒေသ ဒါမှမဟုတ် နိုင်ငံတွေကြား ကြီးမားတဲ့ transport, interconnection နဲ့ reachability။
+t71.028	<b>DWDM:</b> fiber pair တစ်စုံပေါ်မှာ wavelength အများက cable အသစ်မလိုဘဲ capacity ကို ဆတိုးတယ်, ဥပမာ နောက်ပိုင်း mobile backhaul ဒါမှမဟုတ် data-center interconnect ထည့်ခြင်း။
+t71.029	<b>Resilience:</b> fiber ပေါ်က ring, mesh နဲ့ dual-homed topology တွေက ကြိုးပြတ်ပြီးနောက် traffic ကို လမ်းလွှဲနိုင်စေတယ်, restoration ကို ဒီဇိုင်းထဲ ထည့်ထားရင်။
+t71.030	▸ အခန်း 7 လေ့ကျင့်ခန်း 1 (aggregation vs core)
+t71.031	<b>1</b> ရည်ရွယ်ချက်နဲ့ အတိုင်းအတာ → aggregation က access segment အများကြီးကို စုပြီး metro အဆင့်မှာ subscriber policy ကျင့်သုံးတယ်။ Core က ပေါင်းထားတဲ့ traffic ကို capacity အလွန်မြင့်မြင့်နဲ့ သယ်ပြီး အကွာအဝေးရှည်ရှည် interconnection နဲ့ reachability ပေးတယ်။ Aggregation က စုဆောင်းပြီး ထိန်းချုပ်တာ; core က အများကြီးကို အဝေးကြီး ရွှေ့တာ။
+t72.001	Capacity, oversubscription နဲ့ subscriber edge
+t72.002	CH7 · Broadband
+t72.003	Fiber က မျှဝေသုံးမှုကို မဖယ်ရှားဘူး။ Bottleneck ကို နေရာရွှေ့ပြီး အချိန်အတိုင်းအတာ ပြောင်းတယ်။
+t72.004	Oversubscription: Eq 7.1
+t72.005	<b>အတိုချုပ်:</b> <b>O = (N × R<sub>access</sub>) / R<sub>uplink</sub></b>။ Subscriber N ယောက်ကို R<sub>access</sub> စီ ရောင်းပြီး R<sub>uplink</sub> uplink ကို မျှသုံးတယ်။ O = 1 ဆိုတာ uplink က လူတိုင်းကို rate အပြည့်နဲ့ သယ်နိုင်တယ်။ O &gt; 1 က လူတိုင်း တပြိုင်နက် busy မဖြစ်လို့ statistical multiplexing ကို အားကိုးတယ်။
+t72.006	<b>တွက်ပြထားတဲ့ ဥပမာ</b>Subscriber 400 × 100 Mb/s = ရောင်းထားတဲ့ capacity 40 Gb/s, 10 Gb/s uplink ပေါ် → O = <b>4:1</b>။ တခြားဘာမှမပြောင်းဘဲ subscriber 400 ထပ်ထည့်: O = <b>8:1</b>။ Busy hour မှာ user တစ်ယောက်ရတဲ့ ဝေစုက အရင်ရဲ့ တစ်ဝက်ပဲ ကျန်တယ်။
+t72.007	နေရာအများအပြားမှာ ဖြစ်တယ်: PON upstream slot, metro core ဆီသွားတဲ့ aggregation ring, uplink wavelength။
+t72.008	<b>Contention ဘယ်မှာ ဖြစ်မလဲ</b>, tier တွေကြား traffic ဘယ်လောက် burst ဖြစ်လဲ, ကြီးထွားမှုနဲ့ ကာကွယ်မှုအတွက် headroom ဘယ်လောက်ထားမလဲ မေးပြီး စီစဉ်ပါ။
+t72.009	<b>Exercise 2 အဖြေပုံစံ</b>R<sub>uplink</sub> တူတူနဲ့ N ပိုများရင် O က အချိုးကျ တက်တယ်။ Busy-hour congestion, loss နဲ့ latency အရင်ပေါ်ပြီး tier ကြီးတွေအတွက် အဆိုးဆုံး။ ပြင်နည်း: uplink upgrade, node ခွဲ, tier အလိုက် shape, node တစ်ခုချင်း ရောင်းအား ကန့်သတ်။
+t72.010	Subscriber edge
+t72.011	<b>အတိုချုပ်:</b> gateway ဒါမှမဟုတ် ONT/ONU က framing, traffic classification, address translation နဲ့ <b>service နယ်နိမိတ်သတ်မှတ်ခြင်း</b> လုပ်တယ်။ Fiber ပေါ်မှာ အလင်းကို Ethernet ဒါမှမဟုတ် voice အဖြစ် ပြောင်း, provisioning မှာ ပါဝင်, <b>optical power, loss margin နဲ့ registration state</b> ကို diagnostic အဖြစ် ပြတယ်။
+t72.012	"Internet ခဏခဏ ပြတ်နေတယ်" က အိမ်တွင်း Wi-Fi congestion, ပျက်နေတဲ့ residential gateway, ညစ်ပတ်နေတဲ့ connector, drop cable ကွေးလို့ loss ဒါမှမဟုတ် upstream splitter လမ်းကြောင်း ဖြစ်နိုင်တယ်။ Edge က network နယ်နိမိတ်ရော optical ပြုပြင်ထိန်းသိမ်းရေး နယ်နိမိတ်ရော ဖြစ်လို့ ဝန်ထမ်းတွေမှာ ကျွမ်းကျင်မှု နှစ်မျိုးလုံး လိုတယ်။
+t72.013	Layer များ တွဲလုပ်ခြင်း
+t72.014	<b>အတိုချုပ်:</b> Ethernet, MPLS, IP နဲ့ optical transport ပေါင်းစပ်ထားပြီး သူတို့ကြား ညှိနှိုင်းမှုက fault tolerance, scalability နဲ့ လည်ပတ်ရ ခက်ခဲမှုကို ဆုံးဖြတ်တယ်။ Fiber ပြတ်ရင် ပထမ optical alarm, ပြီးရင် Ethernet link failure, ပြီးရင် routing convergence event အဖြစ် ပေါ်တယ်။ အဲ့တွေကို မြန်မြန် ဆက်စပ်နိုင်တာက လုပ်ငန်းရင့်ကျက်မှု။
+t72.015	Optical layer က ဒေသဆိုင်ရာ fiber plant တစ်ခုပေါ်မှာ service တွေ (residential Internet, business Ethernet, mobile backhaul, video) ကို ခွဲဖို့ wavelength ဒါမှမဟုတ် protected circuit ပေးနိုင်တယ်။
+t72.016	လမ်းကြောင်းအရှည်, regeneration နဲ့ protection topology က mobile transport လို အာရုံခံတဲ့ service တွေအတွက် latency, synchronisation နဲ့ upgrade အချိန်ကို လွှမ်းမိုးတယ်။
+t73.001	BGP: policy ထိန်းထားတဲ့ reachability (§7.2.2.1)
+t73.002	CH7 · Broadband
+t73.003	BGP က route သယ်ဖြစ်တဲ့ policy system။ ဦးစားပေးလမ်းကြောင်းက အတိုဆုံး မဟုတ်ဘဲ သင့် policy ကြိုက်တဲ့ လမ်း။
+t73.004	အခြေခံ
+t73.005	<b>အတိုချုပ်:</b> <b>autonomous system (AS)</b> က routing policy တစ်ခုအောက်ရှိ, AS number ရှိတဲ့ network။ AS အတွင်းမှာ IGP (OSPF, IS-IS) က route တွက်တယ်။ <b>BGP</b> က ဘယ် prefix တွေ ရောက်နိုင်လဲ တခြား AS တွေကို ပြောတယ်။ BGP speaker တွေ <b>TCP</b> ပေါ်မှာ peer လုပ်တယ်။
+t73.006	Message
+t73.007	တာဝန်
+t73.008	OPEN
+t73.009	Session နဲ့ parameter တွေ တည်ဆောက်
+t73.010	KEEPALIVE
+t73.011	Session ရှင်နေသေးကြောင်း အတည်ပြု
+t73.012	UPDATE
+t73.013	Prefix ကြော်ငြာ (NLRI + attribute) ဒါမှမဟုတ် ရုပ်သိမ်း
+t73.014	NOTIFICATION
+t73.015	Error အစီရင်ခံပြီး session ပိတ်
+t73.016	ကြာရှည်တဲ့ session က အပြောင်းအလဲ တိုးလာတာပဲ သယ်လို့ အကြီးစား ဖလှယ်မှုကို လက်တွေ့ကျစေတယ်။ Session reset ဆိုရင် အများကြီး ပြန်သင်ရတယ်။
+t73.017	eBGP vs iBGP
+t73.018	eBGP
+t73.019	iBGP
+t73.020	<b>ကြား</b>
+t73.021	AS မတူတွေ
+t73.022	AS တူထဲက router တွေ
+t73.023	<b>ရည်ရွယ်ချက်</b>
+t73.024	Customer, peer, provider နဲ့ service prefix တွေကို policy အလိုက် ကြော်ငြာ
+t73.025	ပြင်ပကသင်ထားတဲ့ route တွေကို လိုတဲ့ router တွေဆီ ဖြန့်
+t73.026	<b>စည်းမျဉ်း</b>
+t73.027	အပြင်ကြော်ငြာတဲ့အခါ ကိုယ့် AS number ကို AS_PATH ထဲ ထည့်
+t73.028	iBGP peer တစ်ခုက သင်ထားတဲ့ route ကို နောက် iBGP peer ဆီ ပြန်<b>မ</b>ကြော်ငြာ
+t73.029	<b>Route reflector များ</b>iBGP စည်းမျဉ်းကြောင့် ရိုးရိုး iBGP မှာ <b>full mesh</b> လိုပြီး session က n(n−1)/2 လောက် တိုးတယ်။ Route reflector ကို သူ့ client တွေဆီ route ပြန်ဟပ်ခွင့်ပေးထားလို့ session အရေအတွက် သိသိသာသာ ကျတယ်။ ပေးရတာ: reflector တွေ ဘယ်နေရာချလဲ, policy ဘယ်လိုထားလဲက client တွေ ဘယ်လမ်းကြောင်း မြင်ပြီး ရွေးလဲကို ပြောင်းတယ်။ Router 20: full mesh မှာ session 190 vs reflector တစ်ခုနဲ့ 20 လောက် (client session, redundancy မထည့်)။
+t73.030	Path-vector နဲ့ attribute များ
+t73.031	<b>အတိုချုပ်:</b> route က <b>AS_PATH</b> (ဖြတ်ခဲ့တဲ့ AS စာရင်း) ကို သယ်တယ်။ လမ်းကြောင်းထဲမှာ ကိုယ့် AS ကို မြင်တဲ့ router က ငြင်းပယ်လို့ interdomain <b>loop prevention</b> ရတယ်။ လက်ခံသူက <b>import policy</b> သုံး, best path ရွေး, ပြီးရင် တခြားသူကို မပြောခင် <b>export policy</b> သုံးတယ်။ BGP က သိတဲ့ path အားလုံး မဟုတ်ဘဲ ရွေးထားတဲ့ ရလဒ်တွေကို ဖြန့်တယ်။
+t73.032	Attribute
+t73.033	သယ်တာ
+t73.034	Policy role
+t73.035	AS_PATH
+t73.036	ဖြတ်ခဲ့တဲ့ AS များ
+t73.037	Loop ရှာဖွေ; ဦးစားပေးမှုကို မကြာခဏ လွှမ်းမိုး
+t73.038	NEXT_HOP
+t73.039	Prefix ဆီ နောက် router
+t73.040	BGP ရွေးချယ်မှုကို forwarding topology နဲ့ ချိတ်
+t73.041	LOCAL_PREF
+t73.042	AS အတွင်း သတ်မှတ်ပြီး မျှဝေတဲ့ ဦးစားပေးမှု
+t73.043	AS က ဘယ် exit ဒါမှမဟုတ် upstream ကို ဦးစားပေးလဲ
+t73.044	MED
+t73.045	အိမ်နီးချင်း AS ထဲ ဝင်ဖို့ အကြံပြု entry point
+t73.046	အိမ်နီးချင်းကို link အများထဲက ရွေးဖို့ ကူညီ
+t73.047	ORIGIN
+t73.048	Route က BGP ထဲ ဘယ်လိုဝင်လာလဲ
+t73.049	ရွေးချယ်ရေး နဲ့ diagnostic အချက်ပြ အပို
+t73.050	Community
+t73.051	Policy tag
+t73.052	Filtering, ဦးစားပေးမှု, ဖြန့်ဝေမှုအတွက် route တွေ အုပ်စုဖွဲ့
+t73.053	<b>Exercise 4 အတွက် စဉ်းစားရမယ့် အစဉ်</b>Local policy အားကောင်းတာ အရင် (<b>LOCAL_PREF ပိုမြင့်</b>တာ AS အတွင်း နိုင်), ပြီးရင် <b>AS_PATH</b> ပိုတို, ပြီးရင် အိမ်နီးချင်း AS တူကလာတဲ့ path တွေ ယှဉ်ရင် MED, ပြီးရင် <b>NEXT_HOP</b> ဆီ IGP cost (အနီးဆုံး exit)။ အစဉ်အတိအကျက implementation နဲ့ policy ပေါ် မူတည်တယ်။
+t73.054	ပုံမှန် provider policy: customer route ကို peer ဒါမှမဟုတ် transit route ထက် ဦးစားပေး, customer တစ်ယောက်ကို နောက်တစ်ယောက်အတွက် transit မဖြစ်အောင် တား, outbound traffic ကို ဦးစားပေး upstream ဆီ လမ်းကြောင်းပေး။
+t73.055	<b>Withdrawal နဲ့ convergence:</b> prefix ရုပ်သိမ်းရင် peer တစ်ခုစီ selection နဲ့ policy ပြန်လုပ်ရပြီး မတည်ငြိမ်ခင် ကြားလမ်းကြောင်း အများကို ဖြတ်နိုင်တယ်။ ဆိုးတဲ့ churn က flapping။
+t73.056	<b>ကာကွယ်ရေးများ:</b> prefix နဲ့ AS-path filter, max-prefix ကန့်သတ်, protected session, community ကို ဂရုတစိုက်ကိုင်တွယ်, origin ပြောင်းလဲမှု monitor, route-origin validation။ မရှိရင်: route leak နဲ့ prefix hijack။
+t73.057	<b>BGP နဲ့ MPLS အလုပ်ခွဲ:</b> BGP က ဘယ် route နဲ့ service info ဖြန့်မလဲ ဆုံးဖြတ် (PE router တွေကြား VPN route အပါအဝင်)။ MPLS က packet တွေကို label လမ်းကြောင်းပေါ် သယ်တယ်။
+t73.058	▸ အခန်း 7 လေ့ကျင့်ခန်း 3, 4, 5 (eBGP/iBGP, selection, withdrawal)
+t73.059	<b>3</b> eBGP vs iBGP နဲ့ route reflector → eBGP က AS တွေကြား, iBGP က AS တစ်ခုအတွင်း ပြင်ပ route တွေကို လိုတဲ့ router တွေဆီ သယ်တယ်။ iBGP က route ကို iBGP peer တစ်ခုကနေ နောက်တစ်ခုဆီ မလွှဲလို့ full mesh လိုပြီး scale ဆိုးတယ်။ Route reflector က session လျှော့; အပေးအယူက နေရာချထားမှုနဲ့ policy က path ရွေးချယ်မှုကို ထိခိုက်တာ။
+t73.060	<b>4</b> Prefix တစ်ခုအတွက် ကြော်ငြာ နှစ်ခု → အထက်က အစဉ်နဲ့ ယှဉ်ပြီး policy က "အတိုဆုံး" ကို ကျော်နိုင်တယ်လို့ ပြော။ ဥပမာ: path A မှာ LOCAL_PREF 200 ပေမဲ့ AS_PATH ပိုရှည်, path B က ပိုတိုပြီး LOCAL_PREF 100 → A နိုင်။
+t73.061	<b>5</b> Withdrawal → UPDATE က prefix ကို ဖယ်, လက်ခံသူတွေ ဖျက်, selection ပြန် run, အစားထိုးရှိရင် ကြော်ငြာ, သူတို့ရဲ့ အိမ်နီးချင်းတွေ ထပ်လုပ်။ အပြောင်းအလဲတွေက AS အများကြီးကို အဆင့်တိုင်း policy processing နဲ့ လှိုင်းလို ပျံ့လို့ convergence ကြာတယ် (flap တွေက ပိုကြာစေနိုင်)။

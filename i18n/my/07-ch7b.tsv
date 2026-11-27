@@ -1,0 +1,77 @@
+# Chapter 7 (7.4, 7.5)
+t74.001	MPLS: label, VPN နဲ့ traffic engineering (§7.2.2.2)
+t74.002	CH7 · Broadband
+t74.003	MPLS က hop တိုင်းမှာ destination IP ကို ရှာမယ့်အစား edge မှာ ရွေးထားတဲ့ label တိုတိုနဲ့ forward လုပ်တယ်။
+t74.004	Push, swap, pop
+t74.005	<b>FEC:</b> forwarding ဆက်ဆံပုံ တူတူရတဲ့ packet အမျိုးအစား။ Ingress LER က destination prefix, interface, VPN, QoS class ဒါမှမဟုတ် TE policy သုံးပြီး ဆုံးဖြတ်တယ်။
+t74.006	<b>LER</b> (edge) က push နဲ့ pop လုပ်တယ်။ <b>LSR</b> (အတွင်း) က အပေါ်ဆုံး label ကို ဖတ်ပြီး swap လုပ်တယ်။ Label က table ကို index လုပ်လို့ transit မှာ longest-prefix lookup မလိုဘူး။ Label က address မဟုတ်သလို IP routing ကိုလည်း အစားမထိုးဘူး။
+t74.007	<b>LSP</b> က ဦးတည်ရာရှိတဲ့ label လမ်းကြောင်း။ ပြန်လာတဲ့ traffic က တခြားလမ်း ယူနိုင်တယ်။
+t74.008	Table များ: FEC-to-NHLFE (ဝင်လာတဲ့ packet), incoming label map (label ပါ packet), NHLFE (ထွက်မယ့် interface, next hop, operation)။
+t74.009	<b>Penultimate-hop popping:</b> egress မတိုင်ခင် router က outer label ကို ဖယ်ပြီး egress ကို lookup တစ်ခု သက်သာစေတယ်။
+t74.010	Label stack နဲ့ BGP/MPLS VPN
+t74.011	<b>အတိုချုပ်:</b> <b>outer label</b> က packet ကို core ဖြတ်ပြီး မှန်ကန်တဲ့ egress PE ဆီ ပို့တယ်။ <b>Inner label</b> က အဲ့မှာ VPN (VRF) ဒါမှမဟုတ် customer attachment ကို ရွေးတယ်။ Core P router တွေက outer label ကိုပဲ ဖတ်လို့ <b>customer route မကိုင်ဘူး</b>။ CE router တွေက PE router တွေနဲ့ route ဖလှယ်, PE တစ်ခုစီက VPN တစ်ခုလျှင် VRF တစ်ခု ထား, BGP က VPN route တွေကို PE တွေကြား ဖြန့်တယ်။
+t74.012	<b>ခွဲထားတာ encryption မဟုတ်ဘူး</b>MPLS VPN က customer တွေကို routing နဲ့ forwarding မှာ ခွဲထားတယ်။ Provider ကနေ payload ကို မဖုံးဘူး။ Confidentiality အတွက် IPsec လို အပိုတစ်ခုခု လိုတယ်။
+t74.013	Traffic engineering
+t74.014	<b>အတိုချုပ်:</b> shortest-path routing က အားလုံးကို အစျေးအပေါဆုံး လမ်းပေါ် ပုံထားပြီး နောက်လမ်းက အလကားဖြစ်နေနိုင်တယ်။ <b>TE LSP</b> ကို constraint (bandwidth, policy, latency, ထည့်/ရှောင်ရမယ့် link) နဲ့ အတိအကျ လမ်းကြောင်းချတယ်။ <b>RSVP-TE</b> က အဲ့လို tunnel တွေကို signal လုပ်ပြီး resource reserve လုပ်တယ်။
+t74.015	Utilisation နဲ့ service support ပိုကောင်းပေမဲ့ monitor, ကာကွယ်, ပျက်ပြီးနောက် ပြန်တွက်ရမယ့် state ဖန်တီးတယ်။
+t74.016	Network တစ်ခုလုံးအတွက် planning tool, packet တိုင်း QoS ပိုကောင်းမယ်လို့ အာမခံချက် မဟုတ်ဘူး။
+t74.017	MPLS က ကျန်းမာတဲ့ IP routing, label distribution နဲ့ operations ကို မှီခိုတယ်။ အောက်က optical ပျက်ရင် LSP အများကြီး တပြိုင်နက် ပျက်နိုင်လို့ adjacency, binding, LSP state, loss, latency နဲ့ transport alarm တွေကို တွဲကြည့်ပါ။
+t74.018	▸ အခန်း 7 လေ့ကျင့်ခန်း 6, 7, 8 (push/swap/pop, label, TE)
+t74.019	<b>6</b> FEC ထဲ ခွဲပြီးနောက် ingress LER မှာ push; transit LSR တိုင်းမှာ swap, ဝင်လာတဲ့ label ကို local အဓိပ္ပာယ်ရှိတဲ့ ထွက် label နဲ့ အစားထိုး; egress မှာ pop (PHP နဲ့ဆို hop တစ်ခု စောပြီး) IP packet က label မပါဘဲ ထွက်တယ်။ Fig 7.4 ဂဏန်းသုံး: 100 → 240 → 77။
+t74.020	<b>7</b> Outer transport label က packet ကို မှန်ကန်တဲ့ egress PE ဆီ ရွှေ့; inner VPN label က အဲ့မှာ VRF ကို ရွေးတယ်။ P router တွေက outer label ကိုပဲ ကြည့်လို့ core မှာ customer route မသိမ်းဘူး။ Core router တိုင်း customer တိုင်းကို မသိဘဲ provider က service ထည့်နိုင်တာ ဒီလိုပဲ။
+t74.021	<b>8</b> Shortest-path forwarding က load မကြည့်ဘဲ cost အနည်းဆုံးလမ်းကို လိုက်တယ်။ TE LSP ကို constraint နဲ့ ရွေးပြီး capacity အပိုရှိတဲ့ လမ်းကို သုံးနိုင်တယ်။ Signalling နဲ့ state အပိုကုန်ပြီး ပျက်ရင် ပြန်စီစဉ်ရတယ်။
+t75.001	FTTH/PON, fiber-centric နဲ့ hybrid access
+t75.002	CH7 · Broadband
+t75.003	Access နည်းပညာကို medium, အားသာချက် နဲ့ စိန်ခေါ်မှုနဲ့ ရွေးပါ။ FTTH/PON က capacity မြင့်, civil ကုန်ကျစရိတ် မြင့်တဲ့ဘက်။ Hybrid တွေက fiber ဆီ အဆင့်လိုက် ရောက်တယ်။
+t75.004	နည်းပညာ
+t75.005	Medium
+t75.006	အားသာချက်
+t75.007	ပုံမှန် စိန်ခေါ်မှု
+t75.008	FTTH/PON
+t75.009	Fiber
+t75.010	Capacity အလွန်မြင့်
+t75.011	Civil works ကုန်ကျစရိတ်
+t75.012	DOCSIS cable
+t75.013	Coax
+t75.014	တပ်ဆင်ပြီး plant ကို ပြန်သုံး
+t75.015	Shared-medium contention
+t75.016	DSL
+t75.017	Twisted pair
+t75.018	Legacy နေရာအနှံ့ ရနိုင်
+t75.019	အကွာအဝေးကို အာရုံခံ
+t75.020	Fixed wireless
+t75.021	Radio
+t75.022	Deploy မြန်
+t75.023	Spectrum နဲ့ propagation ကန့်သတ်ချက်
+t75.024	FTTH/PON topology
+t75.025	<b>အတိုချုပ်:</b> OLT က downstream အလင်း လွှတ်; splitter က field power မလိုဘဲ ခွဲ; ONT တစ်ခုစီက Ethernet/voice/video အဖြစ် ပြောင်း။ Subscriber တွေ မထပ်အောင် upstream ကို အချိန်နဲ့ ညှိတယ်။ <b>တာဝန်ခွဲပုံ (ex 10):</b> feeder = OLT ဆီ ပြန်သွားတဲ့ မျှသုံး provider အပိုင်း, splitter = passive ခွဲဆုံရာ, split ratio နဲ့ loss ဆုံးဖြတ်တဲ့နေရာ, ONT/drop = subscriber နယ်နိမိတ် နဲ့ local service လွှဲပြောင်းရာ။
+t75.026	Optical budget
+t75.027	<b>အတိုချုပ်:</b> passive element တိုင်း power စားတယ်။ စုစုပေါင်း path loss က transceiver pair ထောက်ပံ့တာအတွင်း သက်သောင့်သက်သာ ရှိရမယ်။ Margin = (Tx power − Rx sensitivity) − စုစုပေါင်း loss။
+t75.028	အစိတ်အပိုင်း
+t75.029	ပုံမှန် loss
+t75.030	မှတ်ချက်
+t75.031	Fiber
+t75.033	လမ်းကြောင်းအရှည်, fiber အမျိုးအစား, wavelength
+t75.034	Splice များ
+t75.035	စုစုပေါင်း 0.2–1 dB
+t75.036	Splice point အားလုံးမှာ ပေါင်းလာ
+t75.037	Connector များ
+t75.038	စုစုပေါင်း 0.5–1.5 dB
+t75.039	သန့်ရှင်းမှု, polish, တွဲပုံ
+t75.040	Splitter
+t75.042	1:8 / 1:16 / 1:32 / 1:64 ပေါ် မူတည်
+t75.043	အရန် margin
+t75.045	အိုမင်းမှု, ပြင်ဆင်မှု, အပူချိန်, တိုင်းတာမှု error
+t75.046	စုစုပေါင်း
+t75.048	PON system ရဲ့ budget ထဲ ဝင်ရမယ်
+t75.049	<b>လက်တွေ့ စည်းမျဉ်း</b>Ideal 1:N splitter က 10·log₁₀(N) dB လောက် ဆုံးရှုံးပြီး တကယ့်ဟာက နည်းနည်းပိုတယ်။ Split နှစ်ဆတိုင်း 3 dB လောက်ကုန်လို့ 1:64 က 1:32 နဲ့ယှဉ်ရင် reach ကို စားတယ်။ RF Lab ထဲက optical-budget calculator ကို သုံးပါ။
+t75.050	<b>Operations:</b> power သုံး field အစိတ်အပိုင်း နည်းလို့ ပျက်တာနည်းပေမဲ့ connector, ကွေး, splitter လမ်းကြောင်း နဲ့ registration fault တွေက optical diagnostic ကျွမ်းကျင်မှု (power reading, event trace, OLT telemetry) လိုတယ်။ Splitter နေရာ နဲ့ port assignment ကို ဂရုတစိုက် မှတ်တမ်းတင်ပါ။
+t75.051	<b>အသုံးပြုမှု အရေးကြီး:</b> အိမ် 32 မှာ 6 ခုပဲ active ဖြစ်တာက ညနေ peak မှာ အိမ် 32 လုံး multi-gigabit tier သုံးတာနဲ့ အပြုအမူ မတူဘူး။
+t75.052	<b>Upgrade:</b> OLT/ONT နဲ့ optics လဲပြီး ပိုမြန်တဲ့ PON မျိုးဆက်ဆီ ပြောင်းနိုင်ပေမဲ့ migration အတွင်း passive plant, splitter နဲ့ wavelength plan က ကိုက်ညီနေရမယ်။
+t75.053	Fiber-centric နဲ့ hybrid
+t75.054	<b>Fiber-centric:</b> capacity မြင့်, attenuation နည်း, upgrade သက်တမ်း ရှည်။ Modulation, wavelength ဒါမှမဟုတ် PON standard ကို တိုးတက်အောင် လုပ်နေစဉ် cable က မြေထဲမှာ ဆက်ရှိနိုင်တယ်။ ရေရှည် demand က အစောပိုင်း ကုန်ကျစရိတ်မြင့်တာကို ပေးနိုင်ရင် သင့်တော်တယ် (open-access မြူနီစီပယ် network, နောက်ပိုင်း business နဲ့ small-cell backhaul ပါလုပ်မယ့် ဆင်ခြေဖုံးအသစ်)။ Gigabit ကြော်ငြာ တကယ်ဖြစ်မဖြစ်ကို optical budget နဲ့ ဆောက်လုပ်ရေး အရည်အသွေးက ဆုံးဖြတ်ဆဲ။
+t75.055	<b>Hybrid (HFC, fiber-to-the-cabinet):</b> network ထဲ နက်နက်ထိ fiber, နောက်ဆုံးအပိုင်းအတွက် ရှိပြီးသား coax ဒါမှမဟုတ် copper။ စျေးပေါပြီး မြန်, ကူးပြောင်းရေးအတွက် ကောင်း, ဒါပေမဲ့ user တွေက <b>အားအနည်းဆုံးအပိုင်း</b>ကို ခံစားရပြီး fiber ကို ပိုနီးအောင် တွန်းရမယ့် ဖိအား ဆက်တိုးတယ်။ HFC မှာ node တစ်ခုလျှင် အိမ်အရေအတွက်ကို အချိန်နဲ့အမျှ လျှော့ပါ။
+t75.056	▸ အခန်း 7 လေ့ကျင့်ခန်း 9, 10, 11 (fiber vs fixed wireless, PON role, connector နဲ့ budget)
+t75.057	<b>9</b> ဆင်ခြေဖုံး rollout: fiber = capacity အမြင့်ဆုံး, သက်တမ်း အရှည်ဆုံး, civil works စျေးကြီး, ဆောက်ရ နှေး။ Fixed wireless = deploy မြန်ပြီး စျေးပေါ, spectrum, line of sight နဲ့ propagation က ကန့်သတ်, sector တစ်ခုချင်း capacity မျှသုံး (fiber backhaul လည်း လိုဆဲ)။ အဆင့်လိုက် ရွေးစရာ: fixed wireless အရင်, demand က သင့်တော်တဲ့နေရာ fiber။
+t75.058	<b>10</b> Feeder: OLT ကနေ splitter, branch ပေါ်က subscriber အားလုံး မျှသုံး။ Splitter: passive ခွဲခြင်း, split ratio နဲ့ loss budget ရဲ့ အစိတ်အပိုင်းကြီးကို သတ်မှတ်။ ONT: drop ရဲ့ အဆုံး, နယ်နိမိတ် နဲ့ customer ဘက် service။ Registration failure က သုံးခုထဲက ဘယ်မှာမဆို ရှိနိုင်လို့ diagnosis ကလည်း အဲ့ခွဲပုံအတိုင်း လိုက်တယ်။
+t75.059	<b>11</b> Connector ညစ်ပတ် ဒါမှမဟုတ် polish မှားရင် fiber လမ်းကြောင်းမှန်နေရင်တောင် ပျက်တယ်, insertion loss နဲ့ reflection ကို သူတို့က သတ်မှတ်ပြီး စုစုပေါင်း loss budget က transceiver ကန့်သတ်ချက်အောက်မှာ ရှိရမှာမို့။ Interface မှာ physical အမှားသေးသေးက service ကို ကြီးကြီးမားမား ထိခိုက်စေပြီး အစိတ်အပိုင်းတွေ အိုလာတာနဲ့ margin ကို လျှော့စေတယ်။
