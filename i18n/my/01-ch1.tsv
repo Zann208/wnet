@@ -1,0 +1,201 @@
+# Chapter 1
+t11.001	Layers, frames နဲ့ network လည်ပတ်ပုံ နှစ်မျိုး
+t11.002	CH1 · Architecture
+t11.003	Wireless network တစ်ခုက အစိတ်အပိုင်းတစ်ခုတည်း မြန်လို့ မမြန်ဘူး — အစိတ်အပိုင်းအားလုံး တွဲလုပ်နိုင်မှ မြန်တယ်။
+t11.004	Layer 5 ခု
+t11.005	<b>အတိုချုပ်:</b> <b>Physical</b> (radio signal ပို့) → <b>MAC</b> (ဘယ်သူ ပြောမလဲ ဆုံးဖြတ်) → <b>Network</b> (လမ်းကြောင်းရှာ) → <b>Transport</b> (ရောက်မရောက် စစ်) → <b>Application</b> (သင့် app)။ Layer ခွဲထားတာက အပိုင်းတစ်ခုကို တခြားအပိုင်း မပျက်စေဘဲ တိုးတက်အောင် လုပ်နိုင်ဖို့ပါ။
+t11.006	<b>ဥပမာပေးရရင်</b>ကုမ္ပဏီတစ်ခု။ စာတိုက်ခန်း (Physical) က သေတ္တာတွေ ရွှေ့တယ်၊ အချိန်ဇယားစားပွဲ (MAC) က ဘယ်သူ့သေတ္တာ အရင်သွားမလဲ ဆုံးဖြတ်တယ်၊ logistics (Network) က လမ်းကြောင်းရွေးတယ်၊ quality control (Transport) က ဘာမှ မပျောက်ဘူးဆိုတာ စစ်တယ်၊ customer (Application) က ပစ္စည်းရတယ်။
+t11.007	<b>အဓိက အချက်</b>မြင်ရတဲ့ ပြဿနာအများစုက <b>PHY–MAC နယ်စပ်</b>မှာ ရှိတယ်။ Channel ကျယ်တာက physical ရွေးချယ်မှုပေမဲ့ အိမ်နီးချင်းတွေအတွက် clean channel နည်းသွားစေတယ် — အဲ့ဒါက MAC အဆင့်မှာ စောင့်ရတာ၊ collision ဖြစ်တာအဖြစ် ပေါ်လာတယ်။ နှစ်ခုကို ချိတ်ဆက်နေတဲ့ subsystem တစ်ခုအဖြစ် မြင်ပါ။
+t11.008	Frames — networking ရဲ့ စာအိတ်များ
+t11.009	<b>အတိုချုပ်:</b> frame = <b>header</b> (address + control) + <b>payload</b> (data) + <b>FCS ပါတဲ့ trailer</b> (ပျက်စီးမှုကို ဖမ်းတဲ့ checksum)။ Frame က <b>hop တစ်ခု</b>စာပဲ သက်တမ်းရှိတယ်; အထဲက IP packet ကတော့ ခရီးတစ်လျှောက်လုံး သွားတယ်။
+t11.010	<b>ဥပမာပေးရရင်</b>နိုင်ငံခြားကို လက်ဆောင်ပို့တာ။ လက်ဆောင် (IP packet) က အဆုံးထိ သွားတယ်။ အဆင့်တိုင်းမှာ နောက်ဒေသခံ address ရေးထားတဲ့ ဒေသခံ စာအိတ်အသစ် (frame) တစ်ခု ရတယ်။
+t11.011	ဒါကြောင့် IPv4 မှာ <b>ARP</b> လိုတယ်: IP packet က local link ကို မဖြတ်ခင် ပို့သူက နောက်ရပ်မယ့်နေရာရဲ့ MAC address ကို သိထားရမယ်။ Wi-Fi frame အမျိုးအစား သုံးမျိုးရှိတယ်:
+t11.012	<b>Management</b> — ဝင်ခြင်း/ထွက်ခြင်း: discovery, authentication, association, roaming။
+t11.013	<b>Control</b> — ယာဉ်ထိန်းရဲ: medium ကို ညှိပေးခြင်း, ACK ("ရပြီ")။
+t11.014	<b>Data</b> — သင့်ရဲ့ တကယ့် traffic။
+t11.015	<b>ဥပမာ</b>Box ပေါ်မှာ 1200 Mb/s လို့ရေးထားပေမဲ့ download က လေးလံနေတယ်။ Beacon, probe, ACK နဲ့ retransmission တွေအားလုံး air time ကုန်စေပြီး <i>user data မပါဘူး</i>။ ကြော်ငြာ PHY rate ≠ တကယ်ရတဲ့ throughput။
+t11.016	▸ အသေးစိတ် — Wi-Fi frame vs Ethernet frame
+t11.017	Ethernet frame က ရိုးရှင်းတယ်: destination, source, type, payload, FCS — တည်ငြိမ်တဲ့ wired link အတွက် ဒီဇိုင်းထားတာ။
+t11.018	Radio က မျှဝေသုံးရပြီး ရှုပ်ထွေးလို့ Wi-Fi frame မှာ ပိုပါတယ်: medium ဘယ်လောက်ကြာကြာ busy ဖြစ်မလဲ (duration), frame ဘယ်ဘက်သွားလဲ (wired distribution system ဆီ သို့မဟုတ် ကနေ), ထပ်နေတာ ရှာဖို့ sequence number, address field <b>လေးခု</b>အထိ။ အတိအကျ ပုံစံကို အခန်း 2 မှာ ရှင်းထားတယ်။
+t11.019	Radio အရင်းအမြစ် လေးမျိုး (Table 1.1)
+t11.020	<b>အတိုချုပ်:</b> radio ရွေးချယ်မှုတိုင်းက အပေးအယူ — channel ကျယ် = မြန်ပေမဲ့ clean channel နည်း · coding အားကောင်း = စိတ်ချရပေမဲ့ payload နည်း · antenna ဦးတည် = link အားကောင်းပေမဲ့ ချိန်ရွယ်ဖို့ လို · MAC ပုံစံ = ယှဉ်ပြိုင် (ပြောင်းလွယ်, busy ဖြစ်ရင် ရှုပ်) သို့မဟုတ် schedule (စနစ်ကျ, ရှုပ်ထွေး)။
+t11.021	ရွေးချယ်မှု
+t11.022	ရတာ
+t11.023	ပေးရတာ
+t11.024	Bandwidth ကျယ်
+t11.025	အမြင့်ဆုံး speed ပိုမြင့်
+t11.026	အိမ်နီးချင်းအတွက် channel နည်း, interference များ
+t11.027	Robust coding
+t11.028	SNR နိမ့်ချိန် error နည်း
+t11.029	တကယ့် data အတွက် နေရာနည်း
+t11.030	Directional antenna
+t11.031	Link အားကောင်း, interference နည်း
+t11.032	မှန်မှန်ချိန်ရ; coverage မညီ
+t11.033	Contention MAC
+t11.034	ရိုးရှင်း, ပြောင်းလွယ်, burst traffic နဲ့ သင့်
+t11.035	Load များရင် collision, စောင့်ရ
+t11.036	Scheduled MAC
+t11.037	ကြိုတင်ခန့်မှန်းနိုင်, QoS အားကောင်း
+t11.038	ဗဟို ဦးနှောက် လို
+t11.039	<b>ဥပမာ</b>AP နားမှာ ထိုင်ရင် → laptop က မြန်ပြီး အန္တရာယ်ရှိတဲ့ mode (symbol တစ်ခုမှာ bit များများ) သုံးတယ်။ ထောင့်ကို လျှောက်သွားရင် → နှေးပြီး စိတ်ချရတဲ့ mode ကို ပြန်ဆင်းတယ်။ အဲ့လို အလိုအလျောက် ပြောင်းတာက <b>adaptive modulation and coding</b>။ ဝေးပြီးနှေးတဲ့ client တစ်ခုက byte တစ်ခုစီအတွက် channel ကို အများကြီး ပိုကြာကြာ ယူထားတယ် — ဒါကြောင့် raw bitrate မဟုတ်ဘဲ <b>air-time fairness</b> ကို သုံးတယ်။
+t11.040	Infrastructure vs Ad Hoc
+t11.041	<b>အတိုချုပ်:</b> <b>Infrastructure</b> — လူတိုင်း ဗဟို AP ကနေတဆင့် ပြောတယ်: စီမံရလွယ်, AP ထပ်ထည့်ပြီး ချဲ့နိုင်, ဗဟို security (single point of failure လည်း ဖြစ်)။ <b>Ad hoc</b> — device တွေ တိုက်ရိုက်ပြော, ခေါင်းဆောင်မရှိ: setup မြန်, စီမံရခက်, ဗဟို access control မရှိ။
+t11.042	<b>ဥပမာပေးရရင်</b>ဆရာရှိတဲ့ စာသင်ခန်း (စနစ်ကျ, စည်းကမ်းရှိ, ကျောင်းတစ်ကျောင်းလုံးထိ ချဲ့နိုင်) vs admin မရှိတဲ့ group chat (စရတာ မြန်, ကြီးလာရင် ရှုပ်ပွ)။
+t11.043	အချက်
+t11.044	Infrastructure
+t11.045	Ad hoc
+t11.046	ညှိနှိုင်းမှု
+t11.047	ဗဟို AP / base station
+t11.048	တန်းတူ peer တွေကြား မျှဝေ
+t11.049	ကြီးထွားလာရင်
+t11.050	AP ထပ်ထည့်
+t11.051	မြန်မြန် ရှုပ်လာ
+t11.052	Management &amp; security
+t11.053	စည်းမျဉ်းနဲ့ monitoring အတွက် နေရာတစ်ခုတည်း
+t11.054	ဗဟို control မရှိ, ခိုးနားထောင်ရလွယ်
+t11.055	သုံးတဲ့နေရာ
+t11.056	ရုံး, campus, cellular
+t11.057	အရေးပေါ်, စစ်ရေး, ယာယီ
+t11.058	<b>Assignment 1 ဒီမှာ</b>သင်တင်ထားတဲ့ အဖြေက ဒီနှစ်ခုကို coordination, scalability နဲ့ security အရ ယှဉ်ထားတယ် — စာအပြည့်အစုံ ASSIGNMENTS tab မှာ။ ချဲ့ချင်ရင် coverage extension (fixed backhaul + roaming vs peer forwarding သက်သက်) က စတုတ္ထ ရှုထောင့် ကောင်းတစ်ခု။
+t12.001	အစိတ်အပိုင်းများ: AP, controller, cable, roaming
+t12.002	CH1 · Architecture
+t12.003	Station, access point, controller, power ပါတဲ့ cable — နဲ့ လမ်းလျှောက်ရင်း connection မပြတ်အောင် လုပ်ပေးတဲ့ စည်းမျဉ်းများ။
+t12.004	Cell တစ်ခု ဘယ်လောက် သယ်နိုင်လဲ?
+t12.005	Capacity = bandwidth × signal အရည်အသွေး။ Spectrum ပိုရ ဒါမှမဟုတ် signal ပိုသန့်ရင် capacity ပိုရ။ တကယ့် system တွေက ဒီ ကန့်သတ်ချက်အောက်မှာပဲ ရှိတယ်။
+t12.006	<b>ဥပမာ</b>20 MHz channel နှစ်ခု။ Signal ကောင်း (SNR 20 dB = 100×) → ≈ <b>133 Mb/s</b>။ အားနည်း (10 dB = 10×) → ≈ <b>69 Mb/s</b>။ Bandwidth တူတယ်; ပိုသန့်တဲ့ channel က နှစ်ဆနီးပါး သယ်တယ်။ <span class="mono">(dB စည်းမျဉ်း: +10 dB = ratio 10×။)</span>
+t12.007	သိထားရမယ့် နာမည်များ
+t12.008	<b>အတိုချုပ်:</b> <b>SSID</b> = မြင်ရတဲ့ network နာမည် · <b>BSS</b> = AP radio တစ်ခု + သူ့ device များ · <b>BSSID</b> = အဲ့ radio ရဲ့ MAC address · <b>ESS</b> = SSID တစ်ခုတည်း မျှသုံးတဲ့ AP အများ, roaming ဖြစ်နိုင်အောင် လုပ်ပေးတာ ဒါပဲ။
+t12.009	<b>ဥပမာ</b>"CMU-WiFi" က ဖုန်းမှာ တစ်ခါပဲ ပေါ်ပေမဲ့ campus မှာ AP ရာနဲ့ချီ ရှိတယ်။ AP radio တစ်ခုစီက BSS တစ်ခုစီ; အားလုံးပေါင်း ESS တစ်ခု ဖြစ်တယ်။ အဆောက်အဦတွေကြား လျှောက်ရင် ဖုန်းက နာမည်တူအောက်မှာ BSS တစ်ခုကနေ တစ်ခု ခုန်ကူးတယ်။
+t12.010	AP စီမံပုံ သုံးမျိုး (Table 1.7)
+t12.011	Model
+t12.012	လုပ်ငန်းသုံး အမည်
+t12.013	ဦးနှောက် ရှိတဲ့နေရာ…
+t12.014	အသင့်တော်ဆုံး
+t12.015	အားနည်းချက်
+t12.016	Autonomous
+t12.017	FAT / standalone
+t12.018	AP တစ်ခုချင်းစီမှာ
+t12.019	အိမ်, ရုံးသေး, lab
+t12.020	AP များလာရင် setting တွေ မညီတော့
+t12.021	Controller-managed
+t12.022	FIT / thin / lightweight
+t12.023	ဗဟို WLAN controller
+t12.024	Campus, ဆေးရုံ, ဂိုဒေါင်
+t12.025	Controller ကို အမြဲ ဆက်သွယ်နိုင်ရမယ်
+t12.026	Cloud-managed
+t12.027	Cloud AP
+t12.028	Cloud dashboard
+t12.029	site သေးသေး အများကြီး
+t12.030	Internet လို; ပြတ်တောက်ချိန် အပြုအမူကို သတ်မှတ်ထားရ
+t12.031	CAPWAP — AP က controller နဲ့ ဘယ်လိုပြောလဲ
+t12.032	<b>အတိုချုပ်:</b> AP က IP ရ → controller ကို ရှာ → join → ပြီးရင် <b>control channel</b> က setting, heartbeat, status နဲ့ measurement တွေ သယ်တယ်။ User data က ဒီဇိုင်းမှာ tunnel လုပ်ထား<b>မှသာ</b> controller ကို ဖြတ်တယ်; မဟုတ်ရင် local မှာ bridge လုပ်တယ်။
+t12.033	<b>AP state</b> — "ငါက AP-Library-3, radio နှစ်ခုလုံး on, client 27, version 8.2။"
+t12.034	<b>Config command</b> — "Campus-Staff ကို broadcast လုပ်, VLAN 20, WPA2-Enterprise, 5 GHz channel 36။"
+t12.035	<b>Keepalive</b> — heartbeat။ အကြိမ်အတော်များများ လွတ်သွားရင် → controller က AP ကို down လို့ မှတ်ပြီး alarm ပေးတယ်။
+t12.036	<b>Firmware control</b> — "Image ဟောင်းနေပြီ, ဒါကို download လုပ်, သတ်မှတ်ချိန်အတွင်း reboot, ပြန်အစီရင်ခံ။"
+t12.037	<b>Radio measurement</b> — channel utilisation, noise, အနီးက BSSID, client RSSI, retry။
+t12.038	<b>Event</b> — AP join/disconnect, rogue AP, auth မအောင်မြင်, DFS ပြောင်း, port power ကန့်သတ်ချက်။
+t12.039	<b>အဓိက အချက်</b>ဗဟို <b>control</b> ရှိတိုင်း ဗဟို <b>data</b> မလိုဘူး။ Controller က အားလုံးကို အမိန့်ပေးနိုင်ပြီး user traffic ကတော့ local လမ်းတိုကို သွားနိုင်တယ်။
+t12.040	▸ အသေးစိတ် — controller ပျက်သွားရင် ဘာဖြစ်လဲ?
+t12.041	AP အများစုက သိပြီးသား WLAN တွေကို ဆက် serve လုပ်တယ်, ဒါကြောင့် ရှိပြီးသား user တွေ online ဆက်ရှိတယ်။ ဒါပေမဲ့ config အသစ်, telemetry, roaming optimisation နဲ့ တခါတလေ authentication အသစ်တွေ ရပ်သွားတယ်။
+t12.042	ဒါကြောင့် deployment တွေမှာ ကြိုစီစဉ်ထားတယ်: controller redundancy, CAPWAP အတွက် firewall လမ်းကြောင်း, certificate/trust validation, image-download အပြုအမူ, "ပြတ်တောက်ချိန် ဘာတွေ ဆက်အလုပ်လုပ်မလဲ?" ဆိုတာကို စာနဲ့ ရေးထားတဲ့ အဖြေ။
+t12.043	Roaming
+t12.044	<b>အတိုချုပ်:</b> ဘယ်အချိန် ခုန်မလဲကို <b>client</b> က ဆုံးဖြတ်တယ်: signal, retry, beacon loss ကို ကြည့်, scan လုပ်, ပြီးရင် reassociate လုပ်တယ်။ Infrastructure က အကြံပြုရုံပဲ တတ်နိုင်တယ်။ Fast-roaming feature တွေက login ထပ်ခါထပ်ခါ မလုပ်ရအောင် ကျော်ပေးတယ်; VLAN ကို နေရာတိုင်းမှာ အတူတူထားပါ, မဟုတ်ရင် လျှောက်နေရင်း user ရဲ့ IP ပျက်သွားမယ်။
+t12.045	Feature
+t12.046	ဘယ်သူ လုပ်လဲ
+t12.047	ဘာလုပ်လဲ
+t12.048	AP → client
+t12.049	Neighbour list: "သင့်အနီးက AP တွေ ဒီမှာ"
+t12.050	Network → client
+t12.051	အကြံပြုချက်: "ဟိုAP က သင့်ကို ပိုကောင်းကောင်း serve လုပ်နိုင်မယ်"
+t12.052	နှစ်ဖက်လုံး
+t12.053	Fast BSS transition — key အသင့်, login အပြည့် ပြန်မလုပ်ရ
+t12.054	PMK / OKC caching
+t12.055	Infrastructure
+t12.056	802.1X အပြည့် ပြန်မလုပ်ဘဲ key material ကို ပြန်သုံး
+t12.057	<b>သတိ — sticky client</b>Laptop တစ်လုံးက ပိုနီးတဲ့ AP ဘေးမှာ ရပ်နေရင်း ဝေးတဲ့ AP ကို ကပ်ထားတယ်။ အကြောင်းရင်း: overlap အရမ်းများ + client threshold ပျင်းနေ။ ပြင်နည်းက ဒီဇိုင်းအဆင့် — minimum data rate မြှင့်, transmit power လျှော့, device တွေ စောစော ထွက်အောင် overlap ညှိ။
+t12.058	PoE — network cable ကနေ power ပေးခြင်း
+t12.059	<b>အတိုချုပ်:</b> Ethernet cable တစ်ချောင်းက data <b>နဲ့</b> power နှစ်ခုလုံး သယ်တယ်။ အစဉ်: <b>802.3af</b> (PoE) &lt; <b>802.3at</b> (PoE+) &lt; <b>802.3bt</b> (PoE++)။ Power မလောက်ရင် AP က feature တွေကို တိတ်တဆိတ် ပိတ်လိုက်တယ်။
+t12.060	<b>PSE</b> = ပေးသူ (switch သို့မဟုတ် injector)။ <b>PD</b> = လက်ခံသူ (AP)။ Power အပြည့်မပေးခင် ညှိနှိုင်းကြတယ်။
+t12.061	Cable: ကြေးနီ အစစ် (copper-clad aluminium ဘယ်တော့မှ မသုံး), Cat 5e/6/6A, pair လေးစုံလုံး, ~100 m ကန့်သတ်။ ရှည်တဲ့ ဒါမှမဟုတ် ကျပ်ကျပ်စည်းထားတဲ့ cable တွေက power ကို အပူအဖြစ် ဆုံးရှုံးတယ်။
+t12.062	သုံးခုကို တွဲစစ်ပါ: cable category, ညှိထားတဲ့ Ethernet speed (1 / 2.5 / 5 Gb/s), ညှိထားတဲ့ PoE class။
+t12.063	<b>ဥပမာ</b>Floor 3 မှာ Wi-Fi အားနည်းတယ်လို့ user တွေ ပြောတယ်။ တကယ့်အကြောင်းရင်း: အဲ့ AP က 802.3af power ပဲ ရလို့ radio တစ်ခု ပိတ်ပြီး transmit power နိမ့်နိမ့်နဲ့ boot တက်တယ်။ "Radio ပြဿနာ" ထင်ရပေမဲ့ တကယ်က လျှပ်စစ်ပြဿနာ။
+t12.064	▸ အသေးစိတ် — PoE နဲ့ resilience
+t12.065	PoE က power ကို switch closet တွေမှာ စုထားတယ်။ ကောင်းကွက်: UPS တစ်လုံးက ခဏပြတ်ချိန် AP အများကြီးကို အသက်ရှင်စေတယ်။ ဆိုးကွက်: switch တစ်လုံးပျက် ဒါမှမဟုတ် PoE budget ကုန်ရင် cell အများကြီး တပြိုင်နက် ပျက်တယ်။
+t12.066	အရေးကြီးတဲ့ site တွေမှာ ဘယ် switch က ဘယ် AP ကို power ပေးလဲ, PoE budget ဘယ်လောက်ကျန်လဲ, UPS backup ဘယ်လောက်ကြာလဲ, လျှပ်စစ်ပြတ်ရင် ဘယ် WLAN တွေ ဆက်ရှိရမလဲ ဆိုတာ မှတ်တမ်းတင်ထားတယ်။
+t12.067	Wi-Fi အဟောင်းနဲ့ အသစ် အတူနေခြင်း
+t12.068	<b>အတိုချုပ်:</b> legacy device တွေကို လက်ခံပေမဲ့ ကုန်ကျစရိတ်များတယ် — rate နှေးနှေးနဲ့ security အားနည်းတာကို အတင်းသုံးခိုင်းတယ်။ အစီအစဉ်: 2.4 GHz = compatibility band, 5/6 GHz = performance; legacy device တွေကို SSID + VLAN သီးသန့်ပေး; 802.11b rate တွေ ပိတ်; 2.4 GHz မှာ 20 MHz channel။
+t12.069	Standard
+t12.070	2.4 GHz
+t12.071	5 GHz
+t12.072	6 GHz
+t12.073	ရ
+t12.074	မရ
+t12.075	မရ
+t12.076	မရ
+t12.077	ရ
+t12.078	မရ
+t12.079	ရ
+t12.080	ရ
+t12.081	မရ
+t12.083	မရ
+t12.084	ရ
+t12.085	မရ
+t12.087	ရ
+t12.088	ရ
+t12.090	ရ
+t12.091	ရ
+t12.092	ရ
+t12.093	<b>ဥပမာ — သန့်ရှင်းတဲ့ migration</b>Client စာရင်းကို အရင်လုပ်။ ပြီးရင်: laptop နဲ့ ဖုန်းအတွက် ခေတ်မီ main SSID, printer နဲ့ scanner အဟောင်းတွေအတွက် ကန့်သတ်ထားတဲ့ "IoT-Legacy" SSID, ခေတ်နောက်ကျ rate ဒါမှမဟုတ် security အားနည်းတာ လိုအပ်တဲ့ ဘယ်အရာမဆို အငြိမ်းစားပေးမယ့် အစီအစဉ်။
+t12.094	Controller နဲ့ RRM
+t12.095	<b>အတိုချုပ်:</b> Radio Resource Management က closed loop — <b>တိုင်း → ခွဲခြမ်း → ဆုံးဖြတ် → အသုံးချ → ထပ်လုပ်</b>။ Channel ရွေး, power ညှိ, load ညီအောင်လုပ်တယ်။ အန္တရာယ်: အများကြီး, ခဏခဏ ပြောင်းတာ။
+t12.096	Automation အန္တရာယ် နှစ်ခု (exercise 6)
+t12.097	Channel ခဏခဏပြောင်းရင် client တွေ ပြတ်တယ် — တကယ့် RRM က threshold, hysteresis နဲ့ maintenance window တွေ သုံးတယ်။
+t12.098	Transmit power ကို အလွန်အကျွံ လျှော့ရင် coverage hole နဲ့ sticky client တွေ ဖြစ်တယ်။
+t12.099	<b>Backhaul စစ်ပါ</b>Radio cell ပြည့်စုံနေပေမဲ့ uplink ပြည့်နေရင် နှေးနေမှာပဲ။ Cell က ဘာနဲ့ ချိတ်ထားလဲ အမြဲမေးပါ: capacity, oversubscription, latency, failure domain။
+t13.001	Coverage: margin, cell နဲ့ overlap
+t13.002	CH1 · Architecture
+t13.003	"Network ကို မြင်ရတယ်" ဆိုတာ coverage မဟုတ်ဘူး။ Coverage ဆိုတာ အပိုနေရာ ချန်ထားနိုင်တဲ့ signal။
+t13.004	Margin = ရတဲ့ signal − application လိုအပ်တဲ့ အနည်းဆုံး။ Margin အပေါင်းဆိုတာ fading, လူ, ပရိဘောဂ နဲ့ interference အတွက် ဘေးကင်းနေရာ။
+t13.005	<b>ဥပမာ — တွက်ပြထားတာ (Eq 1.3)</b>စာသင်ခန်း အစွန်: −64 dBm ရ, policy က −67 dBm လို → margin = <b>3 dB</b>။ အပေါင်းဖြစ်ပေမဲ့ ပါးတယ်: လူအုပ် ဒါမှမဟုတ် တံခါးပိတ်ရုံနဲ့ စားသွားနိုင်တယ်။ <b>0 dB</b> မှာဆိုရင် ကျရှုံးမှုမျဉ်းပေါ် တိတိ ရပ်နေတာ — AP နေရာရွှေ့, တပ်ဆင်ပုံ ပြင်, ဒါမှမဟုတ် cell ထပ်ထည့်။
+t13.006	Cell အရွယ်အစားများ (Table 1.8)
+t13.007	အတိုင်းအတာ
+t13.008	ပတ်ဝန်းကျင်
+t13.009	အားသာချက်
+t13.010	စီစဉ်ရာမှာ စိုးရိမ်ချက်
+t13.011	Macro
+t13.012	ကျယ်ပြန့်တဲ့ ပြင်ပ
+t13.013	ဆက်တိုက်ဖြစ်မှု, site နည်း
+t13.014	Reuse ကန့်သတ်, interference စုပေါင်း
+t13.015	Micro
+t13.016	Campus, လမ်း, စင်္ကြံ
+t13.017	Mobility ပါတဲ့ capacity zoning
+t13.018	Neighbour နဲ့ handoff စီစဉ်
+t13.019	Pico
+t13.020	ရုံး, စာသင်ခန်း, ဆေးရုံ
+t13.021	သိပ်သည်းဆ မြင့်, reuse အားကောင်း
+t13.022	ညှိရတာ ပင်ပန်း, overlap ကို အာရုံခံ
+t13.023	Femto
+t13.024	အိမ်, နေရာ တစ်ခုတည်း
+t13.025	နေရာတိကျ မြန်မြန်ပြင်
+t13.026	မညှိထားတဲ့ interference, backhaul
+t13.027	<b>အဓိက အချက် — overlap</b>Overlap နည်းလွန်း → dead zone နဲ့ roam ပျက်။ များလွန်း → co-channel interference နဲ့ sticky client။ တကယ့် cell တွေက စက်ဝိုင်း ဘယ်တော့မှ မဟုတ်ဘူး: ကွန်ကရစ်, သံစင်, မှန်, ဓာတ်လှေကားတွင်း တွေက ကွေးစေတယ်, ဒါကြောင့် ခန့်မှန်းချက်ကို site survey နဲ့ အတည်ပြုပါ။
+t13.028	Roaming domain များ
+t13.029	<b>အတိုချုပ်:</b> roaming domain က cell တွေ + control logic ကို စုထားပြီး ရွေ့လျားမှုကို ဆက်တိုက်လို ခံစားရစေတယ်။ အရည်အသွေး = <b>topology</b> (ဘယ် cell တွေ overlap လဲ, ဖြစ်နိုင်တဲ့ နောက် neighbour) × <b>policy</b> (reauthentication ဘယ်လောက်မြန်လဲ, key ပြန်သုံးလို့ရလား)။
+t13.030	<b>ကိုးကားစရာ</b>"Roaming is not merely a client radio problem; it is a distributed systems problem expressed through mobility." (Roaming က client radio ပြဿနာသက်သက် မဟုတ်ဘဲ mobility ကနေ ပေါ်လာတဲ့ distributed system ပြဿနာ)။ Application အလိုက် စံနှုန်းနဲ့ အကဲဖြတ်ပါ — voice က gap တိုတို လိုတယ်, background sync က ဂရုမစိုက်ဘူး။
+t13.031	ဒီဇိုင်း ဥပမာ — သုံးထပ် စာသင်ဆောင်
+t13.032	<b>မြေပုံကို ခွဲ:</b> ရုံးခန်းနဲ့ စင်္ကြံတွေက coverage-driven (user နည်း, ယုံကြည်စိတ်ချရမှု လို); စာသင်ခန်းနဲ့ auditorium က capacity-driven (တချိန်တည်း လူအုပ်)။
+t13.033	<b>Cell အရွယ် သတ်မှတ်:</b> အသံကျယ် AP နည်းနည်းက heat map ပေါ်မှာ ကောင်းပုံပေါ်ပေမဲ့ ကြီးမားတဲ့ contention domain တစ်ခုတည်း ဖြစ်စေတယ်။ လူစုတဲ့နေရာမှာ ပိုသေးတဲ့ cell များများ သုံးပါ။
+t13.034	<b>Margin စစ်</b> အဆိုးဆုံးထောင့်မှာ — 3 dB ဥပမာ — ပါးတဲ့နေရာတွေကို နေရာချထားပုံ, တပ်ဆင်ပုံ ဒါမှမဟုတ် cell ထပ်ထည့်ပြီး ပြင်ပါ။
+t13.035	<b>Voice အတွက် roaming ဒီဇိုင်း:</b> တိကျတဲ့ neighbour list, latency နည်းတဲ့ auth state လွှဲပြောင်းမှု, မပျက်ခင် handoff လုပ်နိုင်လောက်အောင် ကြီးပေမဲ့ sticky client မဖြစ်လောက်အောင် overlap။
+t13.036	▸ အခန်း 1 လေ့ကျင့်ခန်း — A1 အတွက် တစ်ခုရွေး (သင် #1 ကို ရွေးခဲ့)
+t13.037	<b>1 ✓</b> Infrastructure vs ad hoc — coordination, scalability, security။ <i>တင်ပြီး။</i>
+t13.038	<b>2</b> Bandwidth တူ, SNR မတူတဲ့ Eq 1.1 → 133 vs 69 Mb/s နှိုင်းယှဉ်ချက်။
+t13.039	<b>3</b> Roaming လိုအပ်ချက်က cell overlap ကို ဘယ်လို ပုံဖော်လဲ → link ဟောင်း မပျက်ခင် နောက် AP ကို ကြားရမယ်, sticky client မဖြစ်စေဘဲ။
+t13.040	<b>4</b> Channel ကျယ်တာက deployment efficiency ကို ဘာကြောင့် လျှော့နိုင်သေးလဲ → clean channel နည်း, reuse ဆိုး, contention များ။
+t13.041	<b>5</b> Table 1.1: robustness ရွေးချယ်မှု တစ်ခု (robust coding) vs reuse ရွေးချယ်မှု တစ်ခု (directional antenna / power လျှော့)။
+t13.042	<b>6</b> RRM အကျိုး + အန္တရာယ် နှစ်ခု → ညှိထားတဲ့ channel နဲ့ load balance; channel ခဏခဏပြောင်းလို့ မတည်ငြိမ်မှု နဲ့ power အလွန်အကျွံ လျှော့မှု။
+t13.043	<b>7</b> Fig 1.6: measurement အရည်အသွေး နဲ့ policy တည်ငြိမ်မှု → measurement ဆိုးရင် ဆုံးဖြတ်ချက်ဆိုး; ခုန်ပေါက်တဲ့ policy က လှုပ်ယမ်းနေတယ်။
+t13.044	<b>8</b> Eq 1.2: ရှာတွေ့နိုင်တာ ≠ application အဆင့်ရှိတာ → SSID မြင်ဖို့ signal ဘယ်လောက်မဆို ရတယ်; သုံးဖို့ Pr ≥ Pmin နဲ့ margin လို။
+t13.045	<b>9</b> Table 1.8 ထဲက cell အတိုင်းအတာ နှစ်ခု → ဥပမာ macro (ဆက်တိုက်ဖြစ်မှု, reuse အားနည်း, handoff ရှား) vs pico (reuse အားကောင်း, handoff ခဏခဏ)။
+t13.046	<b>10</b> Eq 1.3 အဓိပ္ပာယ် နဲ့ 0 dB အခြေအနေ → headroom ပါး; သုညမှာ ဒီဇိုင်းပြန်ဆွဲဖို့ မဖြစ်မနေလို။

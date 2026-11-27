@@ -1,0 +1,164 @@
+# Home and Course map
+home.001	Wireless နဲ့ Broadband Computer Networks
+home.002	အခန်း 1–9 · Term 1/2569
+home.003	အခန်းများ
+home.004	ကဏ္ဍများ
+home.005	ညီမျှခြင်းများ
+home.006	Card များ
+home.007	Quiz မေးခွန်း
+home.008	အသင့်ဖြစ်မှု
+home.009	သင်ခန်းစာ အကျဉ်း
+home.010	Wireless network တစ်ခု တည်ဆောက်ပုံ: <b>ပုံစံချ</b> (layers, AP, coverage margin) → <b>စည်းမျဉ်းလိုက်နာ</b> (IEEE / IETF / ITU, Wi-Fi မျိုးဆက်များ, frame format) → <b>device များကို ချိတ်ဆက်</b> (scan, authenticate, associate, IP, roam) → <b>မှန်မှန်ကန်ကန် ဒီဇိုင်းဆွဲ</b> (requirements, link budget, capacity, channels, validation) → <b>ကာကွယ်</b> (threats, WPA2/WPA3, EAP, segmentation, monitoring, response)။
+home.011	ကဏ္ဍများ
+home.012	ညီမျှခြင်းများ
+home.014	ပုံသေနည်း
+home.015	ရိုးရိုးအဓိပ္ပာယ်
+home.016	တွက်ပြထားသော ဥပမာ
+home.018	Cell capacity = bandwidth × signal အရည်အသွေး
+home.021	Coverage အတွက် ဘေးကင်းမှု margin
+home.023	Spectrum 1 hertz အလိုက် အမြန်နှုန်း
+home.026	ချိတ်ဆက်ချိန် = အဆင့်တိုင်း၏ ပေါင်းလဒ်
+home.029	Link budget: တကယ်ရောက်လာတဲ့ signal
+home.032	ဘယ် control ကို ဦးစားပေးရမလဲ
+home.033	segmentation က Impact ကိုပဲ လျှော့ပေးတယ်
+home.035	LPWAN သက်တမ်း: ပျမ်းမျှ power နည်းလေ battery ခံလေ
+home.038	မျှဝေသုံးတဲ့ uplink ရဲ့ oversubscription
+home.041	PON optical budget
+home.042	split နှစ်ဆတိုးတိုင်း +3 dB
+home.044	Availability: ပျက်တာ နည်းအောင် ဒါမှမဟုတ် ပြင်တာ မြန်အောင်
+home.046	End-to-end delay ကို အရင်းအမြစ်အလိုက်ခွဲ; queuing က ပြောင်းလဲနိုင်ပြီး ထိန်းချုပ်နိုင်တဲ့ အပိုင်း
+home.048	10 ရက် အစီအစဉ်
+home.049	ရက်
+home.050	လေ့လာရန်
+home.051	ပစ်မှတ်
+home.052	Layers + frames ကို အလွတ်ရ။ Infra vs ad hoc ကို ရှုထောင့် 3 ခုနဲ့ ယှဉ်။
+home.054	Margin ကို "coverage" ဆိုတဲ့ စကားလုံး မသုံးဘဲ ရှင်းပြနိုင်ရမယ်။
+home.055	IEEE/IETF/ITU တာဝန်ခွဲပုံ။ Frame header အရွယ် 24/26/30/32။
+home.056	Capability vs suitability။ ချိတ်ဆက်ခြင်း အဆင့် 5 ဆင့်။
+home.057	PANA roles။ ARP ကို အလွတ်ရ။ 150 ms ခွဲခြမ်းပုံ။
+home.058	Link budget ကို လက်နဲ့တွက်။ coverage ≠ capacity ဖြစ်ရခြင်း။ Passive vs active threats။
+home.060	WEP ရဲ့ အားနည်းချက် 4 ခု။ 4-way handshake ကို အစဉ်လိုက်။ Mock exam ×2။
+home.061	L = E/Pavg ကို ဂဏန်းနဲ့တွက်။ Preamble vs CAD trade-off။ NB-IoT vs LTE-M။ Uplink ကို ဘာကြောင့် ဦးစားပေးလဲ။
+home.062	O = N·R/Ruplink။ eBGP vs iBGP နဲ့ route reflector။ Push/swap/pop။ Splitter loss။
+home.063	8.1–8.3 · CH6–8 drill များ
+home.064	A = MTBF/(MTBF+MTTR) ကို MTTR 8 h vs 2 h နဲ့ တွက်။ Phased rollout။ Readiness checklist။
+home.065	9.1–9.3 · <b>FINAL</b> tab
+home.066	De2e ကို အစိတ်အပိုင်းအလိုက်။ Strict priority vs WFQ။ Verification ဘာကြောင့် အရေးကြီးလဲ။ ပြီးရင် Mock 1, Mock 2, Mock 3 (ဖိုင်နယ် ကြာသပတေး 22 Oct)။
+map.001	သင်ခန်းစာ မြေပုံ
+map.002	Architecture
+map.003	ဘယ်လို တည်ဆောက်ထားလဲ
+map.004	Standards
+map.005	စည်းမျဉ်း ဘယ်သူချလဲ
+map.006	ချိတ်ဆက်ခြင်း
+map.007	device တွေ ဘယ်လို ဝင်လာလဲ
+map.008	ဒီဇိုင်း
+map.009	မှန်မှန်ကန်ကန် ဘယ်လိုဆောက်မလဲ
+map.010	Security
+map.011	ဘယ်လို ကာကွယ်မလဲ
+map.012	<b>အခန်းအားလုံးကို ဖြတ်သွားတဲ့ အချက်</b>အခန်း 5 ခုလုံးမှာ သင်ခန်းစာ တစ်ခုတည်း ပြန်ပေါ်တယ်: <b>ကြော်ငြာထားတဲ့ ဂဏန်းက အမှန်မဟုတ်ဘူး</b>။ Ch1 — ကြော်ငြာ PHY rate ≠ တကယ်ရတဲ့ throughput။ Ch2 — channel ကျယ်တာ ≠ spectrum ကို ပိုကောင်းကောင်းသုံးတာ။ Ch3 — "associated" ဖြစ်တာ ≠ service အလုပ်လုပ်တာ။ Ch4 — signal ကောင်းတာ ≠ ဒီဇိုင်းကောင်းတာ။ Ch5 — cipher နာမည်ကြီးတာ ≠ network လုံခြုံတာ။ ဒီဝါကျကို နားလည်ရင် စာမေးပွဲအဖြေ တစ်ဝက်လောက် အလိုလိုရတယ်။
+map.013	အခန်းအလိုက် ခေါင်းစဉ်များ
+map.014	အယူအဆ
+map.020	<b>Coverage margin</b>
+map.022	Pr ကို link budget ကနေ ရတယ်
+map.023	<b>တကယ့် အရင်းအမြစ်က air time</b>
+map.024	overhead frame များ
+map.026	scanning က air time ကုန်တယ်
+map.027	capacity တွက်ချက်ခြင်း
+map.028	jamming / airtime flood
+map.029	<b>Roaming</b>
+map.030	overlap, sticky client များ
+map.032	roaming validation
+map.033	deauth အလွဲသုံးပြီး client ကို လမ်းကြောင်းလွှဲ
+map.034	<b>Device အဟောင်းတွေက ကုန်ကျစေတယ်</b>
+map.035	a/b/g/n/ac/ax ရောနှော
+map.036	backward compatibility
+map.037	အခြေခံ client အမျိုးအစား
+map.038	legacy mode တွေက crypto ကို အားနည်းစေ
+map.039	<b>Frames</b>
+map.040	အမျိုးအစား 3 မျိုး
+map.041	field ပုံစံ
+map.042	data frame က service အလုပ်လုပ်ကြောင်း သက်သေပြ
+map.043	အတုလုပ်ထားသော management frame များ
+map.044	<b>ARP</b>
+map.045	IPv4 ဘာကြောင့် လိုအပ်လဲ
+map.046	roaming + gratuitous ARP
+map.047	ARP spoofing နဲ့ ကာကွယ်နည်းများ
+map.048	<b>802.1X / EAP / PANA</b>
+map.049	access နည်းလမ်းများ
+map.050	method ရွေးချယ်ခြင်း, PAA→EP လမ်းကြောင်း
+map.051	<b>Channel width / reuse</b>
+map.052	2.4 GHz မှာ 20 MHz
+map.053	channel ပုံမှန်မဟုတ်မှု ရှာဖွေခြင်း
+map.054	အခန်း 6–8: wired နဲ့ low-power ဘက်ခြမ်း
+map.055	LPWAN
+map.056	device သေးသေး, အကွာအဝေး ဝေးဝေး
+map.057	Broadband architecture
+map.058	access, aggregation, core
+map.059	Broadband ဒီဇိုင်း
+map.060	ခန့်မှန်း, topology, လည်ပတ်
+map.061	<b>အခန်းအားလုံးကို ဖြတ်သွားတဲ့ အချက်</b>ကြော်ငြာ ဂဏန်းက ထပ်ပြီး မမှန်ဘူး၊ မျှဝေသုံးတဲ့ အရင်းအမြစ်က နေရာပြောင်းသွားရုံပဲ။ Ch6: အမြန်နှုန်းထက် coverage နဲ့ battery ပိုအရေးကြီးပြီး မေ့ထားတဲ့ airtime နဲ့ downlink မှာ scaling ပျက်တယ်။ Ch7: fiber မှာ capacity အများကြီးရှိပေမဲ့ user ရတာကို oversubscription, splitter loss နဲ့ policy က ဆုံးဖြတ်တယ်။ Ch8: launch ပြီးနောက် ဒီဇိုင်း ခံနိုင်မခံနိုင်ကို availability နဲ့ operations က ဆုံးဖြတ်တယ်။
+map.062	အယူအဆ
+map.066	အရင်အခန်းများ
+map.067	<b>မျှဝေသုံးတဲ့ အရင်းအမြစ်က တကယ့်ကန့်သတ်ချက်</b>
+map.068	airtime, downlink window များ
+map.069	O = N·R / Ruplink, PON slot များ
+map.070	busy-hour ခန့်မှန်းချက်
+map.071	Ch4 air time နဲ့ capacity
+map.072	<b>Overhead က budget ကို စားတယ်</b>
+map.073	ACK, join, retry များ
+map.074	connector နဲ့ splitter loss
+map.075	Ch1 overhead frame များ
+map.076	<b>Segmentation နဲ့ ခွဲခြားထားခြင်း</b>
+map.077	ECHONET အတွက် IoT segment
+map.078	VRF, label stack များ
+map.079	logical topology
+map.080	Ch5 blast radius
+map.081	<b>အမြန်နှုန်းထက် policy က အရေးကြီး</b>
+map.082	duty-cycle စည်းမျဉ်းများ
+map.083	BGP LOCAL_PREF
+map.084	SLA အဆင့်များ
+map.085	Ch2 suitability vs capability
+map.086	<b>အသစ်ဆုံးထက် ကိုက်ညီတာက ပိုကောင်း</b>
+map.087	NB-IoT vs LTE-M vs LoRaWAN
+map.088	fiber vs hybrid vs wireless
+map.089	phased vs full rollout
+map.090	Ch2 standard ရွေးချယ်ခြင်း
+map.091	Assignment မြေပုံ
+map.092	Assignment
+map.093	ရင်းမြစ်
+map.094	စည်းမျဉ်း
+map.095	အခြေအနေ
+map.096	အခန်း 1 လေ့ကျင့်ခန်း
+map.097	ပုစ္ဆာ တစ်ပုဒ်ပဲ ဖြေရန်
+map.098	တင်ပြီး — ပုစ္ဆာ 1
+map.099	အခန်း 2 လေ့ကျင့်ခန်း
+map.100	ပုစ္ဆာ တစ်ပုဒ်ပဲ ဖြေရန်
+map.101	မဆုံးဖြတ်ရသေး — ရွေးစရာ 5 ခု
+map.102	အခန်း 3 လေ့ကျင့်ခန်း
+map.103	ပုံစံ အတူတူ ဖြစ်နိုင်
+map.104	ရွေးစရာ 6 ခု အသင့်
+map.105	အခန်း 4 လေ့ကျင့်ခန်း
+map.106	ပုံစံ အတူတူ ဖြစ်နိုင်
+map.107	ရွေးစရာ 5 ခု အသင့်
+map.108	အခန်း 5 လေ့ကျင့်ခန်း
+map.109	ပုံစံ အတူတူ ဖြစ်နိုင်
+map.110	ရွေးစရာ 6 ခု အသင့်
+map.111	အခန်း 6 လေ့ကျင့်ခန်း
+map.112	ပုံစံ အတူတူ ဖြစ်နိုင်
+map.113	ရွေးစရာ 6 ခု အသင့်
+map.114	အခန်း 7 လေ့ကျင့်ခန်း
+map.115	ပုံစံ အတူတူ ဖြစ်နိုင်
+map.116	ရွေးစရာ 11 ခု အသင့်
+map.117	အခန်း 8 လေ့ကျင့်ခန်း
+map.118	ပုံစံ အတူတူ ဖြစ်နိုင်
+map.119	ရွေးစရာ 5 ခု အသင့်
+map.120	ရှစ်ချက်ပဲ မှတ်မိရင်
+map.121	<b>PHY နဲ့ MAC က system တစ်ခုတည်း။</b> တကယ့် ပြဿနာအများစုက layer တစ်ခုတည်းမှာ မဟုတ်ဘဲ နှစ်ခုကြား အပြန်အလှန်မှာ ရှိတယ်။
+map.122	<b>Coverage ဆိုတာ margin, အကွာအဝေး မဟုတ်ဘူး။</b> app က အပိုနေရာ ချန်ပြီး အလုပ်လုပ်နေသေးမှ အဲ့နေရာကို covered လို့ ခေါ်တယ်။
+map.123	<b>Client က ဆုံးဖြတ်တယ်။</b> Roaming, band ရွေးချယ်မှု, association — infrastructure က အကြံပေးရုံ, device က ရွေးတယ်။
+map.124	<b>Association က service မဟုတ်ဘူး။</b> Management frame က join ပြီးကြောင်း ပြတယ်; data frame က အလုပ်လုပ်ကြောင်း ပြတယ်။
+map.125	<b>Standard တွေက ယူဆချက်တွေ။</b> အသစ်ဆုံး (capability) နဲ့ မရွေးဘဲ ကိုက်ညီမှု (suitability) နဲ့ ရွေး။
+map.126	<b>Link budget ≠ capacity။</b> Cell တစ်ခုမှာ signal အရမ်းကောင်းပေမဲ့ user 80 ယောက်အတွက် အများကြီး သေးနေနိုင်တယ်။
+map.127	<b>နံရံက နယ်နိမိတ် မဟုတ်ဘူး။</b> Propagation range က နယ်နိမိတ်။ range ထဲရောက်တဲ့သူတိုင်း သင့် network ရဲ့ edge မှာ ရောက်နေပြီ။
+map.128	<b>Crypto က သင်္ချာကြောင့် မဟုတ်ဘဲ လည်ပတ်ပုံကြောင့် ပျက်တယ်။</b> WEP က IV reuse နဲ့ static key ကြောင့် ကျဆုံးတယ်; PEAP က "do not validate" ကြောင့် ကျဆုံးတယ်။
+notes.001	အခန်းများ

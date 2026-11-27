@@ -1,0 +1,91 @@
+# Chapter 2
+t21.001	စည်းမျဉ်း ချမှတ်သူများ
+t21.002	CH2 · Standards
+t21.003	Interoperability က အဖွဲ့အစည်း အထပ်ထပ်ပေါ်မှာ မူတည်တယ် — ပျက်တာကလည်း များသောအားဖြင့် သူတို့ကြား နယ်စပ်မှာ ဖြစ်တယ်။
+t21.004	<b>အတိုချုပ်:</b> <b>IEEE</b> က local network စည်းမျဉ်း ရေးတယ် (802 မိသားစု; Wi-Fi က 802.11)။ <b>IETF</b> က internet protocol စည်းမျဉ်း ရေးတယ် (routing, transport, security, management)။ <b>ITU</b> က ကမ္ဘာ့ spectrum နဲ့ telecom policy ကို ညှိတယ်။ <b>Alliance</b> တွေ (Wi-Fi Alliance, 3GPP ecosystem) က product တွေ တကယ် တွဲအလုပ်လုပ်ကြောင်း certify လုပ်တယ်။
+t21.005	<b>ဥပမာပေးရရင်</b>မြို့တစ်မြို့ တည်ဆောက်တာ: ITU က မြေကို zone ခွဲတယ် (spectrum), IEEE က အိမ်တွေအတွက် ဆောက်လုပ်ရေး code ရေးတယ် (local link), IETF က အိမ်တွေကြား လမ်းစည်းမျဉ်း ရေးတယ် (internet protocol), alliance တွေက လူမဝင်ခင် အဆောက်အဦကို certify လုပ်တဲ့ စစ်ဆေးရေးမှူးတွေ။
+t21.006	<b>အဓိက အချက်</b>ပျက်တာက စည်းမျဉ်းစာအုပ် တစ်အုပ်အတွင်းမှာ မဟုတ်ဘဲ <b>အဖွဲ့အစည်းတွေကြား နယ်စပ်</b>မှာ ဖြစ်တတ်တယ်။ Device တစ်ခုက IEEE PHY/MAC amendment ကို ပြည့်ပြည့်စုံစုံ လိုက်နာပေမဲ့ security negotiation, IP configuration ဒါမှမဟုတ် mobility signalling ပေါင်းစပ်မှု အားနည်းရင် ဆိုးဆိုး လုပ်နိုင်သေးတယ်။ ထိုနည်းတူ cellular standard ကောင်းပေမဲ့ spectrum harmonisation မရှိရင် ကမ္ဘာအနှံ့ deploy လုပ်ရခက်တယ်။
+t21.007	<b>ဥပမာ</b>Product နှစ်ခုလုံး "802.11ax" လို့ ပြောပေမဲ့ တစ်ခုက optional roaming feature ကို ချန်ထားတယ် — standard က ခွင့်ပြုတယ်။ Certification က မဖြစ်မနေ အောင်ရမယ့် အပိုင်းကို သတ်မှတ်ပေးတယ်, ဒါကြောင့် enterprise ဝယ်သူတွေအတွက် certified logo အရေးကြီးတယ်။
+t21.008	▸ အသေးစိတ် — standard တွေမှာ optional အပိုင်း ဘာကြောင့် ပါလဲ
+t21.009	တရားဝင် standard တွေက လုပ်ငန်းအမျိုးမျိုးကို နှစ်ပေါင်းများစွာ ဝန်ဆောင်ရမှာမို့ option တွေ, operating mode အမျိုးမျိုး, vendor လွတ်လပ်ခွင့် ပါတယ်။ အဲ့ flexibility က innovation ကို ကူညီပေမဲ့ ဝယ်ယူရာမှာ ခက်စေတယ် — product တစ်ခု ဘယ် option တွေ ထည့်ထားလဲ ဘယ်သူမှ မသိဘူး။
+t21.010	Alliance တွေက စမ်းသပ်နိုင်တဲ့ အပိုင်းကို ရွေးပြီး certify လုပ်ကာ ဒါကို ဖြေရှင်းတယ်။ Standard body တွေက ချဲ့ထွင်နိုင်တဲ့ framework ထုတ်တယ်; alliance တွေက ဈေးကွက်ကို မှတ်မိနိုင်, စမ်းနိုင်တဲ့ product အပြုအမူဆီ စုစည်းစေတယ်။ Wi-Fi မှာ advanced security, roaming ဒါမှမဟုတ် efficiency feature တွေ ဝယ်ယူဖို့ စိတ်ချရလောက်လား ဆိုတာ ဒါက ဆုံးဖြတ်တယ်။
+t22.001	Wi-Fi standard များ နဲ့ data frame
+t22.002	CH2 · Standards
+t22.003	Wi-Fi က "link တစ်ခု မြန်ဖို့" ကနေ "user အများကြီးနဲ့ လေကို ကောင်းကောင်း မျှသုံးဖို့" ဆီ ပြောင်းလာတယ်။
+t22.004	မျိုးဆက်များ (Table 2.1)
+t22.005	Standard
+t22.006	Band
+t22.007	အဓိက နည်းလမ်း
+t22.008	ရည်မှန်းချက်
+t22.010	MIMO
+t22.011	Throughput ပိုမြင့်
+t22.014	Channel ပိုကျယ်, MU-MIMO
+t22.015	Gigabit အဆင့် WLAN
+t22.018	OFDMA, spatial reuse
+t22.019	သိပ်သည်းတဲ့ deployment
+t22.022	Multi-link operation
+t22.023	အလွန်မြင့်တဲ့ throughput
+t22.024	<b>ဥပမာပေးရရင်</b>OFDMA က AP ကို customer တစ်ယောက်ချင်း ဝန်ဆောင်တဲ့ ကောင်တာ တစ်ခုကနေ <b>food court</b> အဖြစ် ပြောင်းပေးတယ်: channel ကို resource unit သေးသေးလေးတွေ ခွဲပြီး order သေးသေး အများကြီးကို တပြိုင်နက် ဝန်ဆောင်တယ်။
+t22.025	Spectral efficiency: ယူထားတဲ့ bandwidth 1 hertz အလိုက် တကယ်ရတဲ့ rate။
+t22.026	<b>ဥပမာ</b>80 MHz မှာ 600 Mb/s → η = 7.5 b/s/Hz။ Channel ကို 160 MHz နှစ်ဆလုပ်ပေမဲ့ 800 Mb/s ပဲရ → η = 5။ Link ပိုမြန်ပေမဲ့ spectrum သုံးပုံ <b>ပိုဆိုး</b> — အိမ်နီးချင်းတွေ လိုတဲ့ channel တွေကိုလည်း ယူသွားတယ်။ ကျယ်တိုင်း အလိုလို မကောင်းဘူး။
+t22.027	<b>အဓိက အချက်</b>n → be ဇာတ်လမ်းက <b>peak-link optimisation</b> (channel ကျယ်, MIMO) ကနေ <b>system-level efficiency</b> (OFDMA resource unit, multi-user scheduling, spatial reuse, multi-link) ဆီ ပြောင်းလာတာ။ ခေတ်မီ network တွေကို user တစ်ယောက်ရဲ့ peak rate က မဟုတ်ဘဲ user များများကြား fairness နဲ့ overhead က ကန့်သတ်တယ်။
+t22.028	IEEE 802.11 data frame (Table 2.2)
+t22.029	<b>အတိုချုပ်:</b> Wi-Fi data frame က "radio ပေါ်က Ethernet" မဟုတ်ဘူး။ Direction bit, air-time reservation, sequence number, QoS နဲ့ address <b>လေးခု</b>အထိ ထပ်ထည့်ထားတယ်။ Header အရွယ်: အခြေခံ <b>24</b> byte · QoS ပါရင် <b>26</b> · စတုတ္ထ address ပါရင် <b>30</b> · နှစ်ခုလုံးပါရင် <b>32</b> · HT control ပါရင် <b>+4</b>။
+t22.030	Field
+t22.031	အရွယ်
+t22.032	ရိုးရိုးစကားနဲ့ တာဝန်
+t22.033	Frame control
+t22.034	Frame အမျိုးအစား, ဘယ်ဘက်သွားလဲ (To DS / From DS), retry, power, protection
+t22.035	Duration / ID
+t22.036	"Medium က X µs ကြာ busy ဖြစ်မယ်" — virtual carrier sensing, collision နည်း
+t22.037	Address 1–3
+t22.038	တစ်ခုစီ 6
+t22.039	Radio receiver, radio transmitter နဲ့ တကယ့် source / destination
+t22.040	Address 4
+t22.041	0 သို့ 6
+t22.042	DS bit နှစ်ခုလုံး set ထားမှ — wireless bridging / WDS
+t22.043	Sequence control
+t22.044	ထပ်နေတာရှာ, အစဉ်စီ, fragment ကိုင်တွယ်
+t22.045	QoS control
+t22.046	0 သို့ 2
+t22.047	Traffic အမျိုးအစား: voice, video, best-effort, background
+t22.048	HT control
+t22.049	0 သို့ 4
+t22.050	Optional high-throughput ညှိနှိုင်းမှု
+t22.051	Frame body
+t22.052	LLC/SNAP payload (IPv4 / IPv6 / ARP) နဲ့ security overhead
+t22.053	FCS
+t22.054	Frame ကို လက်မခံခင် error စစ်
+t22.055	<b>အဓိက အချက် — address 3 ခု ဒါမှမဟုတ် 4 ခု ဘာကြောင့်လဲ?</b>Ethernet က နှစ်ခု (ကနေ, ဆီ) ပဲ လိုတယ်။ Wi-Fi က <b>radio hop</b> နဲ့ <b>တကယ့်ခရီး</b>ကို ခွဲရတယ်။ Uplink: ဖုန်းက ပို့, AP က လက်ခံ — ဒါပေမဲ့ destination က ဝေးတဲ့ server။ Downlink: source က တခြားနေရာမှာ ရှိပေမဲ့ AP က ပို့တယ်။ Role မတူရင် address field မတူတာ လိုတယ်။
+t22.056	▸ အသေးစိတ် — security, QoS နဲ့ aggregation
+t22.057	Protection ဖွင့်ထားရင် frame body ထဲမှာ security overhead နဲ့ encrypt လုပ်ထားတဲ့ payload ပါပြီး medium ဆက်အလုပ်လုပ်နိုင်ဖို့ header field တချို့ကို ဖတ်လို့ရအောင် ထားတယ်။
+t22.058	QoS ဖွင့်ထားရင် access category က contention အပြုအမူ, queue ရွေးချယ်မှုနဲ့ လေပေါ်က priority ကို ပြောင်းတယ်။
+t22.059	ခေတ်မီ amendment တွေက MSDU ဒါမှမဟုတ် MPDU အများကို transmission တစ်ခုတည်းထဲ <b>aggregate</b> လုပ်ပြီး header ကုန်ကျစရိတ်ကို တစ်ခါပဲ ပေးရအောင် လုပ်တယ်။ အမြဲမှန်တဲ့ သင်ခန်းစာ: throughput က payload bit <i>နဲ့</i> အဲ့ဒါကို ထုပ်ထားတဲ့ control structure နှစ်ခုလုံးပေါ် မူတည်တယ်။
+t22.060	Certification နဲ့ compatibility
+t22.061	<b>အတိုချုပ်:</b> backward compatibility က ရင်းနှီးမြှုပ်နှံမှုကို ကာကွယ်ပေမဲ့ efficiency ကို ဆွဲချတယ် — rate ဟောင်းတွေက air time ဖြုန်းပြီး client ဟောင်းတွေက security အောက်ခြေကို နိမ့်နေစေတယ်။ Standard ကို lab ဂဏန်းနဲ့သာ မဟုတ်ဘဲ <b>ကူးပြောင်းရေး ကုန်ကျစရိတ်</b>နဲ့ အကဲဖြတ်ပါ။
+t22.062	<b>ဥပမာ</b>Client တစ်ဝက်က ငါးနှစ်သား laptop ဖြစ်နေတဲ့ တကယ့်ရုံးမှာ 802.11be network အသစ်စက်စက်က သာမန်လိုပဲ ခံစားရတယ်။ အမျိုးတူ lab မှာ အလွန်ကောင်း, ရောနှောနေတဲ့ လက်တွေ့မှာ တစ်စိတ်တစ်ပိုင်းပဲ တိုးတက်။
+t23.001	Cellular နဲ့ IoT standard များ
+t23.002	CH2 · Standards
+t23.003	Capability (standard က ဘာလုပ်နိုင်လဲ) နဲ့ suitability (အလုပ်က ဘာလိုလဲ) ကို ခွဲပါ။
+t23.004	<b>အတိုချုပ်:</b> <b>3GPP</b> မိသားစု — LTE, LTE-Advanced, NB-IoT, LTE-M, 5G NR — က ကျယ်ပြန့်တဲ့ဧရိယာ managed mobility အတွက် end-to-end system အပြည့်အစုံ။ <b>IoT</b> standard တွေက throughput ကို battery life, range နဲ့ ရိုးရှင်းမှုအတွက် လဲပေးတယ်။
+t23.005	ကြီးထွားပုံ model
+t23.006	IEEE 802.11
+t23.007	3GPP
+t23.008	ပြောင်းလဲမှု ယူနစ်
+t23.009	Amendment (n, ac, ax, be)
+t23.010	Release
+t23.011	နယ်ပယ်
+t23.012	အဓိကအားဖြင့် air interface
+t23.013	Radio + core + service class + security context
+t23.014	အပေးအယူ
+t23.015	ပိုမြန်, အပိုင်းလိုက် ပိုဖြစ်
+t23.016	ရေရှည် တသမတ်တည်း, ညှိရတာ ပိုလေး
+t23.017	<b>ဥပမာပေးရရင်</b>Sensor က postcard ရေးသူ: တစ်နေ့ နှစ်ခါ byte အနည်းငယ်, battery တစ်လုံးနဲ့ ငါးနှစ် ခံရမယ်။ Smartphone က video ခေါ်သူ။ နှစ်ခုလုံးအတွက် စာတိုက်စနစ် တစ်ခုတည်း ဘယ်တော့မှ မဆောက်ဘူး — IoT standard တွေ ရှိရတဲ့ အကြောင်းက ဒါပဲ။
+t23.018	<b>ဥပမာ — တွက်ပြထားတဲ့ ရွေးချယ်မှု (§2.3.3)</b>တက္ကသိုလ်တစ်ခု, အလုပ်သုံးခု: <b>စာသင်ခန်းမ laptop များ</b> → dense-WLAN standard (802.11ax အဆင့်, OFDMA); <b>မြေအောက်ထပ် environmental sensor များ</b> → IoT standard (coverage နက် + battery နှစ်ချီ က throughput ထက် အရေးကြီး); <b>ရွေ့လျားနေတဲ့ campus security ဝန်ထမ်း</b> → cellular (managed roaming, ကျယ်ပြန့်တဲ့ ဆက်တိုက်ဖြစ်မှု)။ အသစ်ဆုံး ≠ အကောင်းဆုံး; ကိုက်ညီတာ နိုင်တယ်။
+t23.019	<b>အဓိက အချက်</b>IoT ရွေးချယ်ရေး မေးခွန်းက အမြဲ "ဘယ် constraint က လွှမ်းမိုးလဲ?" — battery life, coverage အနက်, mobility support, operator ပေါင်းစပ်မှု ဒါမှမဟုတ် private deployment flexibility။ အဖြေက မိသားစုကို ရွေးပေးတယ်။
+t23.020	▸ အခန်း 2 လေ့ကျင့်ခန်း — A2 ရွေးစရာများ
+t23.021	<b>1</b> IEEE, IETF, ITU ကို နှိုင်းယှဉ် → stack အဆင့် သုံးဆင့် + "နယ်စပ်မှာ ပျက်တယ်" ဆိုတဲ့ အမြင်။
+t23.022	<b>2</b> Eq 2.1: channel ကျယ်တာ တစ်ခုတည်းနဲ့ utilisation ပိုကောင်းဖို့ ဘာကြောင့် အာမ မခံနိုင်လဲ → 7.5 vs 5 b/s/Hz ဥပမာ။
+t23.023	<b>3</b> Backward compatibility ရဲ့ အပေးအယူ နှစ်ခု → legacy rate ကြောင့် air time ဆုံး; client ဟောင်းကြောင့် security အောက်ခြေ နိမ့်။
+t23.024	<b>4</b> Certification alliance တွေ ဘာကြောင့် အရေးကြီးနေသေးလဲ → optional feature; စမ်းနိုင်တဲ့ အပိုင်း; ကြိုတင်ခန့်မှန်းနိုင်တဲ့ ဝယ်ယူမှု။
+t23.025	<b>5</b> Campus service တစ်ခုအတွက် dense-WLAN standard, နောက်တစ်ခုအတွက် IoT/cellular ကို အကြောင်းပြချက်ပေး → §2.3.3 အခြေအနေ။

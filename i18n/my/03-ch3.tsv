@@ -1,0 +1,94 @@
+# Chapter 3
+t31.001	ချိတ်ဆက်မှု lifecycle
+t31.002	CH3 · Connection
+t31.003	Network နာမည် မြင်ရတာက connection မဟုတ်ဘူး။ "အနီးမှာ signal ရှိ" နဲ့ "သုံးလို့ရတဲ့ internet" ကြားမှာ အဆင့် ငါးဆင့် ရှိတယ်။
+t31.004	Scan
+t31.005	network ရှာ
+t31.006	Authenticate
+t31.007	ကိုယ်ပိုင်အထောက်အထား ပြ
+t31.008	Associate
+t31.009	AP ကို join
+t31.010	IP setup
+t31.011	DHCP + ARP
+t31.012	Data
+t31.013	တကယ့် traffic
+t31.014	<b>ဥပမာပေးရရင်</b>Club ထဲဝင်တာ: တံခါးရှာ (scan), ID ပြ (authenticate), လက်ပတ်ရ (associate), စားပွဲနံပါတ်ရ (IP setup), ပြီးမှ မှာစား (data)။ ဘယ်အဆင့်မှာမဆို တန်းစီတာ နှေးရင် — အထဲက club ဘယ်လောက်ကောင်းကောင်း — တစ်ညလုံး ပျက်တယ်။
+t31.015	စုစုပေါင်း ချိတ်ဆက်ချိန်က ပေါင်းလဒ်။ အဆင့်တစ်ခုတည်းကို optimise လုပ်ရုံနဲ့ သိသိသာသာ မလျော့နိုင်ဘူး။
+t31.016	<b>အဓိက အချက်</b>User တွေက network ကို throughput တစ်ခုတည်းနဲ့ မဟုတ်ဘဲ <b>service ရဖို့ကြာချိန်</b>နဲ့ အကဲဖြတ်တယ်။ Steady-state bandwidth အလွန်ကောင်းပေမဲ့ ချိတ်ရတာ နှေးတဲ့ network က နည်းနည်းနှေးပေမဲ့ ချက်ချင်းချိတ်မိတဲ့ network ထက် ပိုဆိုးသလို ခံစားရတယ်။
+t31.017	Scanning: passive vs active
+t31.018	<b>အတိုချုပ်:</b> <b>passive</b> = beacon ကို တိတ်တိတ်နားထောင် — battery နဲ့ air time သက်သာပေမဲ့ beacon အချိန်ကို စောင့်ရတယ်။ <b>Active</b> = probe request ပို့ — အဖြေ ပိုမြန်, air time ကုန်ပြီး client ဘာရှာနေလဲ ဆိုတာ ပိုပေါ်စေတယ်။
+t31.019	Smart device တွေက ရှာရတာ လျှော့တယ်: spectrum တစ်ခုလုံး မ scan ဘဲ သိပြီးသား SSID, ကြိုက်တဲ့ channel နဲ့ neighbour list ကို မှတ်ထားတယ်။ သိပ်သည်းတဲ့ နေရာတွေမှာ ဒါ အရေးကြီးတယ်, scanning ကိုယ်တိုင်က user data သယ်နိုင်တဲ့ air time ကို စားလို့ပဲ။
+t31.020	<b>ဥပမာ</b>အိမ် Wi-Fi ကို ဖုန်းက မျက်တောင်ခတ်သလို ပြန်ချိတ်ပေမဲ့ mall အသစ်မှာ စက္ကန့်အတော်ကြာတယ်။ အိမ်မှာ ဘယ်ကြည့်ရမလဲ အတိအကျသိတယ်; mall မှာ သုညကနေ scan လုပ်ရတယ်။
+t31.021	Association — နဲ့ သူ့နောက်က ထောင်ချောက်
+t31.022	<b>အတိုချုပ်:</b> association က logical attachment ဖန်တီးပြီး policy နဲ့ ချည်နှောင်တယ် — capability ညှိ, identifier မှတ်, VLAN / QoS / security မျှော်လင့်ချက် ဆုံးဖြတ်။ ဒါပေမဲ့ association က အလုပ်လုပ်တဲ့ service <b>မဟုတ်ဘူး</b>။
+t31.023	<b>သတိ — "connected, no internet"</b>ပျက်ကွက်မှု အများစုက association အောင်ပြီး service သေနေတဲ့ပုံ ပေါ်တယ်။ သံသယရှိသူများ: VLAN mapping မှား, key မထည့်ရ, DHCP မအောင်, ARP ပျက်, forwarding state ဟောင်း။ Packet capture စည်းမျဉ်း: <b>management frame က association ကို သက်သေပြ; data frame က သုံးလို့ရတဲ့ service ကို သက်သေပြ။</b>
+t31.024	▸ အသေးစိတ် — "association ပြီးနောက် data frame" ရဲ့ တကယ့်အဓိပ္ပာယ်
+t31.025	Association နဲ့ access control မအောင်ခင် client နဲ့ AP ကြားက အားလုံးနီးပါးက management, control, authentication ဒါမှမဟုတ် key-establishment traffic ပဲ။
+t31.026	အဲ့နောက်မှပဲ data frame တွေက ARP, DHCP, IPv4, IPv6, TCP, UDP နဲ့ application payload သယ်နိုင်တယ်။ MQTT သုံးတဲ့ Wi-Fi sensor တစ်ခုက ဒီ lower-layer အစဉ်က သုံးလို့ရတဲ့ IP connectivity မထုတ်ပေးမချင်း reading တစ်ခုတောင် publish မလုပ်နိုင်ဘူး။
+t31.027	Roaming အတွင်းမှာလည်း စမ်းသပ်ချက် အတူတူပဲ: client က မြန်မြန် reassociate လုပ်နိုင်ပေမဲ့ <i>AP အသစ်</i>က မှန်ကန်တဲ့ policy, QoS နဲ့ Layer 2 forwarding path နဲ့ protected data frame တွေ ဖြတ်ပေးနိုင်မှ application တွေ ပြန်ကောင်းတယ်။
+t32.001	Authentication နဲ့ access control
+t32.002	CH3 · Connection
+t32.003	Authentication က သင်ဘယ်သူလဲ မေးတယ်။ Enforcement က ဘာကို ရောက်ခွင့်ရှိလဲ ဆုံးဖြတ်တယ်။
+t32.004	နည်းလမ်း (Table 3.1)
+t32.005	ပုံမှန်သုံးတဲ့နေရာ
+t32.006	အဓိက ဂုဏ်သတ္တိ
+t32.007	Open access
+t32.008	Public hotspot
+t32.009	ဝင်ရတာ အလွယ်ဆုံး
+t32.010	Pre-shared key (PSK)
+t32.011	အိမ်, ရုံးသေး
+t32.012	လူတိုင်းအတွက် shared secret တစ်ခုတည်း
+t32.013	802.1X / EAP
+t32.014	Enterprise Wi-Fi
+t32.015	User တစ်ယောက်ချင်း authentication
+t32.016	EAP သယ်တဲ့ PANA
+t32.017	IP-based access network
+t32.018	IP client နဲ့ authentication agent ကြား EAP
+t32.019	SIM-based
+t32.020	Cellular
+t32.021	Subscriber identity ပေါင်းစပ်မှု
+t32.022	<b>အဓိက အချက် — အပေးအယူ</b>Password က deploy လုပ်ရလွယ်ပေမဲ့ scale ဆိုးတယ်: ပြန်ရုပ်သိမ်းတာ နဲ့ တာဝန်ခံမှု ခက်တယ်။ Certificate နဲ့ subscriber module တွေက structure ပိုလိုပေမဲ့ identity ကို ခိုင်ခိုင်မာမာ ချည်တယ်။ နည်းလမ်း အားကောင်းလေ signalling များလေ — ဒါကြောင့် security architecture နဲ့ connection performance ကို <b>တွဲပြီး</b> ဒီဇိုင်းဆွဲရမယ်, အထူးသဖြင့် roaming အတွက်။
+t32.023	<b>ဥပမာ</b>ဝန်ထမ်းတစ်ယောက် ထွက်သွားတယ်။ PSK မှာ: password ပြောင်းပြီး device တိုင်း ပြန် join ရ။ 802.1X မှာ: account တစ်ခု disable လုပ်ရုံ။ Enterprise တွေ setup ကုန်ကျစရိတ် ပေးရတဲ့ အကြောင်းက ဒီကွာခြားချက်ပဲ။
+t32.024	PANA — IP ပေါ်က authentication
+t32.025	<b>အတိုချုပ်:</b> PANA (Protocol for Carrying Authentication for Network Access) က EAP ကို link ပေါ်မှာ မဟုတ်ဘဲ <b>UDP/IP ပေါ်မှာ</b> သယ်တယ်။ Role များ: <b>PaC</b> (client), <b>PAA</b> (authentication agent), <b>EP</b> (enforcement point — ဂိတ်), နောက်မှာ AAA server (RADIUS / Diameter)။ DHCP <b>မဟုတ်ဘူး</b>, encryption လည်း <b>မဟုတ်ဘူး</b>။
+t32.026	<b>ဥပမာပေးရရင်</b>Campus ဧည့်သည် ဂိတ်: ဧည့်သည် (PaC) က reception (PAA) နဲ့ ပြော, reception က ID ရုံး (AAA server) နဲ့ စစ်, ပြီးရင် barrier က အစောင့် (EP) ကို ဖွင့်ခိုင်းတယ်။ Reception နဲ့ အစောင့်က တစ်ယောက်တည်း ဒါမှမဟုတ် နှစ်ယောက်ဖြစ်နိုင် — ဒါပေမဲ့ state ကို ညီညီ ထားရမယ်။
+t32.027	PaC က ဆက်သွယ်နိုင်တဲ့ PAA ကို ရှာတယ် ဒါမှမဟုတ် configure လုပ်ထားတယ်။
+t32.028	PaC နဲ့ PAA က PANA session တည်ဆောက်ပြီး deployment အတွက် ရွေးထားတဲ့ EAP conversation ကို run တယ်။
+t32.029	EAP အောင်ရင် PAA က ခွင့်ပြုထားတဲ့ session ကို မှတ်ပြီး traffic ဝင်ခွင့်ပေးဖို့ EP လိုတာကို ပေးတယ်။
+t32.030	EP က packet filter ပြောင်းပြီး ခွင့်ပြုထားတဲ့ traffic ကို ဖြတ်ခွင့်ပေးတယ်။
+t32.031	Session lifetime, reauthentication, termination နဲ့ liveness check တွေက ခွင့်ပြုချက်ကို သက်တမ်းတိုး ဒါမှမဟုတ် ပြန်ရုပ်သိမ်းတယ်။
+t32.032	▸ အသေးစိတ် — PANA vs 802.1X နဲ့ PANA မဟုတ်တဲ့အရာ
+t32.033	နှစ်ခုလုံး EAP သယ်တယ်။ <b>802.1X</b> က ယေဘုယျ data access မရှိ<i>ခင်</i> local link ပေါ်မှာ တိုက်ရိုက်သယ်တယ် — ရိုးရာ enterprise Wi-Fi model။ <b>PANA</b> က device မှာ authentication function ဆီရောက်လောက်တဲ့ ကန့်သတ် IP connectivity ရပြီးမှ UDP ပေါ်မှာ သယ်တယ်, ဒါကြောင့် 802.1X မရ ဒါမှမဟုတ် မလိုလားတဲ့ access network တွေမှာ model တူကို သုံးနိုင်တယ်။
+t32.034	PANA က password, certificate ဒါမှမဟုတ် subscriber နည်းလမ်း အသစ် မသတ်မှတ်ဘူး — EAP method တွေကို plug in လုပ်တယ်။ Configuration မပေးဘူး (DHCP ပေးတယ်), data frame ကိုလည်း မကာကွယ်ဘူး (deployment လိုရင် သီးခြား secure-association mechanism က ကာကွယ်တယ်)။ PANA က မေးခွန်း တစ်ခုပဲ ဖြေတယ်: ဒီ client ခွင့်ပြုထားလား, ဂိတ်ကို ဘယ်လို ပြောမလဲ?
+t32.035	Enforcement — identity က service အဖြစ် အကောင်အထည်ပေါ်
+t32.036	<b>အတိုချုပ်:</b> login ပြီးနောက် network က identity ကို ဆက်ဆံပုံအဖြစ် ပြောင်းတယ် — VLAN assignment, traffic shaping, captive-portal logic, policy segmentation။ ဝင်ခွင့်က ရိုးရိုး yes/no ဘယ်တော့မှ မဟုတ်ဘူး: "yes, <i>ဒီ</i> segment ထဲ, <i>ဒီ</i> service အဆင့်နဲ့, <i>ဒီလောက်</i> နီးနီးကပ်ကပ် monitor လုပ်ပြီး။"
+t32.037	<b>ဥပမာ</b>ကျောင်းသား, ဧည့်သည်, IoT sensor နဲ့ administrator တို့ အားလုံး physical AP အတူတူကနေ ချိတ်ပေမဲ့ logical ကမ္ဘာ လေးခု မတူတာထဲ ရောက်သွားတယ်။ Connection management က network segmentation ရဲ့ အဝင်တံခါး။
+t33.001	Mobility နဲ့ session ဆက်တိုက်ဖြစ်မှု
+t33.002	CH3 · Connection
+t33.003	မပြတ်ဘဲ ရွေ့ခြင်း: handoff မြန်မြန်, address mapping အသစ်, subnet နယ်စပ်ကို ဖြတ်ပြီး ရှင်သန်နေတဲ့ session များ။
+t33.004	Layer 2 mobility
+t33.005	<b>အတိုချုပ်:</b> link state ကို ထိန်းထားပြီး AP အသစ်ကို မြန်မြန် reassociate လုပ်။ အမြန်နှုန်းက neighbour-discovery အရည်အသွေး, reassociation efficiency, key ပြန်သုံး/လွှဲပြောင်းမှု နဲ့ client က လက်ရှိ AP ကို အချိန်မှန် ထွက်ချင်စိတ်ပေါ် မူတည်တယ်။
+t33.006	<b>အဓိက အချက်</b>Coverage map တူတဲ့ network နှစ်ခုက လုံးဝမတူအောင် roam နိုင်တယ်: တစ်ခုမှာ neighbour intelligence နဲ့ fast transition support ရှိ, နောက်တစ်ခုက client တိုင်းကို ပြန် scan ပြီး reauthenticate အပြည့်လုပ်ခိုင်းတယ်။
+t33.007	ARP — အားလုံးကို ကပ်ပေးထားတဲ့ protocol သေးသေး
+t33.008	<b>အတိုချုပ်:</b> ARP က broadcast domain တစ်ခုအတွင်း IPv4 address ကို MAC address နဲ့ တွဲပေးတယ်။ "10.0.5.1 ဘယ်သူ့မှာလဲ?" ကို broadcast → ပိုင်ရှင်က သူ့ MAC နဲ့ ပြန်ဖြေ (များသောအားဖြင့် unicast) → အဖြေကို cache လုပ်။ Join ပြီးနောက် ပထမဆုံး ပစ်မှတ်က ပုံမှန်အားဖြင့် <b>default gateway</b>, traffic အများစုက သူ့ကနေ subnet အပြင်ထွက်လို့။
+t33.009	<b>Mobility အတွက် ဘာကြောင့် အရေးကြီးလဲ:</b> roaming က radio attachment point ကို ပြောင်းပေမဲ့ client က IP နဲ့ gateway အတူတူ ထားတယ်။ ARP cache က မှန်နေနိုင်ပေမဲ့ infrastructure က အဲ့ MAC ကို အခု <b>ဘယ်မှာ</b> ရောက်နိုင်လဲ ပြန်သင်ရတယ်။ Attachment point အသစ်ကနေ frame တွေ ပေါ်လာတာနဲ့ switch, controller, AP တွေက forwarding state ကို update လုပ်တယ်; ရွေ့ပြီး, failover ပြီး ဒါမှမဟုတ် address ပြန်ချပြီးနောက် <b>gratuitous ARP</b> က mapping ကို ကြေညာ/refresh လုပ်တယ်။ State ဟောင်းရင် packet တွေ လမ်းဟောင်းကို သွားတယ် — user တွေက voice ပြတ်, video ရပ်, transaction နှေး ကြုံရတယ်။
+t33.010	သတိ — ARP ရဲ့ အားနည်းချက် နှစ်ခု
+t33.011	<b>Air time:</b> ARP broadcast တွေက rate နိမ့်နိမ့်နဲ့ ထွက်ပြီး လူတိုင်း ကြားရမယ်။ ကြီးမားပြန့်ပြူးတဲ့ WLAN မှာ ပေါင်းလိုက်ရင် များတယ်။ Proxy ARP နဲ့ broadcast suppression က အိပ်နေတဲ့ ဒါမှမဟုတ် ဝေးတဲ့ client ကိုယ်စား infrastructure ကို ဖြေခွင့်ပေးတယ် — ဒါပေမဲ့ mobility နဲ့ security policy နဲ့ ကိုက်ညီနေရမယ်။
+t33.012	<b>ယုံကြည်မှု:</b> ARP မှာ authentication မရှိလို့ local network တူမှာရှိတဲ့ attacker က mapping အတု (<b>ARP spoofing</b>) ပို့ပြီး traffic ကို လမ်းလွှဲ ဒါမှမဟုတ် နှောင့်ယှက်နိုင်တယ်။ ARP က connection engineering နဲ့ security နှစ်ခုလုံးမှာ ပါဝင်တယ်။
+t33.013	<b>ဥပမာ</b>Laptop အသစ် join လုပ်, gateway 10.0.5.1 နဲ့ 10.0.5.23 ရတယ်။ ပထမဆုံး တကယ့်လုပ်ရပ်က "10.0.5.1 ဘယ်သူ့မှာလဲ?" broadcast လုပ်တာ။ Router ဖြေ, mapping ကို cache လုပ်, ပြီးမှ frame တွေ subnet အပြင်ထွက်နိုင်တယ်။ အဖြေမရှိ = "connected, no internet"။
+t33.014	▸ အသေးစိတ် — IPv6 ကရော?
+t33.015	IPv6 က ARP မသုံးဘူး။ <b>Neighbor Discovery Protocol (NDP)</b> ကို သုံးတယ်, ICMPv6 message တွေနဲ့ local reachability နဲ့ address-resolution လုပ်ငန်း အတူတူကို လုပ်တယ်။
+t33.016	ဘယ်လိုပဲဖြစ်ဖြစ် architecture သင်ခန်းစာ အတူတူ: radio link တက်လာရုံနဲ့ wireless attachment မပြီးသေးဘူး။ Client က local neighbour တွေကို resolve လုပ်, forwarding state ထိန်း, ရွေ့နေရင်း အဲ့ state ကို ထိန်းထားရမယ်။
+t33.017	Layer 3 mobility
+t33.018	<b>အတိုချုပ်:</b> routed boundary ကို ဖြတ်ပြီး address အသစ်ရရင် application တွေက ရွေ့တာ မဟုတ်ဘဲ <b>session ပျက်တာ</b>လို့ နားလည်နိုင်တယ်။ L3 mobility က anchor, tunnel ဒါမှမဟုတ် optimised state transfer နဲ့ session ရဲ့ logical identity ကို ထိန်းပေးတယ်။
+t33.019	<b>အဓိက အချက် — locality vs continuity</b>Local breakout နဲ့ direct routing က လမ်းကြောင်း ထိရောက်ပေမဲ့ ဆက်တိုက်ဖြစ်ဖို့ ခက်တယ်။ Central anchoring က session ထိန်းတာနဲ့ policy control ကို လွယ်စေပေမဲ့ လမ်းကြောင်း ရှည်စေတယ်။ Access domain, core နဲ့ endpoint မှာ ရှုပ်ထွေးမှု ဘယ်လောက်ထားမလဲ ဒီဇိုင်နာက ရွေးတယ်။
+t33.020	Roaming ဥပမာ — 150 ms handoff
+t33.021	ဆရာဝန်ရဲ့ voice handheld က ward ကနေ imaging ဆီ ရွေ့: scan 60 · authenticate 40 · reassociate 20 · IP 30။
+t33.022	<b>ဥပမာ — ဘယ်လိုဖတ်မလဲ</b>Delay ခံနိုင်တဲ့ app အတွက် 150 ms က အဆင်ပြေပြီး interactive voice အတွက် သတိထားမိလောက်ပြီ။ အကြီးဆုံး term က scanning (60 ms) → neighbour list နဲ့ 802.11k/v သုံးပြီး အရင် optimise လုပ်။ ဒါပေမဲ့ scan ပြီးပြည့်စုံရင်တောင် 90 ms ကျန်တယ်: roaming အရည်အသွေးက control path တစ်ခုလုံး, mechanism တစ်ခုတည်း ဘယ်တော့မှ မဟုတ်ဘူး။ <br><span class="mono">Exercise 2 ပုံစံကွဲ: scanning ကို 40% ကောင်းအောင် → 60 → 36 ms, 24 ms သက်သာ → စုစုပေါင်း 126 ms။</span>
+t33.023	▸ အခန်း 3 လေ့ကျင့်ခန်း
+t33.024	<b>1</b> Figure 3.1 သုံးပြီး တကယ့် login ကို ခွဲခြမ်း → scan, authenticate (802.1X), associate, DHCP + ပထမ ARP, data။ အဆင့်တိုင်းမှာ ဘာနှေးနိုင်လဲ ဖော်ပြ။
+t33.025	<b>2</b> Scanning 40% ကောင်းအောင်လုပ်ထားတဲ့ Eq 3.1 → 150 → 126 ms; အဆင့်တစ်ခုတည်းက သက်သာမှု အကန့်အသတ်ပဲ ပေးတယ်။
+t33.026	<b>3</b> 802.1X vs PSK → user တစ်ယောက်ချင်း identity နဲ့ ရုပ်သိမ်းရလွယ်မှု vs shared secret တစ်ခု; security <i>နဲ့</i> စီမံရလွယ်မှု။
+t33.027	<b>4</b> PANA role များ → PaC က credential ကိုင် · PAA က EAP run · AAA server က စစ် · EP က ဂိတ်ဖွင့်; PAA နဲ့ EP ညီနေရမယ်။
+t33.028	<b>5</b> Quality တိုင်းတာမှုအဖြစ် service ရဖို့ကြာချိန်က throughput ထက် ဘာကြောင့် သာလဲ → user တွေက ပထမ join နဲ့ roam တိုင်းမှာ စောင့်ရတာကို ခံစားရတယ်။
+t33.029	<b>6</b> Eq 3.2: voice အတွက် ဘာကို အရင် optimise လုပ်မလဲ → အကြီးဆုံး term (scanning), ကျန်တဲ့ 90 ms ကိုလည်း သတိပြုရင်း။

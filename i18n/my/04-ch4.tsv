@@ -1,0 +1,89 @@
+# Chapter 4
+t41.001	Requirements engineering
+t41.002	CH4 · Design
+t41.003	ဒီဇိုင်းက မရေမရာ ဆန္ဒတွေကို စမ်းသပ်နိုင်တဲ့ ဂဏန်းတွေအဖြစ် ပြောင်းခြင်းနဲ့ စတယ်။
+t41.004	Requirements
+t41.005	တိုင်းတာနိုင်တဲ့ ပစ်မှတ်
+t41.006	Site survey
+t41.007	တကယ့် propagation
+t41.008	Capacity plan
+t41.009	user &amp; air time
+t41.010	Deployment
+t41.011	တပ်ဆင် &amp; configure
+t41.012	Validation
+t41.013	အလုပ်လုပ်ကြောင်း သက်သေပြ
+t41.014	Service objective များ
+t41.015	<b>အတိုချုပ်:</b> coverage area, user သိပ်သည်းဆ, application ရောနှောပုံ, throughput, mobility support, resiliency — အားလုံးကို <b>တိုင်းတာနိုင်တဲ့</b> ဖော်ပြချက်အဖြစ် ရေးပါ။ "Coverage ကောင်းရမယ်" က ဘာမှ လမ်းမပြဘူး; "စာသင်ခန်းမ တစ်ခုစီမှာ တပြိုင်နက် user 120 အတွက် voice နဲ့ cloud access, roaming ပြတ်တောက်ချိန် ကန့်သတ်ထား" က တကယ့် ဆုံးဖြတ်ချက်တွေကို မောင်းနှင်တယ်။
+t41.016	<b>အဓိက အချက် — hard constraint vs optimisation goal</b><b>Hard constraint</b>: အသက်ဘေးကင်းရေး coverage, မဖြစ်မနေ ဧရိယာ, အနည်းဆုံး voice quality — ညှိလို့မရ။ <b>Optimisation goal</b>: ကုန်ကျစရိတ် နည်း, ချဲ့ရလွယ်, လည်ပတ်ရ ရှုပ်ထွေးမှု နည်း — ရရင်ကောင်း။ ဒီဇိုင်းအောင်မြင်တာက metric တိုင်းကို အမြင့်ဆုံးလုပ်လို့ မဟုတ်ဘဲ အပေးအယူတွေကို <b>ရှင်းရှင်းလင်းလင်း</b> ဖော်ပြပြီး stakeholder တွေ တကယ်တန်ဖိုးထားတာနဲ့ ကိုက်အောင် လုပ်လို့ပါ။
+t41.017	<b>ဥပမာ — ဆန္ဒကို requirement အဖြစ် ပြောင်းခြင်း</b>"စာသင်ခန်းမမှာ Wi-Fi ကောင်းရမယ်" က ဒီလိုဖြစ်လာတယ်: တပြိုင်နက် device 120 · voice + cloud + တခါတလေ video · ထိုင်ခုံတိုင်းမှာ ≥ −67 dBm · roaming ပြတ်ချိန် voice threshold အောက် · AP တစ်ခုပျက်လည်း service ဆက်ရှိ။ အခု နောက်ဆုံးဖြတ်ချက်တိုင်းကို စစ်စရာ တစ်ခုခု ရှိသွားပြီ။
+t41.018	ပတ်ဝန်းကျင် ကန့်သတ်ချက်များ
+t41.019	<b>အတိုချုပ်:</b> နံရံ, ကြမ်းပြင်, ရောင်ပြန်မျက်နှာပြင်, ရာသီဥတု, power ရနိုင်မှု, spectrum စည်းမျဉ်း နဲ့ ရှိပြီးသား system တွေက ဆောက်နိုင်တာကို ကန့်သတ်တယ်။ ကန့်သတ်ချက်တွေ အတိုင်းအတာ သုံးမျိုးမှာ အလုပ်လုပ်တယ်:
+t41.020	အတိုင်းအတာ
+t41.021	ဘာက ကန့်သတ်လဲ
+t41.022	အခန်း
+t41.023	စင်သိပ်သိပ်, မှန်, သတ္တုပစ္စည်း, ရွေ့နေတဲ့ လူအုပ် → propagation နဲ့ multipath ပြောင်း
+t41.024	အဆောက်အဦ
+t41.025	Riser ရနိုင်မှု, cable လမ်းကြောင်း, အလှအပ, တပ်ဆင်ခွင့် → AP ကို ဘယ်နေရာ တကယ်ထားနိုင်လဲ
+t41.026	စည်းမျဉ်း
+t41.027	Channel ရနိုင်မှု နဲ့ ခွင့်ပြုထားတဲ့ transmit power → spectrum ကို ဘယ်လောက် ပြင်းပြင်း reuse လုပ်နိုင်လဲ
+t41.028	<b>သတိ</b>Wireless ဒီဇိုင်းက သီအိုရီသက်သက် ဘယ်တော့မှ မဟုတ်ဘူး။ Predictive model တွေ အသုံးဝင်ပေမဲ့ site ရဲ့ လက်တွေ့အခြေအနေနဲ့ ဖတ်ရမယ်။ Floor area တူတဲ့ အဆောက်အဦ နှစ်ခုမှာ တစ်ခုက open-plan ရုံး, နောက်တစ်ခုက သံကူကွန်ကရစ် ဆေးရုံဆောင် ဆိုရင် ဒီဇိုင်း အလွန်ကွာတယ်။ Template တစ်ခုတည်းက သန့်သန့်ရှင်းရှင်း မကူးပြောင်းနိုင်ဘူး။
+t42.001	Link budget နဲ့ capacity planning
+t42.002	CH4 · Design
+t42.003	Link budget က signal ရောက်မရောက် ပြောတယ်။ Capacity က လူတိုင်းအတွက် လောက်မလောက် ပြောတယ်။
+t42.004	ရတဲ့ power = transmit power + antenna gain − path loss − တခြား loss/margin။ အားလုံး dB နဲ့ဆိုတော့ ပေါင်းနုတ်ရုံပဲ။
+t42.005	<b>ဥပမာပေးရရင်</b>dB နဲ့ ဘဏ်စာရင်း။ Transmit power က လစာ, antenna gain က bonus, path loss က အိမ်လခ, တခြား loss တွေက ဝန်ဆောင်ခ။ ကျန်တာက receiver တကယ်ရတာ။
+t42.006	Coverage ဒီဇိုင်း
+t42.007	<b>အတိုချုပ်:</b> Eq 4.1 ကို သုံးပြီး AP သိပ်သည်းဆ, antenna အမျိုးအစား နဲ့ edge မှာ မျှော်မှန်းထားတဲ့ performance ကို ဆုံးဖြတ် — ပြီးရင် survey နဲ့ စစ်, တကယ့်ပတ်ဝန်းကျင်က သီအိုရီ path-loss model နဲ့ ကွဲလွဲလို့။ Signal ရှိမရှိ ဒီဇိုင်းအဖြစ် မဟုတ်ဘဲ <b>margin ဒီဇိုင်း</b>အဖြစ် ဖတ်ပါ (ဒါက Eq 1.2 ပဲ)။
+t42.008	<b>သတိ — device ကွဲပြားမှု နဲ့ တစ်ဖက်သတ် ပျက်ကွက်မှု</b>အားကောင်းတဲ့ laptop နဲ့ battery ကန့်သတ်တဲ့ handheld sensor က radio, antenna, transmit အပြုအမူ မတူဘူး။ ဘယ် <b>client အမျိုးအစားကို အခြေခံ ဒီဇိုင်းပစ်မှတ်</b>ထားမလဲ ဆုံးဖြတ်ပါ။ Infrastructure ရဲ့ transmit power ကိုပဲ ကြည့်ပြီး ဆောက်ထားတဲ့ network တွေက client ရဲ့ uplink အားနည်းမှုကို လွတ်သွားပြီး တစ်ဖက်သတ် ပျက်ကွက်မှု ဖြစ်စေတယ်: user က AP ကို ကောင်းကောင်းကြားရပေမဲ့ ပြန်ပြောရတာ မစိတ်ချရဘူး။
+t42.009	Capacity တွက်ချက်ခြင်း
+t42.010	<b>အတိုချုပ်:</b> တပြိုင်နက် user, ပျမ်းမျှ demand, peak load နဲ့ protocol overhead ကို ခန့်မှန်း။ Capacity က physics လောက် <b>အပြုအမူ</b>ပေါ်လည်း မူတည်လို့ coverage ထက် ပိုခက်တယ်။
+t42.011	Metric (Table 4.1)
+t42.012	ဘာကြောင့် အရေးကြီးလဲ
+t42.013	ပုံမှန် ဒီဇိုင်းအသုံး
+t42.014	RSSI / SNR
+t42.015	Link quality ကို ပြ
+t42.016	Coverage စစ်ဆေးခြင်း
+t42.017	Concurrency
+t42.018	တပြိုင်နက် သုံးမှုကို ဖမ်း
+t42.019	AP သိပ်သည်းဆ
+t42.020	Application ရောနှောပုံ
+t42.021	Traffic class တွေကို ခွဲ
+t42.022	QoS နဲ့ capacity planning
+t42.023	Retry rate
+t42.024	Contention နဲ့ interference ကို ဖော်ပြ
+t42.025	Deploy ပြီးနောက် ညှိခြင်း
+t42.026	<b>ဥပမာ</b>စာသင်ခန်းမ တစ်ခုတည်းက လုံးဝမတူတဲ့ ပုံစံ နှစ်မျိုး ဖြစ်တယ်: တိတ်တိတ် မှတ်စုရေးတဲ့ traffic, နဲ့ လူတိုင်း တစ်စက္ကန့်တည်းမှာ stream လုပ်တဲ့ synchronised video quiz။ အခန်းတူ, physics တူ, capacity requirement လုံးဝ မတူ။
+t42.027	<b>အဓိက အချက်</b>Control overhead, retry, contention နဲ့ coexistence loss တွေ နုတ်ပြီးနောက် <b>သုံးလို့ရတဲ့ air time</b> ဘယ်လောက်ကျန်လဲ မေးပါ။ ဒါကြောင့် capacity ကို ကြော်ငြာ PHY rate ကနေ ဘယ်တော့မှ တိုက်ရိုက် ဖတ်လို့မရဘူး — nominal rate ကို လက်တွေ့ service ယူဆချက်အဖြစ် ပြောင်းတာက engineering အကဲဖြတ်မှု။
+t43.001	Channel assignment နဲ့ validation
+t43.002	CH4 · Design
+t43.003	Channel ကို interference domain တစ်ခုလုံးအတွက် စီစဉ် — ပြီးရင် ဒီဇိုင်းကို ယုံကြည်မှုနဲ့ မဟုတ်ဘဲ measurement နဲ့ သက်သေပြ။
+t43.004	Channel reuse
+t43.005	<b>အတိုချုပ်:</b> အနီးက cell တွေ frequency တူမှာ မ overlap အောင် channel ချပါ။ ရိုးရာ 2.4 GHz ပုံက overlap မဖြစ်တဲ့ channel သုံးခု <b>1 · 6 · 11</b> ကို floor plan တစ်လျှောက် ထပ်ခါထပ်ခါ သုံးတာ။
+t43.009	အစွန်းမှာ overlap = roaming အတွက် နေရာ
+t43.010	Interference management
+t43.011	<b>အတိုချုပ်:</b> interference က အနီးက cell, network မဟုတ်တဲ့ emitter နဲ့ hidden node တွေကနေ လာတယ်။ ထိရောက်တဲ့ ဒီဇိုင်းတွေက tool တစ်ခုတည်း အားမကိုးဘဲ ကာကွယ်မှုကို <b>အထပ်ထပ်</b> ထားတယ်။
+t43.012	အထပ်
+t43.013	ဘာလုပ်လဲ
+t43.014	Channel assignment
+t43.015	Co-channel overlap တိုက်ရိုက်ကို လျှော့
+t43.016	Power control
+t43.017	Cell နယ်နိမိတ်ကို ပုံဖော်
+t43.018	Antenna နေရာချခြင်း
+t43.019	Energy ဘယ်သွားလဲ ထိန်း
+t43.020	Admission / policy
+t43.021	Load များချိန် oversubscription ကြောင့် quality ပြိုမကျအောင် တား
+t43.022	<b>အဓိက အချက်</b>Wireless ဒီဇိုင်းက <b>system</b> ပညာရပ်: cell တစ်ခုကို သီးခြား ကောင်းအောင်လုပ်တဲ့ ပြောင်းလဲမှုက တခြားနေရာမှာ contention မြှင့် ဒါမှမဟုတ် reuse လျှော့ပြီး deployment ကို ထိခိုက်နိုင်တယ်။ Channel plan ကို AP တစ်ခုချင်း မဟုတ်ဘဲ interference domain တစ်ခုလုံးမှာ အကဲဖြတ်ပါ။ သိပ်သည်းတဲ့ရုံး, auditorium, ဂိုဒေါင်, ပြင်ပ campus တစ်ခုစီမှာ ကိုယ်ပိုင် interference လက္ခဏာ ရှိတယ်။
+t43.023	Deploy ပြီးနောက် validation
+t43.024	<b>အတိုချုပ်:</b> validation = active test + passive monitoring + roaming အကဲဖြတ် + application အလိုက် measurement။ ယူဆချက်နဲ့ လက်တွေ့ကြား loop ကို ပိတ်ပေးတယ်။
+t43.025	<b>သတိ</b>သင်္ချာအရ ကိုက်ညီတဲ့ ဒီဇိုင်းတောင် traffic peak, roaming အပြုအမူ ဒါမှမဟုတ် ပတ်ဝန်းကျင် noise က planning model နဲ့ ကွဲရင် လက်တွေ့မှာ ပျက်နိုင်တယ်။ Validation က optional နောက်ဆုံးစစ်ချက် မဟုတ်ဘူး — ဒီဇိုင်းက service objective တွေနဲ့ ကိုက်ကြောင်း အတည်ပြုတဲ့ လက်တွေ့အဆင့်။
+t43.026	Validation ကောင်းကောင်းက <b>infrastructure အထောက်အထား</b> (signal level, retry rate, channel occupancy, roaming ကြာချိန်) နဲ့ <b>user-experience အထောက်အထား</b> (application တကယ် အလုပ်လုပ်လား?) ကို ပေါင်းတယ်။ ထပ်ခါထပ်ခါလုပ်ရတယ်: pilot ရလဒ်တွေကို rollout အပြည့်မလုပ်ခင် channel plan, AP နေရာ နဲ့ policy ထဲ ပြန်ထည့်တယ်။
+t43.027	စာသင်ခန်း ဒီဇိုင်း ဥပမာ
+t43.028	ကျောင်းသား 80, laptop, web + cloud + ကာလအလိုက် video။ Predictive survey က P<sub>t</sub> = 17 dBm, G<sub>t</sub> = 3 dBi, G<sub>r</sub> = 0 dBi, L<sub>p</sub> = 76 dB, L<sub>m</sub> = 6 dB ပေးတယ်။
+t43.029	−67 dBm threshold အထက် သက်သောင့်သက်သာ — link budget အောင်တယ်။
+t43.030	<b>ဥပမာ — အဓိက အချက်</b>−62 dBm က ကောင်းပုံပေါ်တယ်, ဒီဇိုင်း ပြီးပြီလား? မပြီးသေးဘူး။ နောက်မေးခွန်းက <b>cell တစ်ခုတည်း</b>က synchronised အတန်းလုပ်ငန်းအတွင်း active user 80 အတွက် သုံးလို့ရတဲ့ air time လောက်အောင် ပေးနိုင်လား။ တပြိုင်နက် streaming burst တွေနဲ့ဆို coverage ကောင်းတဲ့ cell တစ်ခု မလောက်ဘူး: spatial reuse ပိုကောင်းတဲ့ ပိုသိပ်သည်းတဲ့ ဒီဇိုင်း လိုတယ်။ <b>Link budget လက်ခံနိုင်တာက capacity လက်ခံနိုင်တယ်လို့ မဆိုလိုဘူး။</b>
+t43.031	▸ အခန်း 4 လေ့ကျင့်ခန်း
+t43.032	<b>1</b> Eq 4.1: antenna gain နဲ့ path loss က coverage radius ကို ဘယ်လို တွဲလွှမ်းမိုးလဲ → gain က budget ထဲ dB ပေါင်း, path loss က နုတ်ပြီး အကွာအဝေးနဲ့ တိုးတယ်; radius က Pr က Pmin နဲ့ margin ကို ကျော်နေသေးတဲ့ နေရာ။
+t43.033	<b>2</b> သိပ်သည်းတဲ့ စာသင်ခန်း WLAN အတွက် requirement checklist → concurrency, application ရောနှောပုံ, ထိုင်ခုံတစ်ခုစီ signal threshold, roaming ကန့်သတ်, security/VLAN policy, AP တစ်ခုပျက်ရင် resiliency, cabling နဲ့ PoE class, validation စံနှုန်း။
+t43.034	<b>3</b> Predictive model ရှိရင်တောင် validation ဘာကြောင့် လိုလဲ → model တွေက တကယ့်ပစ္စည်း, လူအုပ်, interference နဲ့ traffic peak ကို လွတ်တယ်; validation က လက်တွေ့အဆင့်။
+t43.035	<b>4</b> Signal ကောင်းတာ တစ်ခုတည်းက ဒီဇိုင်းကောင်း ဘာကြောင့် မဟုတ်လဲ → coverage ≠ capacity ≠ roaming ≠ policy; AP အသံကျယ်တဲ့နေရာမှာတောင် client uplink အားနည်းရင် ပျက်နိုင်တယ်။
+t43.036	<b>5</b> Eq 4.2 အဓိပ္ပာယ် → −62 dBm က budget အောင်ပေမဲ့ synchronised user 80 က cell တစ်ခုပေးနိုင်တာထက် air time ပိုလိုလို့ capacity planning က cell ထပ်လိုနိုင်တယ်။
