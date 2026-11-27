@@ -1,0 +1,102 @@
+# Chapter 5 (5.3, 5.4)
+t53.001	EAP, EDHOC, PANA နဲ့ segmentation
+t53.002	CH5 · Security
+t53.003	ဘယ်သူက ဘယ်သူ့ကို အာမခံလဲ — ပေါက်ကြားမှုကို ဘယ်လောက်အထိ ပျံ့ခွင့်ပေးမလဲ။
+t53.004	EAP — protocol တစ်ခု မဟုတ်ဘဲ မိသားစု
+t53.005	<b>အတိုချုပ်:</b> EAP က supplicant, authenticator နဲ့ authentication server ကြား authentication ကို သယ်တယ်။ AP က အများအားဖြင့် relay လုပ်; identity platform က ဆုံးဖြတ်တယ်။ Method တွေ မိသားစု နှစ်ခု ခွဲတယ်: <b>certificate အရင်</b>, နဲ့ <b>tunnel အရင် ပြီးမှ inner credential</b>။
+t53.006	Method (Table 5.7)
+t53.007	Credential model
+t53.008	အဓိက အားသာချက်
+t53.009	အဓိက စိုးရိမ်ချက်
+t53.010	EAP-TLS
+t53.011	Client <b>နဲ့</b> server certificate
+t53.012	Mutual authentication အားကောင်း; credential ခိုးမှုကို ခံနိုင်ရည် မြင့်
+t53.013	PKI lifecycle နဲ့ certificate onboarding
+t53.014	PEAP
+t53.015	Server certificate + ကာကွယ်ထားတဲ့ inner password
+t53.016	Directory တွေနဲ့ ရင်းနှီးတဲ့ password ပေါင်းစပ်မှု
+t53.017	Server-certificate validation အပေါ် အများကြီး မူတည်
+t53.018	EAP-TTLS
+t53.019	Server certificate + ပြောင်းလွယ်တဲ့ inner method
+t53.020	ရောနှော back end တွေနဲ့ ကျယ်ကျယ်ပြန့်ပြန့် ကိုက်ညီ
+t53.021	ရှုပ်ထွေး; inner method အားနည်းနိုင်တဲ့ risk
+t53.022	EAP-FAST
+t53.023	PAC အခြေခံ protected tunnel
+t53.024	Deployment တချို့မှာ certificate အပေါ် မှီခိုမှု နည်း
+t53.025	PAC provisioning; စီမံမှု ညံ့ရင် အာမခံမှု အားနည်း
+t53.026	<b>ဥပမာ — ဖုန်းပေါ်က certificate menu</b>PEAP နဲ့ campus network ကို join လုပ်တဲ့အခါ ဖုန်းက ဘယ် CA ကို ယုံမလဲ ဒါမှမဟုတ် server certificate ကို validate လုပ်မလား မေးတယ်။ ဒါက ကိုယ်ပိုင် client certificate လိုတယ်လို့ <b>မဆိုလိုဘူး</b> — အဲ့ဒါက EAP-TLS။ Outer tunnel ကို ကာကွယ်တဲ့ <b>server</b> certificate ကို device က validate လုပ်ရမယ်လို့ ဆိုလိုတယ်။ "do not validate" ရွေးရင် ကာကွယ်မှု အများစု ပျောက်သွားတယ်: rogue AP + authentication server အတုက inner username နဲ့ password ကို ရိတ်သိမ်းနိုင်တယ်။
+t53.027	<b>အဓိက အချက်</b>ဒီဇိုင်းမေးခွန်းက "ဘယ် EAP method တွေ ရှိလဲ" ဘယ်တော့မှ မဟုတ်ဘဲ <b>"ဒီအဖွဲ့အစည်းရဲ့ trust architecture, device-management ရင့်ကျက်မှု နဲ့ threat model နဲ့ ဘယ် method ကိုက်လဲ"</b>။ PKI ရင့်ကျက်ပြီး managed laptop ရှိတဲ့ တက္ကသိုလ် → EAP-TLS။ Directory password သုံးတဲ့ ရောနှော BYOD ပတ်ဝန်းကျင် → certificate ဆီ ရွေ့နေရင်း PEAP/EAP-TTLS။
+t53.028	PANA security ထည့်သွင်းစဉ်းစားချက်များ
+t53.029	<b>အတိုချုပ်:</b> PANA က EAP ကို IP ပေါ်မှာ သယ်တယ် (Ch 3), ဒါကြောင့် ဆုံးဖြတ်ချက်ရဲ့ ခိုင်မာမှုက <b>ရွေးထားတဲ့ EAP method ရဲ့ ခိုင်မာမှု</b>။ PANA security association ရှိပြီးတာနဲ့ protected message တွေက ပြင်ဆင်မှုနဲ့ replay ကို ခံနိုင်တယ် — ဒါပေမဲ့ PANA က <b>access signalling</b> ကို authenticate လုပ်တာ; user traffic ကို encrypt မလုပ်သလို denial-of-service risk ကိုလည်း မဖယ်ရှားဘူး။
+t53.030	အားနည်းကွက် နှစ်ခု
+t53.031	<b>Discovery နဲ့ startup</b> က session key မရှိခင် ဖြစ်တယ် — attacker က discovery data ကို spoof, state allocation ကို အတင်းလုပ်ခိုင်း ဒါမှမဟုတ် processing capacity ကို ကုန်စေနိုင်တယ်။ သတိကြီးတဲ့ state allocation, retransmission control, session identifier, sequence validation နဲ့ rate monitoring လိုတယ်။
+t53.032	<b>PAA→EP လမ်းကြောင်း။</b> Authentication agent နဲ့ enforcement point က device သီးခြားဖြစ်ရင် identity, authorization state, filter နဲ့ key ဖလှယ်မှုကို authenticate လုပ်ပြီး replay-protect လုပ်ရမယ် — မဟုတ်ရင် EAP ကို မချိုးနိုင်တဲ့ attacker က authorization update အတု လုပ် ဒါမှမဟုတ် access ဟောင်းကို ဆက်ရှင်နေစေနိုင်တယ်။ <span class="mono">(Exercise 6။)</span>
+t53.033	EDHOC — device သေးသေးလေးတွေအတွက် key exchange
+t53.034	<b>အတိုချုပ်:</b> <b>E</b>phemeral <b>D</b>iffie-<b>H</b>ellman <b>O</b>ver <b>COSE</b> — constrained device နဲ့ link (sensor, meter, actuator, LoRaWAN) အတွက် ကျစ်လစ်တဲ့ authenticated key exchange။ Message သုံးခု, binary CBOR encoding, run တိုင်း ephemeral key အသစ်။
+t53.035	Initiator က cryptographic parameter တွေ အဆိုပြုပြီး ephemeral Diffie-Hellman public value ပို့တယ်။
+t53.036	Responder က ကိုယ်ပိုင် ephemeral public value နဲ့ authentication အထောက်အထား ပို့တယ်။
+t53.037	Initiator က authentication နဲ့ key confirmation ပြီးဆုံး → shared secret material, များသောအားဖြင့် <b>OSCORE</b> ဆီ export လုပ်ပြီး CoAP message တွေကို proxy နဲ့ gateway ဖြတ်ပြီး end-to-end ကာကွယ်ထားတယ်။
+t53.038	<b>"Ephemeral" ဘာကြောင့် အရေးကြီးလဲ</b>Run တိုင်း ယာယီ key material အသစ်သုံးလို့ နောက်ပိုင်း ရေရှည် credential ပေါက်ကြားရင်တောင် အတိတ် session အားလုံး အလိုအလျောက် မပေါ်ဘူး။ Credential က raw public key, certificate ဒါမှမဟုတ် pre-shared key ဖြစ်နိုင်တယ် — ရွေးချယ်မှုက cryptographic ကြိုက်နှစ်သက်မှုသက်သက် မဟုတ်ဘဲ ထုတ်လုပ်ခြင်း, onboarding နဲ့ အစားထိုးခြင်း process တွေနဲ့ ကိုက်ရမယ်။
+t53.039	<b>ဥပမာပေးရရင်</b>WPA2/WPA3 က အဆောက်အဦ တံခါးဝက လုံခြုံရေးအစောင့်။ EDHOC + OSCORE က စာကိုယ်တိုင်ကို ထုပ်ထားတဲ့ ဖောက်လို့မရတဲ့ စာအိတ် — စာက အဆောက်အဦ ထွက်, စာတိုက်ခန်း ဖြတ်, မြို့ကို ဖြတ်ပြီးနောက်တောင် အထဲကအရာကို ကာကွယ်ထားတယ်။
+t53.040	<b>MQTT လည်း အထပ်ခွဲပုံ အတူတူပဲ</b>Wi-Fi sensor က association, IP နဲ့ routing အောင်ပြီးမှ MQTT broker ဆီ ရောက်တယ်။ WPA2/WPA3 က <b>local radio hop</b> ကို ကာကွယ်တယ် — broker ကို authenticate မလုပ်, topic ကို ခွင့်မပြု, WLAN ထွက်ပြီးနောက် message ကို မကာကွယ်ဘူး။ Secure MQTT: TLS, broker certificate validate, client credential ဒါမှမဟုတ် certificate အားကောင်း, topic အလိုက် publish/subscribe ကန့်သတ်, device အစားထိုးရင် rotate။ Retained message, anonymous access, wildcard topic နဲ့ security domain တွေကြား data ကို တိတ်တဆိတ် ရွှေ့တဲ့ bridge connection တွေကို သတိထားပါ။
+t53.041	Segmentation နဲ့ policy enforcement
+t53.042	<b>အတိုချုပ်:</b> segmentation က <b>blast radius</b> ကို ကန့်သတ်တယ်။ Authenticated connectivity ရတာက ကန့်သတ်မဲ့ reachability လို့ မဆိုလိုရဘူး။
+t53.043	<b>ဥပမာ — ဆေးရုံ</b>ဆရာဝန် tablet, infusion pump, ဧည့်သည်ဖုန်း နဲ့ အဆောက်အဦ sensor တွေ အားလုံး အနီးက AP တွေ သုံးတယ်။ Flat network: ဧည့်သည်ဖုန်း တစ်လုံး ပေါက်ကြားရင် clinical system ဆီ လမ်းပွင့်တယ်။ Segment ခွဲထားရင်: ဧည့်သည် internet-only, ဆေးပစ္စည်း device တွေ application segment ကျဉ်းကျဉ်း, facilities sensor တွေ ကန့်သတ် management network, ဝန်ထမ်းက သတ်မှတ် policy အောက် clinical service ကို ရောက်။ <b>Medium ကို မျှသုံး; ယုံကြည်မှုကို မမျှဘူး။</b>
+t53.044	<b>အဓိက အချက် — နဲ့ incident ဆိုင်ရာ အကြောင်းပြချက်</b>ကြမ်းလွန်းရင် အရေးကြီး system တွေ ပေါ်နေဆဲ; သေးလွန်းရင် administration ကျိုးလွယ်တယ်။ ပုံမှန်အချိန် reachability ကို တားတာ အပြင် segmentation က ကာကွယ်သူတွေကို <b>ပုံမှန်မဟုတ်တဲ့ အခြေအနေမှာ လှုပ်ရှားနိုင်တဲ့ နေရာ</b> ပေးတယ်: ပေါက်ကြားသွားတဲ့ camera အုပ်စုကို ခွဲထားရင် မဆိုင်တဲ့ business system တွေ မပိတ်ဘဲ quarantine လုပ်နိုင်တယ်။
+t54.001	Monitoring, response နဲ့ ဥပမာ case
+t54.002	CH5 · Security
+t54.003	Raw event တွေထက် သူတို့ရဲ့ လုပ်ငန်းဆိုင်ရာ context က ပိုအရေးကြီးတယ် — containment က အလုပ်ဖြစ်သေးသလောက် ကျဉ်းနိုင်သမျှ ကျဉ်းရမယ်။
+t54.004	Control (Table 5.8)
+t54.005	အဓိက ရည်မှန်းချက်
+t54.006	ဥပမာ အသုံး
+t54.007	WPA3-Enterprise
+t54.008	Confidentiality နဲ့ access control
+t54.009	Campus WLAN
+t54.010	Network segmentation
+t54.011	Containment
+t54.012	IoT device တွေကို ခွဲထားခြင်း
+t54.013	WIDS / WIPS
+t54.014	ရှာဖွေခြင်း နဲ့ တားဆီးခြင်း
+t54.015	Rogue AP ရှာဖွေခြင်း
+t54.016	Certificate management
+t54.017	Identity အာမခံမှု
+t54.018	Enterprise onboarding
+t54.019	ရှာဖွေခြင်း
+t54.020	<b>အတိုချုပ်:</b> rogue AP detection, channel anomaly analysis, failed-authentication correlation, traffic-baseline ကွဲလွဲမှု။ <b>Radio အထောက်အထားကို network telemetry နဲ့</b> ပေါင်းပါ — ရှုထောင့်တစ်ခုကနေ မရေရာတဲ့ attack တွေက ဆက်စပ်ကြည့်ရင် ထင်ရှားလာတယ်။
+t54.021	<b>ဥပမာ</b>သံသယရှိတဲ့ beacon က rogue AP, အနီးက tenant, ဒါမှမဟုတ် configure မှားထားတဲ့ တရားဝင် device ဖြစ်နိုင်တယ်။ Radio fingerprinting တစ်ခုတည်းနဲ့ ဆုံးဖြတ်ရခဲတယ်။ ယုံကြည်မှုက beacon ကို <b>wired-port state, controller inventory, certificate-validation failure နဲ့ switch authentication log</b> တွေနဲ့ တိုက်စစ်ရာကနေ လာတယ်။ ထိုနည်းတူ authentication failure ရုတ်တရက်တက်တာ brute force ဖြစ်နိုင်သလို credential သက်တမ်းကုန်တာ ဒါမှမဟုတ် supplicant တစ်ခုပျက်တာလည်း ဖြစ်နိုင်တယ်။
+t54.022	<b>အကျပ်အတည်း မတိုင်ခင် baseline</b>ဘယ် channel တွေ ပုံမှန် busy လဲ, လူအုပ် ဘယ်မှာ စုလဲ, ဘယ် failure rate က ပုံမှန်လဲ, ဘယ် device အမျိုးအစား ဘယ်အချိန် ပေါ်လဲ သိထားပါ။ Baseline မရှိရင် "anomaly detection" က noise သက်သက်ပဲ။
+t54.023	<b>WIDS</b> က rogue AP, spoof လုပ်ထားတဲ့ management frame, ထူးဆန်းတဲ့ probe အပြုအမူ, တားမြစ် channel ပေါ်က device တွေကို နားထောင်တယ်။ <b>WIPS</b> က enforcement ထည့်တယ်: device ကို ခွင့်မပြုထားဘူးလို့ ခွဲခြား, containment စတင်, sensor နဲ့ controller တွေကြား ညှိ။
+t54.024	<b>သတိ — sensor အရေအတွက် မဟုတ်ဘဲ policy</b>ပြင်းထန်လွန်းတဲ့ prevention က အနီးက network တွေကို နှောင့်ယှက်ပြီး operator တွေကို alert လျစ်လျူရှုတတ်အောင် လေ့ကျင့်ပေးတယ်။ ညှိမထားတဲ့ monitoring က ဆူညံတဲ့ event feed သက်သက်။ ရင့်ကျက်တဲ့ deployment တွေက <b>rogue / misconfigured / external / authorised</b> ကို သတ်မှတ်, တစ်ခုစီမှာ response playbook တွဲ, အလိုအလျောက် containment က ဥပဒေနဲ့ လုပ်ငန်းအရ သင့်တော်ကြောင်း အတည်ပြုတယ်။
+t54.025	Port mirroring (SPAN) — wired ဘက်ကို မြင်ခြင်း
+t54.026	<b>အတိုချုပ်:</b> switch ကို port, VLAN ဒါမှမဟုတ် subinterface က packet တွေကို Wireshark run နေတဲ့ analyzer port ဆီ ကူးခိုင်းတာ — production traffic ကြားမှာ inline မထိုင်ဘဲ။ DHCP failure, ARP spoofing, ထူးဆန်းတဲ့ DNS, malware callback, MQTT traffic ဒါမှမဟုတ် client တွေ မျှော်လင့်ထားတဲ့ VLAN ထဲ ရောက်ကြောင်း စစ်ဖို့ အသုံးဝင်တယ်။
+t54.027	AP ဒါမှမဟုတ် Wi-Fi router ကို wired network နဲ့ ချိတ်တဲ့ uplink/access port ကို ရှာ။
+t54.028	ဦးတည်ရာ ဆုံးဖြတ်: ingress, egress, ဒါမှမဟုတ် နှစ်ခုလုံး။
+t54.029	Analyzer အတွက် destination port သီးသန့် သုံး — ပုံမှန် traffic သယ်တဲ့ port မဟုတ်ရ။
+t54.030	ထိန်းချုပ်ထားတဲ့ အချိန်အတွင်း capture; အချိန်, source port, စမ်းနေတဲ့ SSID/VLAN နဲ့ client device ကို မှတ်။
+t54.031	<b>ပြီးရင် mirror session ကို ဖယ်ရှားပါ</b> switch resource မစားတော့အောင်, data မပေါ်တော့အောင်။
+t54.032	လူတွေ ထောင်ချောက်မိတတ်တဲ့ ကန့်သတ်ချက်များ
+t54.033	AP က traffic ကို controller ဆီ <b>tunnel</b> လုပ်ရင် local port မှာ CAPWAP ပဲ မြင်ရမယ် — client packet တစ်ခုချင်း မဟုတ်ဘူး။ Local မှာ bridge လုပ်ရင် client IP traffic ကို တိုက်ရိုက် မြင်ရတယ်။
+t54.034	Encrypt လုပ်ထားတဲ့ payload က encrypt အတိုင်းပဲ: metadata, address, port, certificate, timing နဲ့ negotiation ရတယ် — content မရဘူး။
+t54.035	Source က destination လက်ခံနိုင်တာထက် ပိုသယ်ရင် mirroring က analyzer port ကို <b>oversubscribe</b> ဖြစ်စေနိုင်တယ်။
+t54.036	Response
+t54.037	<b>အတိုချုပ်:</b> isolation → credential ရုပ်သိမ်း → forensic capture → service ပြန်ထူ။ ရေးထားတဲ့ လုပ်ထုံးလုပ်နည်းက ရှုပ်ထွေးမှုကို လျှော့တယ်, ဘယ်အဆင့်က အထောက်အထား ထိန်းလဲ, ဘယ်ဟာက ပျံ့ပွားမှု ထိန်းလဲ, ဘယ်ဟာက service ပြန်ထူလဲ အဖွဲ့က သိပြီးသားဖြစ်လို့။
+t54.038	<b>Containment က အပေးအယူ</b>ထိရောက်နေသေးသလောက် ကျဉ်းနိုင်သမျှ ကျဉ်း။ ကျယ်ကျယ် ပိတ်ချလိုက်ရင် attack ကို မြန်မြန် ရပ်တယ် — WLAN အတူတူ စီးနေတဲ့ voice, safety system ဒါမှမဟုတ် building management ကိုလည်း ဖြတ်လိုက်နိုင်တယ်။
+t54.039	<b>ပြီးရင် စနစ်တကျ ပြန်လည်ထူထောင်:</b> controller log, radio capture, client event နဲ့ inventory record ထိန်း; ယုံကြည်ရတဲ့ state ကနေ ပြန် onboard; key နဲ့ credential rotate; ပြန်ထူထားတဲ့ configuration ကို validate; ထိခိုက်တဲ့ user တွေနဲ့ ဆက်သွယ်။
+t54.040	<b>Certificate က စာရွက်စာတမ်း မဟုတ်ဘဲ လုပ်ငန်းဆိုင်ရာ control</b>Shared password မလိုဘဲ server, user နဲ့ device တွေကို network က စစ်နိုင်စေတယ်။ ဒါပေမဲ့ <b>ထုတ်ပေးခြင်း, သက်တမ်းတိုးခြင်း, ရုပ်သိမ်းခြင်း နဲ့ trust anchor ဖြန့်ဝေခြင်း</b> အားလုံး အလုပ်လုပ်မှ network က ယုံနိုင်တယ်။ "Device ပျောက်ပြီးနောက် ဘယ်တော့မှ မရုပ်သိမ်းတဲ့ certificate က မေ့နေတဲ့ password ထက် သိပ်မသာဘူး။" ယုံကြည်မှုမြင့် segment ကနေ tablet တစ်လုံး ပျောက်ရင် → certificate တစ်ခု ရုပ်သိမ်း, တခြား device အားလုံးကို မထိဘူး။ <span class="mono">(Exercise 4။)</span>
+t54.041	ဥပမာ — staff SSID ပေါ်က evil twin
+t54.042	ထပ်နှစ်ထပ်ရှိတဲ့ ဌာနတစ်ခုမှာ staff, student, guest နဲ့ lab-instrument SSID တွေ run တယ်။ Meeting room အနီးမှာ ခဏခဏ ပြတ်တယ်လို့ user တွေ ပြော; admin တွေက အဲ့ဧရိယာမှာ authentication failure တက်လာတာ မြင်တယ်။ Congestion, software ချို့ယွင်းချက် ဒါမှမဟုတ် attack ဖြစ်နိုင်တယ်။
+t54.043	<b>Radio အထောက်အထား:</b> sensor တွေက ထိခိုက်တဲ့ channel တွေပေါ်မှာ <b>deauthentication frame</b> ထပ်ခါထပ်ခါ ရှိကြောင်း အတည်ပြုတယ်။
+t54.044	<b>Controller log:</b> staff device တွေ တရားဝင် AP ကနေ ပြုတ်ပြီး <b>ရင်းနှီးတဲ့နာမည် ကြော်ငြာနေတဲ့ မသိတဲ့ transmitter</b> နဲ့ reassociate လုပ်ဖို့ ကြိုးစားတယ်။
+t54.045	<b>Inventory:</b> switch record တွေမှာ မျှော်လင့်ထားတဲ့ wired port ပေါ် <b>ခွင့်ပြုထားတဲ့ AP မရှိ</b> → device က rogue ဖြစ်ပြီး သီးခြား ချိတ်ထားတယ်။
+t54.046	<b>နိဂုံး:</b> radio + identity + inventory ကို ဆက်စပ်ကြည့်တာက <b>evil-twin campaign</b> ကို သာမန် interference နဲ့ ခွဲခြားပေးတယ်။
+t54.047	<b>Containment:</b> သံသယရှိတဲ့ event တွေက credential ကို ပြန်စစ်, managed device တွေမှာ certificate validation ဆက်ကျင့်သုံးနေကြောင်း အတည်ပြု, policy ခွင့်ပြုတဲ့နေရာ WIPS classification/suppression သုံး, floor ကို ကိုယ်တိုင်စစ်ပြီး hardware ဖယ်ရှား။
+t54.048	<b>Blast radius:</b> guest နဲ့ lab system တွေကို staff ကနေ <b>segment ခွဲထား</b>လို့ user တချို့ associate လုပ်မိရင်တောင် ထိတွေ့မှု ကန့်သတ်ထားတယ်။
+t54.049	<b>ပြန်လည်ထူထောင်:</b> ပေါက်ကြားနိုင်တဲ့ credential rotate, onboarding လမ်းညွှန် အားဖြည့်, coverage နဲ့ roaming ကျန်းမာနေအောင် အနီးက AP တွေ ပြန်စစ်။
+t54.050	<b>အခန်းရဲ့ နိဂုံးအချက်</b>Wireless security က <b>identity protection, segmentation, monitoring နဲ့ response</b> တို့ product သီးခြား လေးခုအဖြစ် မဟုတ်ဘဲ လုပ်ငန်း model တစ်ခုအဖြစ် အပြန်အလှန် အားဖြည့်မှ အလုပ်ဖြစ်တယ်။
+t54.051	▸ အခန်း 5 လေ့ကျင့်ခန်း
+t54.052	<b>1</b> Attack သုံးခုကို passive ဒါမှမဟုတ် active ခွဲပြီး အကြောင်းပြ → passive: eavesdropping, traffic analysis (attacker ဘာမှ မပို့)။ Active: deauth အလွဲသုံး, evil twin, ARP spoofing, jamming, replay (attacker က ထည့်/ပြင်/ဖိနှိပ်)။
+t54.053	<b>2</b> Eq 5.1 နဲ့ segmentation → segmentation က <b>threat</b> ကို မထိဘူး; blast radius ကို ထိန်းပြီး <b>impact</b> ကို လျှော့တယ်, ဒါကြောင့် attacker မပြောင်းပေမဲ့ ကျန် risk လျော့တယ်။
+t54.054	<b>3</b> တက္ကသိုလ် အဆောက်အဦမှာ rogue AP အတွက် monitoring plan → beacon နဲ့ spoofed management frame အတွက် sensor; wired-port state, controller inventory, certificate-validation failure, switch auth log နဲ့ ဆက်စပ်; baseline သတ်မှတ်; rogue/misconfigured/external/authorised ခွဲ; playbook တွဲ; false positive ရှောင်ဖို့ ညှိ။
+t54.055	<b>4</b> Certificate validation နဲ့ onboarding က ဘာကြောင့် architectural ဖြစ်လဲ → evil twin က credential ရိတ်သိမ်းနိုင်မလား, ရုပ်သိမ်းမှု တကယ်အလုပ်လုပ်လား, network က endpoint ကို ဘယ်လောက် ယုံနိုင်လဲ ဆုံးဖြတ်တယ်။ Admin သန့်ရှင်းရေး မဟုတ်ဘဲ authentication လမ်းကြောင်း တစ်ခုလုံးရဲ့ trust anchor။
+t54.056	<b>5</b> Evil twin သံသယအတွက် incident-response အကြမ်း → ရှာ (deauth + မသိတဲ့ transmitter + inventory မကိုက်) → ကျဉ်းကျဉ်း ထိန်း (credential စစ်, validation ကျင့်သုံး, WIPS classification, ကိုယ်တိုင်ဖယ်ရှား) → အထောက်အထား ထိန်း → ပြန်ထူ (credential rotate, ပြန် onboard, coverage/roaming စစ်) → ပြန်သုံးသပ်။
+t54.057	<b>6</b> PAA နဲ့ EP သီးခြားဖြစ်ရင် control များ → identity, authorization state, filter နဲ့ key ရဲ့ PAA→EP ဖလှယ်မှုကို authenticate နဲ့ integrity/replay-protect; least-privilege filtering; session သက်တမ်းကုန်; monitoring; data plane မှာ cryptographic ကာကွယ်မှုလိုရင် PaC–EP security association ပါ။

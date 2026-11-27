@@ -1,0 +1,86 @@
+# Chapter 6
+t61.001	LPWAN ရည်မှန်းချက်, traffic နဲ့ energy
+t61.002	CH6 · LPWAN
+t61.003	LPWAN ကို device သေးသေးလေးတစ်ခု လူမကြည့်ဘဲ ဘယ်လောက်ကြာကြာ နေနိုင်ပြီး အဝေးကနေ ကြားရနိုင်သေးလဲ ဆိုတာနဲ့ အကဲဖြတ်တယ်။ Peak speed က သိပ်မအရေးကြီးဘူး။
+t61.004	Coverage နဲ့ battery က throughput ထက် အရေးကြီး
+t61.005	<b>အတိုချုပ်:</b> broadband wireless ကို speed နဲ့ latency နဲ့ အဆင့်သတ်မှတ်တယ်။ LPWAN ကို <b>range, battery life နဲ့ device တစ်ခုချင်း ကုန်ကျစရိတ်</b>နဲ့ သတ်မှတ်လို့ throughput ကို တမင် စွန့်တယ်။ ဒီဇိုင်းက radio ရဲ့ bit rate ကနေ မဟုတ်ဘဲ application ရဲ့ report ပို့ပုံကနေ စတယ်။
+t61.006	<b>ဥပမာပေးရရင်</b>ရေမီတာ ဖတ်သူ vs ပို့ဆောင်ရေး ကား။ ကားက မြန်ပြီး အများကြီး သယ်နိုင်ပေမဲ့ နေ့တိုင်း ဆီဖြည့်ရတယ်။ မီတာဖတ်သူက မှတ်စုစာအုပ်နဲ့ ဖြည်းဖြည်းလျှောက်ပေမဲ့ တစ်နှစ်လုံး ဆီမဖြည့်ဘဲ ပြီးတယ်။
+t61.007	<b>အဓိက အချက်</b>Lifecycle က engineering ရဲ့ အစိတ်အပိုင်း။ နည်းနည်းပိုကောင်းပေမဲ့ battery လဲဖို့ သွားရတာ နှစ်ဆဖြစ်စေတဲ့ radio က လက်တွေ့မှာ ပိုဆိုးတဲ့ ဒီဇိုင်း။
+t61.008	Traffic လက္ခဏာများ
+t61.009	<b>အတိုချုပ်:</b> payload သေး, ရှားရှားပို့, အများစု <b>uplink</b>။ Device က နိုး, တိုင်း, ပို့, ပြန်အိပ်။ အချိန်က ပုံမှန် (smart meter), event-driven (alarm) ဒါမှမဟုတ် ရောနှော (ရွေ့ရင် အပြုအမူပြောင်းတဲ့ asset tracker) ဖြစ်နိုင်တယ်။
+t61.010	<b>Overhead က ပုံမှန်ထက် ပိုအရေးကြီးတယ်။</b> Payload byte အနည်းငယ်ပဲ ရှိရင် header, join, ACK နဲ့ retry တွေက airtime နဲ့ energy အများကြီးကို စားနိုင်တယ်။
+t61.011	မေးခွန်းမှန်က link က စက္ကန့်တိုင်း bit ဘယ်လောက် သယ်နိုင်လဲ မဟုတ်ဘဲ battery energy နဲ့ airtime တစ်ယူနစ်အလိုက် အသုံးဝင်တဲ့ အချက်အလက် ဘယ်လောက်ရလဲ။
+t61.012	<b>ပုံမှန် vs alarm-driven:</b> တစ်နာရီတစ်ခါ 12-byte reading ပို့တဲ့ မြစ် sensor က ခံနိုင်ရည်နဲ့ အကွာအဝေးကို တန်ဖိုးထားတယ်။ ကာကွယ်ဆေး cold-chain monitor ကလည်း ပုံမှန် update ပို့ပေမဲ့ ရှားရှားပေါ်တဲ့ alarm က စိတ်ချရပြီး အချိန်မီ ရောက်ရမယ်။
+t61.013	<b>နည်းပညာ မရွေးခင် traffic ကို သတ်မှတ်ပါ</b>"LPWAN" application နှစ်ခုမှာ အောင်မြင်မှု စံနှုန်း လုံးဝကွာနိုင်တယ်။ ပုံစံကို သိပြီးမှ နည်းပညာ ရွေးပါ။
+t61.014	Preamble နဲ့ CAD
+t61.015	<b>အတိုချုပ်:</b> low-power receiver က အမြဲ နိုးမနေနိုင်ဘူး။ <b>Preamble</b> က frame အစမှာရှိတဲ့ သိပြီးသားပုံစံ, receiver ကို packet ရှိကြောင်း သတိထားမိ, timing ညှိ, payload အတွက် အသင့်ပြင်စေတယ်။ <b>CAD (channel activity detection)</b> က အဲ့ပုံစံ လေပေါ်မှာ ရှိမရှိ စစ်ဖို့ အလွန်တိုတဲ့ နိုးထမှု။ ဘာမှမရှိ, ပြန်အိပ်။ တစ်ခုခုရှိ, နိုးနေပြီး လက်ခံ။
+t61.016	<b>Preamble ရှည်</b> → အိပ်ငိုက်နေတဲ့ receiver ဖမ်းရလွယ်, ဒါပေမဲ့ transmitter airtime နဲ့ energy ပိုကုန်။
+t61.017	<b>CAD ခဏခဏ</b> → downlink ကို မြန်မြန်တုံ့ပြန်, ဒါပေမဲ့ receiver energy ပိုကုန်။
+t61.018	<b>CAD ရှားရှား</b> → power သက်သာ, ဒါပေမဲ့ preamble ပိုရှည်ရ ဒါမှမဟုတ် packet လွတ်နိုင်။
+t61.019	<b>တွက်ပြထားတဲ့ ဂဏန်း:</b> 2 s တစ်ခါ CAD, 20 ms နိုးရင် အချိန်ရဲ့ 20/2000 = <b>1%</b> ကုန်တယ်။ 1 s တစ်ခါဆို 20/1000 = <b>2%</b>, receiver နားထောင်ရတဲ့ ကုန်ကျစရိတ် နှစ်ဆဖြစ်တယ်။ အပြန်အလှန်အနေနဲ့ preamble က 1.2 s ကနေ 0.6 s လောက်ထိ ကျနိုင်ပြီး transmitter airtime သက်သာတယ်။ CAD interval နဲ့ preamble အရှည်ကို <b>တွဲပြီး</b> ညှိပါ။
+t61.020	<b>အမှားများတတ်တာ</b>Preamble ကို အလဟဿ overhead လို့ သဘောထားခြင်း။ Duty-cycled system မှာ ကြားဖြတ် လက်ခံနိုင်ခြင်းကို ဖြစ်နိုင်စေတာ ဒါပဲ။
+t61.021	Energy: Eq 6.1
+t61.022	<b>အတိုချုပ်:</b> <b>L = E<sub>battery</sub> / P<sub>avg</sub></b>။ Battery သတ်မှတ်ထားရင် ပျမ်းမျှ power ကျမှ သက်တမ်း တက်တယ်။ ပျမ်းမျှ power က sleep, sensing, transmit, receive နဲ့ retry တို့ရဲ့ weighted ရောစပ်မှု, ဒါကြောင့် ထိန်းချုပ်နိုင်တာက ကုန်ကျစရိတ်များတဲ့ state တွေ <b>ဘယ်နှစ်ခါ, ဘယ်လောက်ကြာ</b> ဖြစ်လဲ။
+t61.023	<b>တွက်ပြထားတဲ့ ဥပမာ</b>Battery 2400 mAh at 3.6 V ≈ 8.64 Wh။ Sleep 5 µA, active 40 mA, duty cycle 0.1%။ ပျမ်းမျှ current ≈ 0.999×0.005 + 0.001×40 ≈ 0.045 mA, ဒါကြောင့် သက်တမ်း ≈ 2400 / 0.045 ≈ 53,000 h ≈ <b>6 နှစ်</b>။ Duty cycle ကို 1% တင်ရင် ပျမ်းမျှ current 0.405 mA လောက်, <b>0.7 နှစ်</b>ပဲ ရတယ်။ Duty cycle ဆယ်ဆ ပြောင်းတာက သက်တမ်းကို ကိုးဆလောက် လျှော့ချတယ်။ RF Lab မှာ ဒီ calculator ရှိတယ်။
+t61.024	Link quality ညံ့ရင် retransmission ဖြစ်ပြီး ပျမ်းမျှ power တက်တယ်။ ဆောင်းရာသီ fade တစ်ခုက 8 နှစ် battery ပစ်မှတ်ကို ချိုးဖျက်နိုင်တယ်။
+t61.025	ထိန်းနိုင်တဲ့ နည်းလမ်းများ: နည်းနည်းပို့, local မှာ process လုပ်ပြီး အဓိပ္ပာယ်ရှိတဲ့ event ပဲ ပို့, downlink ကို မမှီခို, retry ရှားအောင် coverage margin ထား။
+t61.026	▸ အခန်း 6 လေ့ကျင့်ခန်း 1, 4, 6 (energy, traffic, CAD)
+t61.027	<b>1</b> Duty cycling နဲ့ သက်တမ်း (Eq 6.1) → L = E/Pavg။ Duty cycling က radio ကို အချိန်အများစု အိပ်ထားလို့ Pavg ကျ, L တက်တယ်။ ဂဏန်းပြ (0.1% vs 1%)။ သတိ: sleep current က အောက်ခြေ သတ်မှတ်ပြီး retry ဒါမှမဟုတ် နားထောင်ချိန်ရှည်ရင် Pavg ပြန်တက်တယ်။
+t61.028	<b>4</b> Alarm-driven vs ပုံမှန် metering → ပုံမှန်: ကြိုခန့်မှန်းနိုင်, schedule နဲ့ အချိန်ခွဲထားနိုင်လို့ airtime နဲ့ battery ကို စီစဉ်ရလွယ်။ Alarm: ကြာကြာတိတ်, ပြီးရင် တပြိုင်နက် ရောက်နိုင်တဲ့ အရေးပေါ် burst, ဒါကြောင့် reliability, latency နဲ့ collision ကိုင်တွယ်မှု ပိုအရေးကြီး။ ဒီဇိုင်းအကျိုး: ပုံမှန် telemetry ကို အရေးကြီး exception event နဲ့ ခွဲ။
+t61.029	<b>6</b> CAD interval နဲ့ preamble အရှည် (Fig 6.2) → CAD interval တို: တုံ့ပြန်မြန်, receiver energy များ။ Preamble ရှည်: အိပ်နေတဲ့ receiver ရှာရလွယ်, transmitter airtime များ။ တစ်ခုနဲ့တစ်ခု အပေးအယူဖြစ်ပြီး စည်းမျဉ်းအရ airtime ကန့်သတ်ချက်က preamble ဘက်ကို ကန့်သတ်တယ်။
+t62.001	LPWAN နည်းပညာများ: unlicensed vs cellular
+t62.002	CH6 · LPWAN
+t62.003	တကယ့်ခွဲခြားချက်က network ကို ဘယ်သူပိုင်လဲ။ Unlicensed ဆိုရင် ကိုယ်တိုင် run တယ်။ Cellular ဆိုရင် operator က run ပေးတယ်။
+t62.004	နည်းပညာ
+t62.005	Spectrum
+t62.006	အားသာချက်
+t62.007	ကန့်သတ်ချက်
+t62.008	LoRaWAN
+t62.009	Unlicensed
+t62.010	ပြောင်းလွယ်တဲ့ private deployment
+t62.011	Duty-cycle ကန့်သတ်ချက်
+t62.012	Sigfox
+t62.013	Unlicensed
+t62.014	Energy အလွန်နည်းတဲ့ messaging
+t62.015	Payload ပြောင်းလွယ်မှု ကန့်သတ်
+t62.016	NB-IoT
+t62.017	Licensed
+t62.018	Operator coverage အားကောင်း
+t62.019	Operator ကို မှီခို
+t62.020	LTE-M
+t62.021	Licensed
+t62.022	LoRaWAN ထက် mobility support ပိုကောင်း
+t62.023	ရှုပ်ထွေးမှု ပိုများ
+t62.024	Unlicensed LPWAN
+t62.025	<b>အတိုချုပ်:</b> ဝင်ရောက်ရလွယ်တယ်။ Gateway ကို <em>ကိုယ်</em> coverage လိုတဲ့နေရာမှာ, ကိုယ့်အချိန်ဇယားနဲ့, operator မပါဘဲ ထားတယ်။ Local control လိုချင်တဲ့ စက်ရုံ, campus, ဆိပ်ကမ်း, လယ်ယာ, utility တွေအတွက် ကောင်းတယ်။ ပေးရတာက <b>မသေချာမှု</b>: spectrum ကို မျှသုံးလို့ interference ကြိုမခန့်မှန်းနိုင်ပြီး <b>စည်းမျဉ်းအရ duty-cycle ကန့်သတ်ချက်</b>က ဘယ်နှစ်ခါ ပို့နိုင်လဲ, acknowledgment ကို ဘယ်လောက်လွတ်လွတ် ပို့နိုင်လဲ ကန့်သတ်တယ်။
+t62.026	LoRaWAN performance က gateway နေရာ, spreading-factor အပြုအမူ နဲ့ channel occupancy ပေါ် မူတည်တယ်။ Campus energy-metering project မှာ နေရာကောင်းကောင်းချထားတဲ့ gateway အနည်းငယ်ပဲ လိုနိုင်တယ်; သီးခြား system အများကြီးရှိတဲ့ သိပ်သည်းတဲ့ မြို့မှာ ညှိရတာ ပိုလိုတယ်။
+t62.027	Radio planning ကို တစ်ခါတပ်ဆင်ပြီးပြီ မဟုတ်ဘဲ ဆက်တိုက် လုပ်ငန်းတာဝန်အဖြစ် သဘောထားပါ။
+t62.028	Cellular LPWAN (NB-IoT, LTE-M)
+t62.029	<b>အတိုချုပ်:</b> licensed spectrum (ပြင်ပ interference နည်း), ကျယ်ပြန့်တဲ့ အကွာအဝေးအတွက် operator run တဲ့ site, ကြီးမားတဲ့ device အုပ်စုကို စီမံဖို့ built-in subscriber identity။ Device တွေ ဒေသအနှံ့ ပြန့်နေ ဒါမှမဟုတ် ရွေ့နေပြီး gateway ကိုယ်တိုင်ဆောက်မယ့်အစား managed service ဝယ်ချင်ရင် ရွေးတယ်။
+t62.030	<b>NB-IoT:</b> coverage နက်နက်နဲ့ energy ချွေတာမှု လိုတဲ့ rate နိမ့်, မရွေ့ ဒါမှမဟုတ် delay ခံနိုင်တဲ့ device။ မြေအောက်ခန်းက ဓာတ်ငွေ့မီတာကို စဉ်းစားပါ။
+t62.031	<b>LTE-M:</b> data rate နည်းနည်းပိုမြင့်, latency နိမ့်, mobility support။ သယ်သွားနေတဲ့ ဆေးဘက်ဆိုင်ရာ asset tracker ကို စဉ်းစားပါ။
+t62.032	<b>ကုန်ကျစရိတ်:</b> operator coverage, tariff နဲ့ network ပြောင်းလဲမှုကို မှီခို; module certification နဲ့ SIM provisioning ပိုရှုပ်တယ်။
+t62.033	<b>အဓိက အချက်</b>နည်းပညာတစ်ခုကို "အကောင်းဆုံး" လို့ ဘယ်တော့မှ မပြောပါနဲ့။ Application ရဲ့ mobility, ပိုင်ဆိုင်မှု model, spectrum ပတ်ဝန်းကျင် နဲ့ service အာမခံချက်နဲ့ ကိုက်အောင် ရွေးပါ။ မရွေ့တဲ့ ကျေးလက် monitoring က စျေးပေါတဲ့ private gateway သုံးနိုင်; တစ်နိုင်ငံလုံး ရွေ့နေတဲ့ asset tracking က operator ကို ဦးစားပေးတယ်။
+t62.034	<b>မရောထွေးပါနဲ့</b>NB-IoT က မရွေ့, delay ခံနိုင်, coverage နက် အသုံးအတွက်။ LTE-M က mobility နဲ့ rate ပိုမြင့်တာ။ LoRaWAN က duty-cycle ကန့်သတ်ချက်ရှိတာ။ Sigfox က payload ပြောင်းလွယ်မှု ကန့်သတ်တာ။
+t62.035	▸ အခန်း 6 လေ့ကျင့်ခန်း 2 (ကျေးလက် environmental monitoring)
+t62.036	<b>2</b> ကျေးလက် monitoring အတွက် unlicensed vs licensed → unlicensed (LoRaWAN): ကိုယ်ပိုင် gateway, device တစ်ခုချင်း subscription မလို, coverage ကို ကိုယ်တိုင်ဆုံးဖြတ်, ဒါပေမဲ့ interference, duty-cycle ကန့်သတ်ချက် နဲ့ ပြုပြင်ထိန်းသိမ်းမှုကို ကိုယ်တိုင်ကိုင်။ Licensed (NB-IoT): gateway မဆောက်ရ, spectrum သန့်, ဒါပေမဲ့ ဝေးလံတဲ့နေရာမှာ operator coverage နဲ့ module/subscription ကုန်ကျစရိတ်ကို မှီခို။ ခရိုင်တစ်ခုထဲက မရွေ့, delay ခံနိုင်တဲ့ sensor တွေက private gateway နဲ့ သင့်တတ်တယ်; operator က အဲ့ဧရိယာကို ကောင်းကောင်း cover လုပ်ပြီးသားဆိုရင် NB-IoT က လည်ပတ်ရေးဝန်ကို ဖယ်ရှားပေးတယ်။
+t63.001	Architecture, application နဲ့ scalability
+t63.002	CH6 · LPWAN
+t63.003	LPWAN က end-to-end pipeline။ Gateway ဆီရောက်တဲ့ packet က အလုပ်လုပ်တဲ့ service ဆီ မရောက်သေးဘူး။
+t63.004	Pipeline
+t63.005	<b>အတိုချုပ်:</b> စိုးရိမ်ချက် သုံးခုကို ခွဲထားတယ်။ <b>Field communication</b> (ရိုးရှင်း, energy နည်းတဲ့ device), <b>network coordination</b> (gateway တွေက အားနည်းပြီး ကြားဖြတ် transmission တွေကို တည်ငြိမ်တဲ့ upstream traffic အဖြစ် ပြောင်း; server က identity, deduplication, security policy နဲ့ queuing ကိုင်) နဲ့ <b>application integration</b>။ Backend routing, event processing ဒါမှမဟုတ် security ညံ့ရင် radio link ကောင်းနေရင်တောင် service ပျက်နိုင်တယ်။
+t63.006	Wi-Fi ပေါ်က MQTT နဲ့ ECHONET Lite
+t63.007	<b>MQTT:</b> publish/subscribe။ Device တွေက <b>broker</b> ပေါ်က နာမည်ပေးထားတဲ့ <b>topic</b> တွေဆီ publish; application တွေ subscribe။ Sensor နဲ့ consumer ကို ခွဲထားတယ်။ Wi-Fi ပေါ်မှာ လမ်းကြောင်းက 802.11 frame → IP → TCP → MQTT, ဒါကြောင့် Wi-Fi quality က delay, loss recovery, battery နဲ့ reconnect ကို ထိခိုက်ဆဲ။ Local broker = latency နိမ့်ပြီး Internet ပြတ်ရင်လည်း အလုပ်လုပ်; cloud broker = ကျယ်ပြန့်တဲ့ ပေါင်းစပ်မှု လွယ်; hybrid တွေက ရွေးထားတဲ့ topic ကို bridge လုပ်။
+t63.008	<b>ECHONET Lite:</b> home automation နဲ့ energy အတွက် application protocol။ Appliance တွေက controller က ဖတ်, ရေး ဒါမှမဟုတ် အသိပေးခံနိုင်တဲ့ <b>property ရှိ object</b> တွေ (air conditioner, battery, EV charger, meter)။ Wi-Fi က IP လမ်းကြောင်းပဲ။ Cloud မပါဘဲ အလုပ်လုပ်ရမှာမို့ local discovery နဲ့ control အရေးကြီးတယ်။
+t63.009	<b>ECHONET အတွက် security:</b> Wi-Fi encryption က အပြင်လူကို radio link ပေါ်ကနေ ကာပေမဲ့ authenticate ပြီးသား ဘယ် client က ဘယ် appliance ကို ထိန်းခွင့်ရှိလဲ မဆုံးဖြတ်ဘူး။ Energy device တွေကို IoT segment ပေါ်ထား, controller ကန့်သတ်, မလိုတဲ့ remote access ပိတ်, firmware update, discovery/control traffic ကို monitor, cloud gateway ရဲ့ နှစ်ဖက်လုံး authenticate။
+t63.010	<b>ဘာကြောင့် Wi-Fi သုံးလဲ?</b> LPWAN ထက် throughput ပိုများ, delay ပိုနည်း, energy ပိုကုန်ပြီး infrastructure ပိုသိပ်သည်းရတာကို ပေးရတယ်။
+t63.011	Monitoring application များ
+t63.012	<b>အတိုချုပ်:</b> ရေမျက်နှာပြင်, မြေစိုထိုင်းဆ, လေထုအရည်အသွေး, tank ပြည့်မှု, pump status နဲ့ စက်ပစ္စည်း အပူချိန်က မိနစ် ဒါမှမဟုတ် နာရီအလိုက် ပြောင်းလို့ အချက်နည်းနည်းကနေ rate မြင့် stream ထက် ကျယ်ပြန့်မှု (စျေးပေါ အချက်များများ) က ပိုကောင်းတယ်။ Fleet တစ်ခုတည်း မျှသုံးရင်တောင် <b>ပုံမှန် telemetry</b> နဲ့ <b>အရေးကြီး exception event</b> ကို ခွဲထားပါ: တစ်နာရီတစ်ခါ tank report မှာလည်း အရေးပေါ် overflow alarm လိုနိုင်တယ်။
+t63.013	Scalability
+t63.014	<b>အတိုချုပ်:</b> capacity က coverage radius တစ်ခုတည်းပေါ် မဟုတ်ဘဲ <b>gateway သိပ်သည်းဆ, channel occupancy, acknowledgment policy နဲ့ uplink/downlink မညီမျှမှု</b>ပေါ် မူတည်တယ်။ Energy နဲ့ airtime efficiency နှစ်ခုလုံး အကဲဖြတ်ပါ။
+t63.015	<b>Uplink ဘက်လိုက်မှု:</b> LPWAN တွေကို report ပို့တဲ့ device အတွက် တည်ဆောက်ထားတယ်။ Downlink window တွေ ရှားပြီး airtime ပိုကုန်ကာ device နိုးချိန်ပေါ် မူတည်တယ်။ ဒါကြောင့် command, firmware update နဲ့ acknowledgment များတဲ့ workflow တွေ scale ဆိုးတယ်။
+t63.016	<b>Pilot ထောင်ချောက်:</b> device 50 က collision ရှားတယ်, 50,000 က ဖြစ်တယ်။ တပြိုင်နက် report (parking sensor အတွက် အလုပ်ချိန်) က burst ဖြစ်စေတယ်။ ပြင်နည်း: transmission ကို အချိန်ခွဲ, gateway ကို နေရာကောင်းချ, ACK ကို ချွေတာ, ရင့်ကျက်ပြီး deployment ရဲ့ traffic model ကနေ စီစဉ်။
+t63.017	<b>ပျက်ကွက်မှု ဇာတ်လမ်း</b>Pilot အလုပ်ဖြစ် → မြို့တစ်မြို့လုံး rollout → collision တက် → retry က ပျမ်းမျှ power မြှင့် → battery life တို။ Scaling ပြဿနာက energy ပြဿနာအဖြစ် ပေါ်လာတယ်။
+t63.018	▸ အခန်း 6 လေ့ကျင့်ခန်း 3 နဲ့ 5 (uplink ဘက်လိုက်မှု, pilot ကနေ scale)
+t63.019	<b>3</b> Uplink ကို ဘာကြောင့် ပို optimise လုပ်လဲ → device တွေက report ပို့သူ, downlink က receiver နိုးနေဖို့ လို (energy) ပြီး ရှားပါးတဲ့ airtime သုံး, uplink တိုင်းကို ဖြေရတဲ့ protocol က scale မဖြစ်ဘူး။ ရှားပြီး တန်ဖိုးမြင့်တဲ့ downlink ကို ဗဟိုပြု ဒီဇိုင်းဆွဲ။
+t63.020	<b>5</b> Pilot ကနေ သောင်းနဲ့ချီ → contention နဲ့ collision တိုး, retransmission က battery ကုန်, gateway နဲ့ backend load တိုး, တပြိုင်နက် report က burst ဖြစ်, device 300 မှာ အန္တရာယ်မရှိခဲ့တဲ့ downlink/ACK အလေ့အထက အခု ပြည့်သွား။ ပြန်ဒီဇိုင်း: အချိန်ခွဲ, gateway သိပ်သည်းဆ, ACK နည်း, backend capacity, scale ကြီးတဲ့ device management။
